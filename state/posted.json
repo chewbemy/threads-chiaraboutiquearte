@@ -1,5 +1,5 @@
 {
-  "counter": 74,
+  "counter": 75,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -772,6 +772,17 @@
       "community": "manifestation",
       "thread_id": "18130007785898709",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T23:32:03+00:00",
+      "text": "The Moon\n\nJournal prompt: where is The Moon asking for your emotion? 💜",
+      "pillar": "visual:planet",
+      "format": "video",
+      "subject": "planet:moon",
+      "product": "journal2027",
+      "community": null,
+      "thread_id": "18024803810948678",
+      "reply_id": "18050284655828578"
     }
   ],
   "ghosts": [

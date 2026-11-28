@@ -1,5 +1,5 @@
 {
-  "counter": 67,
+  "counter": 68,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -694,6 +694,17 @@
       "product": null,
       "community": null,
       "thread_id": "18150905041497155",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T19:32:03+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nA fire sign ruled by Sun. Warm, generous, brave of heart.\n\nBreathe in, read it twice.\n\n💫✨",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18025282859943965",
       "reply_id": null
     }
   ],

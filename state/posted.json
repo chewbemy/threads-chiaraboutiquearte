@@ -1,5 +1,5 @@
 {
-  "counter": 70,
+  "counter": 71,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -727,6 +727,17 @@
       "product": null,
       "community": "manifestation",
       "thread_id": "18000653520047119",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T21:02:13+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nWhat the stars gave Pisces: a heart that is empathic and a mind that is guided by intuition.\n\nPause here for a moment.\n\n✨🌟💜",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": null,
+      "thread_id": "18167593576496560",
       "reply_id": null
     }
   ],

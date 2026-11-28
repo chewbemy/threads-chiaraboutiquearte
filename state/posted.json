@@ -1,5 +1,5 @@
 {
-  "counter": 68,
+  "counter": 69,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -706,6 +706,17 @@
       "community": "astrology",
       "thread_id": "18025282859943965",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T20:02:16+00:00",
+      "text": "XV · The Devil\n\n⭐ The Devil reminds you that shadow is allowed.",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_devil",
+      "product": "money",
+      "community": null,
+      "thread_id": "18140630911727586",
+      "reply_id": "18113419457244783"
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 84,
+  "counter": 85,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -881,6 +881,17 @@
       "community": "astrology",
       "thread_id": "17930551440431482",
       "reply_id": "18112166015362867"
+    },
+    {
+      "date": "2026-11-29T16:32:19+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nVirgo season is a reminder to be quietly wise, even for a day.\n\nPause here for a moment.\n\n🌟✨",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18134460064768949",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -92,6 +92,21 @@ def emoji_rule():
 
 
 # ---------------------------------------------------------------- planning
+def focus():
+    """config "focus": one community for every post and one product for every link."""
+    return CONFIG.get("focus") or {}
+
+
+def focus_products():
+    """Products allowed in the link reply. With a focus product, only that one (and none
+    while it is inactive, e.g. before the Etsy listing exists)."""
+    products = [p for p in CONFIG["products"] if p.get("active", True) and p.get("url")]
+    pid = focus().get("product")
+    if pid:
+        return [p for p in products if p["id"] == pid]
+    return products
+
+
 def pick_rotating(options, recent, key):
     """Pick the option used least recently (never used first)."""
     last_seen = {}
@@ -103,12 +118,15 @@ def pick_rotating(options, recent, key):
 def plan_post(state, allow_links=True):
     recent = state["posts"]
     counter = state["counter"] + 1
-    products = [p for p in CONFIG["products"] if p.get("active", True)]
+    products = focus_products()
     communities = [c for c in CONFIG.get("communities", []) if c.get("active", True)]
     every = CONFIG.get("community_every", 0)
 
     community = None
-    if communities and every and counter % every == 0:
+    forced = {c["id"]: c for c in communities}.get(focus().get("community"))
+    if forced:
+        community = forced
+    elif communities and every and counter % every == 0:
         community = pick_rotating(communities, [p for p in recent if p.get("community")], "community")
 
     product = None
@@ -120,6 +138,8 @@ def plan_post(state, allow_links=True):
         product = pick_rotating(pool, [p for p in recent if p.get("product")], "product")
 
     allowed = {p["id"] for p in CONFIG["pillars"]}
+    if focus().get("pillars"):
+        allowed &= set(focus()["pillars"])
     if community:
         allowed &= set(community["pillars"])
     if product and allowed & set(product["pillars"]):
@@ -508,15 +528,19 @@ def run_visual(state, now):
     recent = state["posts"]
     counter = state["counter"] + 1
     history = [p.get("subject") for p in recent if p.get("subject")]
-    subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng)
+    subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
+                           kinds=vis.get("kinds"), zodiac_constellations=vis.get("zodiac_constellations", False))
 
     communities = {c["id"]: c for c in CONFIG.get("communities", []) if c.get("active", True)}
     every = CONFIG.get("community_every", 0)
-    community = communities.get(subject["community"]) if every and counter % every == 0 else None
+    if focus().get("community") in communities:
+        community = communities[focus()["community"]]
+    else:
+        community = communities.get(subject["community"]) if every and counter % every == 0 else None
 
     product = None
     link_every = CONFIG.get("link_every", 0)
-    products = [p for p in CONFIG["products"] if p.get("active", True)]
+    products = focus_products()
     if links_allowed(state, now) and products and link_every and counter % link_every == 0:
         wanted = set(VISUAL_COMMUNITY_PILLARS.get(subject["community"], []))
         pool = [p for p in products if set(p["pillars"]) & wanted] or products
@@ -536,7 +560,12 @@ def run_visual(state, now):
         if score <= 0.6:
             break
     caption = best or captions.make_caption(subject, palette, rng)
-    reply = build_reply(captions.make_reply_intro(palette, rng), product) if product else ""
+    if product and product.get("reply_intros"):
+        intro = rng.choice(product["reply_intros"])
+        intro = f"{intro} {rng.choice(palette)}" if rng.random() < 0.6 else intro
+    else:
+        intro = captions.make_reply_intro(palette, rng)
+    reply = build_reply(intro, product) if product else ""
 
     log(f"Post #{counter} | VIDEO {subject['key']} | "
         f"{'community: ' + community['topic_tag'] if community else 'profile post'} | "

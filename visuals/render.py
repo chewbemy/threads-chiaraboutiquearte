@@ -19,6 +19,9 @@ W, H = 1080, 1350          # 4:5, the tallest ratio Threads shows uncropped in f
 FPS = 30
 SECONDS = 8
 N = FPS * SECONDS
+YOFF = 0           # vertical offset of the composition (0 = 4:5 bot layout; 285 centres it on 1080x1920)
+FOOTER = True      # brand line at the bottom
+CRF = 20           # x264 quality (higher = smaller file)
 PHI = (1 + 5 ** 0.5) / 2
 
 _FONT_DIR = os.path.join(os.path.dirname(__file__), "fonts")
@@ -257,7 +260,7 @@ class Scene:
         r = self.rng
         self.hue_shift = r.uniform(-10, 10)
         self.gold = tuple(min(255, int(v + r.uniform(-12, 12))) for v in GOLD)
-        self.cx, self.cy = W / 2, 500
+        self.cx, self.cy = W / 2, 500 + YOFF
         self.med_r = r.choice([250, 265, 280])
         self.ring_specs = []
         for i in range(r.randint(3, 5)):
@@ -292,14 +295,14 @@ class Scene:
             a = r.uniform(0, 2 * math.pi)
             rad = r.uniform(self.med_r * 0.95, self.med_r * 1.7)
             x = min(W - 150, max(80, self.cx + rad * math.cos(a)))
-            y = min(H - 380, max(150, self.cy + rad * math.sin(a)))
+            y = min(H - 380 - YOFF, max(150 + YOFF, self.cy + rad * math.sin(a)))
             self.markers.append((x, y, r.choice([1, 2]), r.random(), (x - self.cx) * 9, (self.cy - y) * 6))
         self.static = self._static_layer()
         self.fig = self._figure_layers()
         self._paint_moons()
         if self.fig:
             ox, oy, fw, fh = self.fig_box
-            self.markers = [m for m in self.markers if not (m[0] > W - 380 and m[1] < 360) and not (abs(m[0] - self.cx) < 230 and m[1] < 240) and not (ox - 60 < m[0] < ox + fw + 10 and oy - 20 < m[1] < oy + fh + 20)]
+            self.markers = [m for m in self.markers if not (m[0] > W - 380 and m[1] < 360 + YOFF) and not (abs(m[0] - self.cx) < 230 and m[1] < 240 + YOFF) and not (ox - 60 < m[0] < ox + fw + 10 and oy - 20 < m[1] < oy + fh + 20)]
         self.dots = self._main_dots()
         self.const = self._constellation()
         self.text_layer = self._text_layer()
@@ -324,7 +327,7 @@ class Scene:
         d = ImageDraw.Draw(over)
         faint = self.gold + (46,)
         _golden_grid(d, self.cx, self.cy, r.choice([860, 900, 940]), r.randrange(4), faint)
-        d.line([(self.cx, 60), (self.cx, H - 330)], fill=self.gold + (34,), width=1)
+        d.line([(self.cx, 60 + YOFF), (self.cx, H - 330 - YOFF)], fill=self.gold + (34,), width=1)
         d.line([(60, self.cy), (W - 60, self.cy)], fill=self.gold + (34,), width=1)
         for rad in (self.med_r, self.med_r * PHI * 0.62):
             d.ellipse([self.cx - rad, self.cy - rad, self.cx + rad, self.cy + rad], outline=self.gold + (70,), width=1)
@@ -352,14 +355,14 @@ class Scene:
         tries = 0
         while len(placed) < r.randint(3, 5) and tries < 200:
             tries += 1
-            x, y = r.uniform(80, W - 80), r.uniform(90, H - 400)
+            x, y = r.uniform(80, W - 80), r.uniform(90 + YOFF, H - 400 - YOFF)
             if math.hypot(x - self.cx, y - self.cy) < self.med_r + 150:
                 continue
-            if x > W - 340 and y < 340:   # small symbol ring
+            if x > W - 340 and y < 340 + YOFF:   # small symbol ring
                 continue
             if abs(x - self.cx) < 230 and y < 240:
                 continue
-            if x < 460 and y < 150:       # RA / DEC readout
+            if x < 460 and y < 150 + YOFF:       # RA / DEC readout
                 continue
             if self.fig:
                 ox, oy, fw, fh = self.fig_box
@@ -455,7 +458,7 @@ class Scene:
             mask = _icon_mask(s["icon"], size)
         else:
             return []
-        x0, y0 = W - 120 - size, 150
+        x0, y0 = W - 120 - size, 150 + YOFF
         self.small_ring = (x0 + size / 2, y0 + size / 2, size * 0.68)
         pts = _mask_points(mask, 6, x0, y0)
         return [(x, y, 0, self.rng.random()) for x, y in pts]
@@ -475,7 +478,7 @@ class Scene:
             bx, by = self.cx - bw / 2, self.cy - bh / 2
         else:
             bw, bh = 620, 210
-            bx, by = self.cx - bw / 2, 805
+            bx, by = self.cx - bw / 2, 805 + YOFF
         flip = self.layout == "tilted" and self.s["kind"] == "constellation"
         rot = math.radians(self.rng.uniform(-8, 8))
         pts = []
@@ -492,7 +495,7 @@ class Scene:
         d = ImageDraw.Draw(lay)
         title = s["name"].upper()
         size = 92 if len(title) <= 9 else (76 if len(title) <= 13 else 62)
-        TY = 1050
+        TY = 1050 + YOFF
         _spaced(d, W / 2, TY, title, _font(SERIF, size), self.gold + (255,), spacing=size * 0.18)
         _spaced(d, W / 2, TY + size + 26, s["subtitle"], _font(SANS, 30), LAVENDER + (235,), spacing=7)
         d.line([(W / 2 - 150, TY + size + 12), (W / 2 + 150, TY + size + 12)], fill=self.gold + (150,), width=1)
@@ -500,13 +503,14 @@ class Scene:
             x = W / 2 + sx * 170
             y = TY + size + 12
             d.polygon([(x, y - 5), (x + 5, y), (x, y + 5), (x - 5, y)], fill=self.gold + (200,))
-        _spaced(d, W / 2, H - 82, "CHIARA BOUTIQUE ARTE", _font(SANS, 20), self.gold + (150,), spacing=6)
+        if FOOTER:
+            _spaced(d, W / 2, H - 82 - YOFF, "CHIARA BOUTIQUE ARTE", _font(SANS, 20), self.gold + (150,), spacing=6)
         mono = _font(MONO, 19)
         if s["kind"] == "tarot":
-            _spaced(d, W / 2, 150, s["numeral"], _font(SERIF, 64), self.gold + (235,), spacing=10)
+            _spaced(d, W / 2, 150 + YOFF, s["numeral"], _font(SERIF, 64), self.gold + (235,), spacing=10)
         info = {"sign": f"{s.get('element', '').upper()}  ·  {s.get('ruler', '').upper()}"}.get(s["kind"])
         if info:
-            d.text((W - 70 - d.textlength(info, font=mono), 70), info, font=mono, fill=LAVENDER + (170,))
+            d.text((W - 70 - d.textlength(info, font=mono), 70 + YOFF), info, font=mono, fill=LAVENDER + (170,))
         return lay
 
     # --- per-frame drawing
@@ -547,8 +551,8 @@ class Scene:
         big = _font(MONO, 19)
         ra = self.ra0 + 60 * math.sin(2 * math.pi * p)
         dec = self.dec0 + 420 * math.sin(2 * math.pi * (p + 0.25))
-        sd.text((70, 70), "RA  " + _fmt_ra(ra, full=True), font=big, fill=LAVENDER + (190,))
-        sd.text((70, 96), "DEC " + _fmt_dec(dec, full=True), font=big, fill=LAVENDER + (190,))
+        sd.text((70, 70 + YOFF), "RA  " + _fmt_ra(ra, full=True), font=big, fill=LAVENDER + (190,))
+        sd.text((70, 96 + YOFF), "DEC " + _fmt_dec(dec, full=True), font=big, fill=LAVENDER + (190,))
 
         breathe = 0.5 + 0.5 * math.sin(2 * math.pi * p)
         if self.fig:
@@ -637,7 +641,7 @@ def render(subject, seed, out_path, gif_path=None):
     cmd = [ff, "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
-           "-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+           "-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(CRF), "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", out_path]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(N):

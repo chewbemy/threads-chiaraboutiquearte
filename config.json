@@ -20,13 +20,18 @@
   },
   "visual": {
     "enabled": true,
-    "avoid_last": 30,
+    "avoid_last": 20,
     "media_dir": "media",
     "keep_days": 3,
     "host": "jsdelivr",
-    "note": "Every regular post is a looping video made by code (0 API cost). Set enabled to false to go back to text posts."
+    "note": "Every regular post is a looping video made by code (0 API cost). Set enabled to false to go back to text posts.",
+    "kinds": [
+      "sign",
+      "constellation"
+    ],
+    "zodiac_constellations": true
   },
-  "link_every": 3,
+  "link_every": 2,
   "community_every": 2,
   "max_post_chars": 420,
   "memory_posts": 40,
@@ -234,6 +239,24 @@
   ],
   "products": [
     {
+      "id": "zodiac_pack",
+      "name": "Zodiac & Constellation Animated Video Pack",
+      "brief": "24 looping animated videos in plum and gold: the 12 zodiac signs as engraved illustrations and their 12 constellations as star charts, for phone wallpapers, stories and reels",
+      "url": "",
+      "pillars": [
+        "astrology"
+      ],
+      "active": false,
+      "reply_intros": [
+        "This one moves even better as your lock screen. All 12 signs and their 12 constellations are in my animated video pack:",
+        "Want every sign like this? 24 animated zodiac and constellation videos, ready for your phone, stories and reels:",
+        "Find your sign and its constellation, all 24 animated in plum and gold:",
+        "If you would like this as a moving wallpaper, the full zodiac pack is here:",
+        "All 12 signs and 12 constellations, looping in plum and gold, in one pack:",
+        "Your sign deserves to be your wallpaper. The whole animated zodiac is here:"
+      ]
+    },
+    {
       "id": "journal2027",
       "name": "Manifestation Journal 2027",
       "brief": "a printable dated journal with monthly intentions, new and full moon ritual pages and the real 2027 moon dates",
@@ -304,5 +327,13 @@
       ],
       "active": false
     }
-  ]
+  ],
+  "focus": {
+    "community": "astrology",
+    "pillars": [
+      "astrology"
+    ],
+    "product": "zodiac_pack",
+    "note": "Every post goes to Astrology Threads and is a zodiac sign or a constellation; every link reply points to the zodiac video pack (no links while that product is inactive). Remove this block to go back to the old mix."
+  }
 }

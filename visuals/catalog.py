@@ -126,8 +126,11 @@ def _fmt_date(md):
     return f"{MONTHS[md[0] - 1]} {md[1]}"
 
 
-def all_subjects():
-    """Flat list of dicts. `community` is the suggested Threads topic tag."""
+def all_subjects(zodiac_constellations=False):
+    """Flat list of dicts. `community` is the suggested Threads topic tag.
+
+    zodiac_constellations=True also adds the 12 zodiac constellations as star
+    charts of their own (key "const:<name>"), next to the engraved signs."""
     out = []
     for sid, name, glyph, start, end, element, ruler, ckey in SIGNS:
         out.append({"key": "sign:" + sid, "kind": "sign", "name": name, "glyph": glyph,
@@ -139,7 +142,7 @@ def all_subjects():
                     "icon": icon, "community": "manifestation"})
     zodiac_keys = {s[7] for s in SIGNS}
     for ckey, (name, ra, dec, *_rest) in CONSTELLATIONS.items():
-        if ckey in zodiac_keys:
+        if ckey in zodiac_keys and not zodiac_constellations:
             continue
         out.append({"key": "const:" + ckey, "kind": "constellation", "name": name.upper(),
                     "subtitle": f"RA {ra} · DEC {dec}", "constellation": ckey, "community": "astrology"})

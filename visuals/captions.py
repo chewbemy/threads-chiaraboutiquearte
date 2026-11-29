@@ -33,6 +33,18 @@ CONSTELLATION_LINES = {
     "corona_borealis": "the crown of Ariadne, a small half circle of stars",
     "ursa_minor": "the little bear holding Polaris, the star that does not move",
     "draco": "the dragon coiled around the pole, guardian of the golden apples",
+    "aries": "the ram with the golden fleece, first of the old zodiac",
+    "taurus": "the bull who carries the Pleiades on his shoulder",
+    "gemini": "the twins Castor and Pollux, side by side in the winter sky",
+    "cancer": "the crab, keeper of the Beehive star cluster",
+    "leo": "the lion, his mane traced by a sickle of stars",
+    "virgo": "the maiden holding Spica, the ear of wheat",
+    "libra": "the scales, the only sign of the zodiac that is an object",
+    "scorpius": "the scorpion with red Antares beating at its heart",
+    "sagittarius": "the archer aiming at the heart of the Milky Way",
+    "capricornus": "the sea-goat, half mountain climber, half creature of the deep",
+    "aquarius": "the water bearer pouring a river of stars",
+    "pisces": "the two fishes tied together by a golden cord",
 }
 
 TEMPLATES = {

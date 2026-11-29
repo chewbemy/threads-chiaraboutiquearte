@@ -1,5 +1,5 @@
 {
-  "counter": 77,
+  "counter": 78,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -805,6 +805,17 @@
       "community": null,
       "thread_id": "18125774200941884",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T13:02:57+00:00",
+      "text": "Cygnus\n\nSome stars have been telling the same story for millennia. Cygnus: the swan flying along the Milky Way with open wings.\n\nRead it, then close your eyes for three breaths.\n\n💫",
+      "pillar": "visual:constellation",
+      "format": "video",
+      "subject": "const:cygnus",
+      "product": "journal2027",
+      "community": "astrology",
+      "thread_id": "18607831768071347",
+      "reply_id": "18117599687127286"
     }
   ],
   "ghosts": [

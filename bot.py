@@ -528,19 +528,33 @@ def run_visual(state, now):
     recent = state["posts"]
     counter = state["counter"] + 1
     history = [p.get("subject") for p in recent if p.get("subject")]
-    subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
-                           kinds=vis.get("kinds"), zodiac_constellations=vis.get("zodiac_constellations", False))
-
     communities = {c["id"]: c for c in CONFIG.get("communities", []) if c.get("active", True)}
     every = CONFIG.get("community_every", 0)
-    if focus().get("community") in communities:
-        community = communities[focus()["community"]]
+
+    # focus.share: most posts are zodiac signs / constellations in Astrology Threads (with the
+    # pack link); the rest are tests: other subjects (tarot, moon, planets, elements) in the
+    # other communities, without links, to keep learning what else works.
+    share = focus().get("share", 1.0) if focus() else 1.0
+    testing = bool(focus()) and rng.random() >= share
+    if testing:
+        focus_kinds = set(vis.get("kinds") or [])
+        test_kinds = [k for k in ("tarot", "moon", "planet", "element") if k not in focus_kinds]
+        subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
+                               kinds=test_kinds or None)
+        others = [c for cid, c in communities.items() if cid != focus().get("community")]
+        community = pick_rotating(others, [p for p in recent if p.get("test") and p.get("community")],
+                                  "community") if others else None
     else:
-        community = communities.get(subject["community"]) if every and counter % every == 0 else None
+        subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
+                               kinds=vis.get("kinds"), zodiac_constellations=vis.get("zodiac_constellations", False))
+        if focus().get("community") in communities:
+            community = communities[focus()["community"]]
+        else:
+            community = communities.get(subject["community"]) if every and counter % every == 0 else None
 
     product = None
     link_every = CONFIG.get("link_every", 0)
-    products = focus_products()
+    products = [] if testing else focus_products()
     if links_allowed(state, now) and products and link_every and counter % link_every == 0:
         wanted = set(VISUAL_COMMUNITY_PILLARS.get(subject["community"], []))
         pool = [p for p in products if set(p["pillars"]) & wanted] or products
@@ -567,7 +581,7 @@ def run_visual(state, now):
         intro = captions.make_reply_intro(palette, rng)
     reply = build_reply(intro, product) if product else ""
 
-    log(f"Post #{counter} | VIDEO {subject['key']} | "
+    log(f"Post #{counter} | {'TEST ' if testing else ''}VIDEO {subject['key']} | "
         f"{'community: ' + community['topic_tag'] if community else 'profile post'} | "
         f"product: {product['id'] if product else '-'}")
     log("\n--- CAPTION ---\n" + caption)
@@ -595,6 +609,7 @@ def run_visual(state, now):
         "date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "text": caption,
         "pillar": "visual:" + subject["kind"],
+        "test": testing,
         "format": "video",
         "subject": subject["key"],
         "product": product["id"] if product else None,

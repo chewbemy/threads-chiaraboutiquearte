@@ -334,6 +334,7 @@
       "astrology"
     ],
     "product": "zodiac_pack",
-    "note": "Every post goes to Astrology Threads and is a zodiac sign or a constellation; every link reply points to the zodiac video pack (no links while that product is inactive). Remove this block to go back to the old mix."
+    "note": "75% of posts (share) are zodiac signs or constellations in Astrology Threads, and the link replies (one post in three) point only to the zodiac video pack. The other 25% are tests without links: tarot, moon, planets and elements in the other communities. Remove this block to go back to the old mix.",
+    "share": 0.75
   }
 }

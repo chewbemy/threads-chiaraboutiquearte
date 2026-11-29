@@ -130,7 +130,8 @@ Con `"visual": {"enabled": true}` in `config.json` ogni post normale diventa un 
 Il blocco `"focus"` in `config.json` concentra il bot su ciò che funziona meglio:
 
 - **Soggetti**: solo segni zodiacali (figura incisa) e costellazioni (le 12 dello zodiaco come carte stellari più Orione, Orsa Maggiore, Cassiopea e le altre). Si sceglie con `visual.kinds` e `visual.zodiac_constellations`.
-- **Community**: ogni post va in **Astrology Threads** (`focus.community`).
+- **Community**: il 75% dei post (`focus.share` = 0.75) va in **Astrology Threads** (`focus.community`).
+- **Test (25%)**: gli altri post provano soggetti diversi (tarocchi, luna, pianeti, elementi) nelle altre community (Mindfulness, Meditation, Manifestation, Law of Assumption), a rotazione e senza link. Nello stato sono segnati con `"test": true`, così si può vedere cosa funziona.
 - **Link**: il primo commento, un post su tre (`link_every` = 3), porta solo al **pack di video animati dello zodiaco** su Etsy (`focus.product` = `zodiac_pack`), con il codice CHIARA20. Le frasi del commento sono in `products → zodiac_pack → reply_intros`.
 - Finché `zodiac_pack` ha `"active": false` o l'`url` vuoto, il bot pubblica senza link: si accende scrivendo l'indirizzo dell'inserzione e mettendo `"active": true`.
 - Se un video non riesce, il post di testo di riserva resta sul tema astrologia e nella stessa community.

@@ -1,5 +1,5 @@
 {
-  "counter": 90,
+  "counter": 91,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -952,6 +952,18 @@
       "community": "astrology",
       "thread_id": "17999301459113302",
       "reply_id": "18137045935748621"
+    },
+    {
+      "date": "2026-11-29T19:32:12+00:00",
+      "text": "VI · The Lovers\n\nSit with The Lovers for a minute. What does union mean for you right now?\n\nBreathe in, read it twice.\n\n🌟💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_lovers",
+      "product": null,
+      "community": "manifestation",
+      "thread_id": "18092704781274267",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 82,
+  "counter": 83,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -858,6 +858,17 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17929869684199540",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T15:31:55+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\n💜 Journal prompt for Cancer energy: Who makes you feel at home, and when did you last tell them?\n\nHold onto this energy today. 🔮 💫",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18239352820319707",
       "reply_id": null
     }
   ],

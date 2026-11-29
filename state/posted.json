@@ -1,5 +1,5 @@
 {
-  "counter": 80,
+  "counter": 81,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -838,6 +838,16 @@
       "community": "astrology",
       "thread_id": "18120917287800627",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T14:32:11+00:00",
+      "text": "🌟 Two-minute sign swap.\n\n1. Pick a zodiac sign that isn't yours, ideally one you find a bit hard to understand.\n2. Write one quality it's known for. Say, Virgo's care, or Aries' quick start.\n3. Write one small place today where you could borrow that quality for ten minutes.\n\nYou're not changing who you are. You're trying on another way to move. 💜",
+      "pillar": "astrology",
+      "format": "micro_practice",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18137474785755974",
+      "reply_id": "17992989375089434"
     }
   ],
   "ghosts": [
@@ -870,6 +880,11 @@
       "date": "2026-11-28T14:31:13+00:00",
       "text": "What's one thing you're thankful for today that you almost didn't notice? A smell, a message, a quiet moment. One line is enough. ⭐",
       "thread_id": "18137885068761122"
+    },
+    {
+      "date": "2026-11-29T14:31:16+00:00",
+      "text": "If your inner voice could whisper just one word to you this week, what would you want it to be? 🔮",
+      "thread_id": "17961065418314132"
     }
   ],
   "started": "2026-11-23"

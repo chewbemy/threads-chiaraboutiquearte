@@ -1,5 +1,5 @@
 {
-  "counter": 86,
+  "counter": 87,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -903,6 +903,18 @@
       "product": null,
       "community": "mindfulness",
       "thread_id": "18085325852374956",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T17:31:57+00:00",
+      "text": "XIV · Temperance\n\nPull this card and breathe. Balance, moderation, flow.\n\nSend it to someone who needs the reminder. 💫 🔮 ✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:temperance",
+      "product": null,
+      "community": "meditation",
+      "thread_id": "18649675222041066",
       "reply_id": null
     }
   ],

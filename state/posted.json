@@ -1,5 +1,5 @@
 {
-  "counter": 81,
+  "counter": 82,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -848,6 +848,17 @@
       "community": "astrology",
       "thread_id": "18137474785755974",
       "reply_id": "17992989375089434"
+    },
+    {
+      "date": "2026-11-29T15:02:11+00:00",
+      "text": "Cancer\n\nCancer: the crab, keeper of the Beehive star cluster.\n\n🔮✨",
+      "pillar": "visual:constellation",
+      "format": "video",
+      "subject": "const:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17929869684199540",
+      "reply_id": null
     }
   ],
   "ghosts": [

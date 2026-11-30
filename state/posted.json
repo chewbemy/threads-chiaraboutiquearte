@@ -1,5 +1,5 @@
 {
-  "counter": 118,
+  "counter": 119,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1283,6 +1283,18 @@
       "product": null,
       "community": "manifestation",
       "thread_id": "18102000662101769",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T21:32:17+00:00",
+      "text": "Capricornus\n\nTonight's star story is Capricornus, the sea-goat, half mountain climber, half creature of the deep.\n\nBreathe in, read it twice. 💫 💜",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:capricornus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18135482845754706",
       "reply_id": null
     }
   ],

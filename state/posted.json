@@ -1,5 +1,5 @@
 {
-  "counter": 134,
+  "counter": 135,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1474,6 +1474,18 @@
       "community": "astrology",
       "thread_id": "18178451017492508",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T17:32:03+00:00",
+      "text": "Andromeda\n\n💜 Make a wish on Andromeda, the princess chained to the rocks, and the galaxy that bears her name.\n\nSave this for the day you need it.",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:andromeda",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18351562792251161",
+      "reply_id": "17983150118916825"
     }
   ],
   "ghosts": [

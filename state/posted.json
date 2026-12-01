@@ -1,5 +1,5 @@
 {
-  "counter": 123,
+  "counter": 124,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1344,6 +1344,18 @@
       "community": "astrology",
       "thread_id": "18106558022639382",
       "reply_id": "18181170208455265"
+    },
+    {
+      "date": "2026-12-01T12:02:26+00:00",
+      "text": "Taurus\n\nLook up tonight and find Taurus, the bull who carries the Pleiades on his shoulder.\n\n💜💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17973121328964866",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 124,
+  "counter": 125,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1355,6 +1355,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17973121328964866",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T12:33:19+00:00",
+      "text": "Leo\n\nAncient sailors read Leo like a map: the lion, his mane traced by a sickle of stars.\n\nRead it, then close your eyes for three breaths. 🔮 🌟 ✨",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17924604756459586",
       "reply_id": null
     }
   ],

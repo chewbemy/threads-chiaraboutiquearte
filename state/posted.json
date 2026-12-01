@@ -1,5 +1,5 @@
 {
-  "counter": 138,
+  "counter": 139,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1522,6 +1522,18 @@
       "community": "astrology",
       "thread_id": "18156208438540408",
       "reply_id": "18130382536897741"
+    },
+    {
+      "date": "2026-12-01T19:32:07+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nA soft note for Cancer: Who makes you feel at home, and when did you last tell them?\n\nRead it, then close your eyes for three breaths. 🌟 🔮 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18123032051000951",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 142,
+  "counter": 143,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1569,6 +1569,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17890750611690311",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T21:32:07+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nPisces affirmation: “My dreams are messages worth listening to.” ⭐ 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18227021335337097",
       "reply_id": null
     }
   ],

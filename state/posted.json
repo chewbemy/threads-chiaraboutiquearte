@@ -1,5 +1,5 @@
 {
-  "counter": 137,
+  "counter": 138,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1510,6 +1510,18 @@
       "community": "astrology",
       "thread_id": "18036788594886222",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T19:02:21+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nBorn between Aug 23 – Sep 22? Then you know: precise first, quietly wise always. ⭐ 💫 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18156208438540408",
+      "reply_id": "18130382536897741"
     }
   ],
   "ghosts": [

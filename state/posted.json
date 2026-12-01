@@ -1,5 +1,5 @@
 {
-  "counter": 141,
+  "counter": 142,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1558,6 +1558,18 @@
       "community": "astrology",
       "thread_id": "18121559215819559",
       "reply_id": "18203995582382991"
+    },
+    {
+      "date": "2026-12-01T21:02:31+00:00",
+      "text": "Corona Borealis\n\nSome stars have been telling the same story for millennia. Corona Borealis: the crown of Ariadne, a small half circle of stars.\n\nSend it to someone who needs the reminder. 💫 ✨",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:corona_borealis",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17890750611690311",
+      "reply_id": null
     }
   ],
   "ghosts": [

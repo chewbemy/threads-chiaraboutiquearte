@@ -519,6 +519,12 @@ def publish_video(video_url, text, topic_tag=None, wait_max=300):
     raise RuntimeError("Threads did not finish processing the video in time")
 
 
+class _LibraryDone(Exception):
+    def __init__(self, thread_id):
+        super().__init__(thread_id)
+        self.thread_id = thread_id
+
+
 def run_visual(state, now):
     from visuals import captions, render
     from visuals.pick import pick_subject
@@ -544,6 +550,8 @@ def run_visual(state, now):
         others = [c for cid, c in communities.items() if cid != focus().get("community")]
         community = pick_rotating(others, [p for p in recent if p.get("test") and p.get("community")],
                                   "community") if others else None
+        if subject["kind"] == "tarot" and "tarot" in communities:
+            community = communities["tarot"]
     else:
         subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
                                kinds=vis.get("kinds"), zodiac_constellations=vis.get("zodiac_constellations", False))
@@ -591,7 +599,18 @@ def run_visual(state, now):
     media_dir = ROOT / vis.get("media_dir", "media")
     media_dir.mkdir(exist_ok=True)
     path = media_dir / f"{now.strftime('%Y%m%d-%H%M%S')}-{subject['key'].replace(':', '-')}.mp4"
+    library = vis.get("library") or {}
     try:
+        if subject["key"] in library:
+            # pre-rendered "engraving v4" video (gold on violet), already hosted: no render, no push
+            url = library[subject["key"]]
+            log(f"Library video for {subject['key']}: {url}")
+            if DRY_RUN:
+                log("\nDRY_RUN=1: nothing published, state not saved.")
+                return 0
+            wait_for_url(url)
+            thread_id = publish_video(url, caption, topic_tag=community["topic_tag"] if community else None)
+            raise _LibraryDone(thread_id)
         t0 = time.time()
         render.render(subject, rng.randrange(10 ** 9), str(path))
         log(f"Rendered {path.name} in {time.time() - t0:.0f}s ({path.stat().st_size // 1024} KB)")
@@ -602,6 +621,8 @@ def run_visual(state, now):
         url = media_url(str(path.relative_to(ROOT)), sha)
         wait_for_url(url)
         thread_id = publish_video(url, caption, topic_tag=community["topic_tag"] if community else None)
+    except _LibraryDone as done:
+        thread_id = done.thread_id
     except Exception as exc:  # nothing was published: the caller falls back to a text post
         raise VisualFallback(str(exc)) from exc
     log(f"\nPublished video post {thread_id}")

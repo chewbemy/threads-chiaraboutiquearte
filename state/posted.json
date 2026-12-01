@@ -1,5 +1,5 @@
 {
-  "counter": 125,
+  "counter": 126,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1368,6 +1368,18 @@
       "community": "astrology",
       "thread_id": "17924604756459586",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T13:02:38+00:00",
+      "text": "Sagittarius\n\n💫 Sagittarius: the archer aiming at the heart of the Milky Way. ✨ 🌟",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18440286682150605",
+      "reply_id": "17922515160522185"
     }
   ],
   "ghosts": [

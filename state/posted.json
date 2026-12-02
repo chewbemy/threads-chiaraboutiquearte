@@ -1,5 +1,5 @@
 {
-  "counter": 150,
+  "counter": 151,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1666,6 +1666,18 @@
       "community": "astrology",
       "thread_id": "18109928606339924",
       "reply_id": "18646978645026329"
+    },
+    {
+      "date": "2026-12-02T13:32:02+00:00",
+      "text": "Pegasus\n\nTonight's star story is Pegasus, the winged horse, its great square marking autumn nights.\n\nYour daily dose of stardust.\n\n💜💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:pegasus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18083920646397877",
+      "reply_id": null
     }
   ],
   "ghosts": [

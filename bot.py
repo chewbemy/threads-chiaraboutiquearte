@@ -545,6 +545,9 @@ def run_visual(state, now):
     if testing:
         focus_kinds = set(vis.get("kinds") or [])
         test_kinds = [k for k in ("tarot", "moon", "planet", "element") if k not in focus_kinds]
+        # half of the tests are Major Arcana (tarot deck on Etsy, Tarot Threads community)
+        if "tarot" in test_kinds and rng.random() < 0.5:
+            test_kinds = ["tarot"]
         subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
                                kinds=test_kinds or None)
         others = [c for cid, c in communities.items() if cid != focus().get("community")]
@@ -563,6 +566,8 @@ def run_visual(state, now):
     product = None
     link_every = CONFIG.get("link_every", 0)
     products = [] if testing else focus_products()
+    if testing and subject["kind"] == "tarot":
+        products = [p for p in CONFIG.get("products", []) if p.get("active", True) and "tarot" in p.get("pillars", [])]
     if links_allowed(state, now) and products and link_every and counter % link_every == 0:
         wanted = set(VISUAL_COMMUNITY_PILLARS.get(subject["community"], []))
         pool = [p for p in products if set(p["pillars"]) & wanted] or products

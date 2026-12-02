@@ -546,7 +546,7 @@ def run_visual(state, now):
         focus_kinds = set(vis.get("kinds") or [])
         test_kinds = [k for k in ("tarot", "moon", "planet", "element") if k not in focus_kinds]
         # half of the tests are Major Arcana (tarot deck on Etsy, Tarot Threads community)
-        if "tarot" in test_kinds and rng.random() < 0.5:
+        if "tarot" in test_kinds and rng.random() < vis.get("tarot_test_share", 0.5):
             test_kinds = ["tarot"]
         subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
                                kinds=test_kinds or None)
@@ -556,8 +556,14 @@ def run_visual(state, now):
         if subject["kind"] == "tarot" and "tarot" in communities:
             community = communities["tarot"]
     else:
-        subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
-                               kinds=vis.get("kinds"), zodiac_constellations=vis.get("zodiac_constellations", False))
+        # the new engraving videos (signs) get most of the focus posts; signs may repeat
+        # after a few posts (good ones are worth reposting), constellations fill the rest
+        if "sign" in (vis.get("kinds") or []) and rng.random() < vis.get("sign_share", 0.5):
+            subject = pick_subject(history, today=now.date(), avoid_last=vis.get("sign_avoid_last", 6),
+                                   rng=rng, kinds=["sign"])
+        else:
+            subject = pick_subject(history, today=now.date(), avoid_last=vis.get("avoid_last", 30), rng=rng,
+                                   kinds=vis.get("kinds"), zodiac_constellations=vis.get("zodiac_constellations", False))
         if focus().get("community") in communities:
             community = communities[focus()["community"]]
         else:

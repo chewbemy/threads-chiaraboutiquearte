@@ -1,5 +1,5 @@
 {
-  "counter": 163,
+  "counter": 164,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1817,6 +1817,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18115226831240288",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T20:02:26+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\n✨ A air sign ruled by Mercury. Endlessly talkative, quick, curious. 🌟 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18101674895690934",
       "reply_id": null
     }
   ],

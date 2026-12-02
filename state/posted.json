@@ -1,5 +1,5 @@
 {
-  "counter": 162,
+  "counter": 163,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1806,6 +1806,18 @@
       "community": "tarot",
       "thread_id": "17948893722369607",
       "reply_id": "18158175583543950"
+    },
+    {
+      "date": "2026-12-02T19:31:50+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\n✨ If you are a Virgo, this one is yours. Save it for your season.\n\nHold onto this energy today. 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18115226831240288",
+      "reply_id": null
     }
   ],
   "ghosts": [

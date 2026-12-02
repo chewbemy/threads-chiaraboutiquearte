@@ -1,5 +1,5 @@
 {
-  "counter": 159,
+  "counter": 160,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1770,6 +1770,18 @@
       "community": "astrology",
       "thread_id": "18185098084438308",
       "reply_id": "18148276009578880"
+    },
+    {
+      "date": "2026-12-02T18:01:59+00:00",
+      "text": "XIV · Temperance\n\nSit with Temperance for a minute. What does balance mean for you right now?\n\nSave this for the day you need it. 💜 💫 ✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:temperance",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18123354301962443",
+      "reply_id": null
     }
   ],
   "ghosts": [

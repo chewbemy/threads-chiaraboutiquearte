@@ -1,5 +1,5 @@
 {
-  "counter": 169,
+  "counter": 170,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1889,6 +1889,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18080982935758245",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T23:02:05+00:00",
+      "text": "III · The Empress\n\nAffirmation from The Empress: “I welcome abundance into my life.”\n\n💜💫✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_empress",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17927955732449197",
       "reply_id": null
     }
   ],

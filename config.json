@@ -370,6 +370,23 @@
         "intuition"
       ],
       "active": false
+    },
+    {
+      "id": "tarot_deck",
+      "name": "Printable Major Arcana Tarot Deck",
+      "brief": "22 printable Major Arcana cards in gold engraving on a violet starry sky, with a matching card back and print-ready PDF sheets",
+      "url": "https://www.etsy.com/listing/4630212456",
+      "pillars": [
+        "tarot"
+      ],
+      "active": true,
+      "reply_intros": [
+        "This card and the other 21 Major Arcana are in my printable tarot deck:",
+        "Want the whole deck in gold and violet? All 22 Major Arcana, ready to print at home:",
+        "The full Major Arcana in this style, printable with a matching card back:",
+        "If this card speaks to you, the complete printable deck is here:",
+        "All 22 Major Arcana, engraved in gold on a violet night sky:"
+      ]
     }
   ],
   "focus": {

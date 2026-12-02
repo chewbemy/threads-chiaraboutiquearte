@@ -1,5 +1,5 @@
 {
-  "counter": 152,
+  "counter": 153,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1688,6 +1688,16 @@
       "community": "astrology",
       "thread_id": "18119410424588645",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T14:32:20+00:00",
+      "text": "Try this tonight, before sleep. 🔮\n\nThink of the four elements as four ways your day could have felt. Fire: spark. Earth: steady. Air: space. Water: rest.\n\nWhich one did you run low on today? Write it down, then add one small way to give it to yourself tomorrow. A window open. A slow walk. A warm cup.\n\nYou are not fixing anything. Just listening. 💜",
+      "pillar": "astrology",
+      "format": "tonight",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18140887450646827",
+      "reply_id": "17947624290090531"
     }
   ],
   "ghosts": [
@@ -1735,6 +1745,11 @@
       "date": "2026-12-01T14:31:33+00:00",
       "text": "What's one thing you want more of in your life this year? Maybe more calm, more courage, more play. Just one word or line. 💜",
       "thread_id": "18104065649076161"
+    },
+    {
+      "date": "2026-12-02T14:31:24+00:00",
+      "text": "What did you love as a kid that your grown-up self still needs? ✨ A game, a place, a feeling. One line is fine. 💜",
+      "thread_id": "17929128120205990"
     }
   ],
   "started": "2026-11-23"

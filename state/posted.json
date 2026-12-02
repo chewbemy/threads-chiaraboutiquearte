@@ -1,5 +1,5 @@
 {
-  "counter": 151,
+  "counter": 152,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1677,6 +1677,16 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18083920646397877",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T14:02:34+00:00",
+      "text": "Myth: your sign tells you who you are.\n\nTruth: it works better as a question. Take one trait you were told fits your sign. Write down a moment this month when it felt true, and a moment when it didn't.\n\nThe second list is often where you learn the most. 🔮",
+      "pillar": "astrology",
+      "format": "myth",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18119410424588645",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 167,
+  "counter": 168,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1866,6 +1866,18 @@
       "community": "astrology",
       "thread_id": "18151471126586164",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T22:02:07+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nThe Cancer way of loving: intuitive, deeply caring, all in.\n\nPause here for a moment. 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18123739945966900",
+      "reply_id": "17981163591185827"
     }
   ],
   "ghosts": [

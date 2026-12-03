@@ -1,5 +1,5 @@
 {
-  "counter": 186,
+  "counter": 187,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2090,6 +2090,18 @@
       "community": "astrology",
       "thread_id": "18455391310126331",
       "reply_id": "18483856483138084"
+    },
+    {
+      "date": "2026-12-03T20:02:11+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n🔮 A fire sign ruled by Jupiter. Free, optimistic, always seeking meaning.\n\nWritten in the stars, delivered to you. ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18137448487671680",
+      "reply_id": null
     }
   ],
   "ghosts": [

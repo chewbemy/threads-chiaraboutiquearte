@@ -1,5 +1,5 @@
 {
-  "counter": 180,
+  "counter": 181,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2018,6 +2018,18 @@
       "community": "astrology",
       "thread_id": "18257800201309521",
       "reply_id": "18124499105070685"
+    },
+    {
+      "date": "2026-12-03T17:03:49+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nJournal prompt for Taurus energy: What small comfort makes you feel truly safe?\n\n🔮🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18124570696753037",
+      "reply_id": null
     }
   ],
   "ghosts": [

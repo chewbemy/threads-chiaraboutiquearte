@@ -1,5 +1,5 @@
 {
-  "counter": 173,
+  "counter": 174,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1938,6 +1938,18 @@
       "community": "astrology",
       "thread_id": "17997805722100117",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T13:02:02+00:00",
+      "text": "XIX · The Sun\n\nWhen The Sun appears, it rarely whispers. It speaks of joy and vitality.\n\n💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_sun",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "17968817880211290",
+      "reply_id": "18195516478409078"
     }
   ],
   "ghosts": [

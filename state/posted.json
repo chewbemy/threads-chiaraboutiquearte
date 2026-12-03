@@ -1,5 +1,5 @@
 {
-  "counter": 187,
+  "counter": 188,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2101,6 +2101,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18137448487671680",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T20:32:21+00:00",
+      "text": "Leo\n\nTonight's star story is Leo, the lion, his mane traced by a sickle of stars.\n\nKeep this one close.\n\n⭐",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18133552933622457",
       "reply_id": null
     }
   ],

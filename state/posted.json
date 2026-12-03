@@ -1,5 +1,5 @@
 {
-  "counter": 176,
+  "counter": 177,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1974,6 +1974,16 @@
       "community": "tarot",
       "thread_id": "18228220342338904",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T14:32:10+00:00",
+      "text": "Read the description of a sign that isn't yours. Notice which line makes you flinch, and which one makes you a little envious.\n\nNeither reaction is a verdict. Both just show what you value and what you guard.\n\nWhich line was it for you? ⭐",
+      "pillar": "astrology",
+      "format": "question",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18082170284741965",
+      "reply_id": "18035405486714058"
     }
   ],
   "ghosts": [
@@ -2026,6 +2036,11 @@
       "date": "2026-12-02T14:31:24+00:00",
       "text": "What did you love as a kid that your grown-up self still needs? ✨ A game, a place, a feeling. One line is fine. 💜",
       "thread_id": "17929128120205990"
+    },
+    {
+      "date": "2026-12-03T14:31:24+00:00",
+      "text": "What's a color that feels like you right now? And what does it say about your mood? One line is enough. 🌟",
+      "thread_id": "17977771317178288"
     }
   ],
   "started": "2026-11-23"

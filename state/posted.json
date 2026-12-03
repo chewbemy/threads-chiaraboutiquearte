@@ -1,5 +1,5 @@
 {
-  "counter": 193,
+  "counter": 194,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2173,6 +2173,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17915961519666609",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T23:31:44+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nTo every Leo: you are radiant and brave of heart. Never let anyone dim that.\n\nWritten in the stars, delivered to you.\n\n🌟✨⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17999384286022239",
       "reply_id": null
     }
   ],

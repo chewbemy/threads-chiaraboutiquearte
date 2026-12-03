@@ -1,5 +1,5 @@
 {
-  "counter": 182,
+  "counter": 183,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2042,6 +2042,18 @@
       "community": "assumption",
       "thread_id": "18148261042594354",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T18:02:09+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nA fire sign ruled by Mars. Bold, fearless, direct.\n\nHold onto this energy today.\n\n⭐🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17914129449666522",
+      "reply_id": "17916900702560901"
     }
   ],
   "ghosts": [

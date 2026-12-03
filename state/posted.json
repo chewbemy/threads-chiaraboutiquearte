@@ -1,5 +1,5 @@
 {
-  "counter": 171,
+  "counter": 172,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -1914,6 +1914,18 @@
       "community": "tarot",
       "thread_id": "18121873240998045",
       "reply_id": "18149326804515363"
+    },
+    {
+      "date": "2026-12-03T12:02:06+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nLeo in three words: radiant, brave of heart, warm.\n\nPause here for a moment. 💫 ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18110813071969036",
+      "reply_id": null
     }
   ],
   "ghosts": [

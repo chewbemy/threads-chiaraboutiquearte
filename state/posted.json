@@ -1,5 +1,5 @@
 {
-  "counter": 184,
+  "counter": 185,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2065,6 +2065,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18099831887693830",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T19:02:28+00:00",
+      "text": "Ursa Minor\n\nLook up tonight and find Ursa Minor, the little bear holding Polaris, the star that does not move.\n\nRead it, then close your eyes for three breaths. 💫 ✨ 🌟",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:ursa_minor",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18123400510785293",
       "reply_id": null
     }
   ],

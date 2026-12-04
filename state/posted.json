@@ -1,5 +1,5 @@
 {
-  "counter": 199,
+  "counter": 200,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2246,6 +2246,18 @@
       "community": "astrology",
       "thread_id": "18096072398233128",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T14:31:59+00:00",
+      "text": "Scorpio · Oct 23 – Nov 21\n\nRepeat after me, Scorpio: “I let go of what no longer deserves my energy.”\n\nWritten in the stars, delivered to you.\n\n💫🌟🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:scorpio",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18117977198034636",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -2303,6 +2315,11 @@
       "date": "2026-12-03T14:31:24+00:00",
       "text": "What's a color that feels like you right now? And what does it say about your mood? One line is enough. 🌟",
       "thread_id": "17977771317178288"
+    },
+    {
+      "date": "2026-12-04T14:31:22+00:00",
+      "text": "What's a place, real or imagined, where you feel most like yourself? Just name it, no need to explain. 💫",
+      "thread_id": "17887575141527594"
     }
   ],
   "started": "2026-11-23"

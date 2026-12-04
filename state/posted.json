@@ -1,5 +1,5 @@
 {
-  "counter": 209,
+  "counter": 210,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2366,6 +2366,18 @@
       "community": "astrology",
       "thread_id": "18147724444590536",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T22:02:26+00:00",
+      "text": "Aquarius\n\nAncient sailors read Aquarius like a map: the water bearer pouring a river of stars.\n\nSave this for the day you need it.\n\n✨",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:aquarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17995068974859651",
+      "reply_id": "18479020516140340"
     }
   ],
   "ghosts": [

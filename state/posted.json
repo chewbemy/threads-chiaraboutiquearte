@@ -1,5 +1,5 @@
 {
-  "counter": 197,
+  "counter": 198,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2222,6 +2222,18 @@
       "community": "tarot",
       "thread_id": "18122716798778395",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T13:32:23+00:00",
+      "text": "Virgo\n\nAncient sailors read Virgo like a map: the maiden holding Spica, the ear of wheat. ✨ 💜 💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:virgo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18659957494012966",
+      "reply_id": "18097897037660626"
     }
   ],
   "ghosts": [

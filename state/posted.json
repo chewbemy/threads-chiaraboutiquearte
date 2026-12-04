@@ -1,5 +1,5 @@
 {
-  "counter": 210,
+  "counter": 211,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2378,6 +2378,18 @@
       "community": "astrology",
       "thread_id": "17995068974859651",
       "reply_id": "18479020516140340"
+    },
+    {
+      "date": "2026-12-04T22:32:59+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n⭐ Repeat after me, Sagittarius: “Every horizon I chase brings me closer to myself.” ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17933108628439387",
+      "reply_id": null
     }
   ],
   "ghosts": [

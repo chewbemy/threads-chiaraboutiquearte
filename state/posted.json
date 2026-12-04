@@ -1,5 +1,5 @@
 {
-  "counter": 208,
+  "counter": 209,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2353,6 +2353,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18019229993968337",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T21:01:57+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nA water sign ruled by Moon. Protective, intuitive, deeply caring.\n\nKeep this one close.\n\n🌟💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18147724444590536",
       "reply_id": null
     }
   ],

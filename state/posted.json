@@ -1,5 +1,5 @@
 {
-  "counter": 211,
+  "counter": 212,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2389,6 +2389,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17933108628439387",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T23:02:09+00:00",
+      "text": "IV · The Emperor\n\nThe Emperor reminds you that stability is allowed.\n\nYour daily dose of stardust.\n\n💜💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_emperor",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18502978717111692",
       "reply_id": null
     }
   ],

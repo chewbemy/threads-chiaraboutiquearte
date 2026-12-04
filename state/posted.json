@@ -1,5 +1,5 @@
 {
-  "counter": 201,
+  "counter": 202,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2270,6 +2270,18 @@
       "community": "astrology",
       "thread_id": "18136442515682927",
       "reply_id": "18103350137673942"
+    },
+    {
+      "date": "2026-12-04T15:31:51+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nLeo affirmation: “I am allowed to take up space and shine.”\n\nHold onto this energy today. ✨ ⭐ 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18104578079415802",
+      "reply_id": null
     }
   ],
   "ghosts": [

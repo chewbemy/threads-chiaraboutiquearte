@@ -1,5 +1,5 @@
 {
-  "counter": 198,
+  "counter": 199,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2234,6 +2234,18 @@
       "community": "astrology",
       "thread_id": "18659957494012966",
       "reply_id": "18097897037660626"
+    },
+    {
+      "date": "2026-12-04T14:02:11+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius season is a reminder to be free, even for a day.\n\nScreenshot it, set it as your wallpaper.\n\n✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18096072398233128",
+      "reply_id": null
     }
   ],
   "ghosts": [

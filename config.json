@@ -1,11 +1,11 @@
 {
   "model": "claude-sonnet-5-5",
   "active_hours_utc": {
-    "start": 12,
-    "end": 24
+    "start": 11,
+    "end": 4
   },
   "min_gap_minutes": 20,
-  "max_posts_per_24h": 24,
+  "max_posts_per_24h": 32,
   "ramp": {
     "enabled": true,
     "posts_per_day": [
@@ -14,9 +14,19 @@
       11,
       14,
       17,
-      20
+      20,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      26,
+      28,
+      30
     ],
-    "links_from_day": 3
+    "links_from_day": 3,
+    "note": "Dec 2026: scale from 24 to 32 posts/day (+2/day from Dec 5), window 11:00-04:00 UTC to reach the US evening. Threads allows 250 API posts/24h; with the cron-job.org trigger every 30 min the window holds at most 34 posts."
   },
   "visual": {
     "enabled": true,

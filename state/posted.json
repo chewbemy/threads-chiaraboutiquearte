@@ -1,5 +1,5 @@
 {
-  "counter": 195,
+  "counter": 196,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2198,6 +2198,18 @@
       "community": "tarot",
       "thread_id": "18128900504011960",
       "reply_id": "17895441099453725"
+    },
+    {
+      "date": "2026-12-04T12:31:46+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\n💜 Taurus affirmation: “I am allowed to slow down and enjoy what I have built.”\n\nSend it to someone who needs the reminder. 🔮 ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18124347020003676",
+      "reply_id": null
     }
   ],
   "ghosts": [

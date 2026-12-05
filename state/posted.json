@@ -1,5 +1,5 @@
 {
-  "counter": 227,
+  "counter": 228,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2580,6 +2580,18 @@
       "community": "astrology",
       "thread_id": "18078573710757792",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T21:01:51+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nRepeat after me, Pisces: “My dreams are messages worth listening to.”\n\n💜🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18078943517784076",
+      "reply_id": "17958546087038872"
     }
   ],
   "ghosts": [

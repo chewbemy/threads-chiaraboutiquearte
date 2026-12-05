@@ -1,5 +1,5 @@
 {
-  "counter": 215,
+  "counter": 216,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2438,6 +2438,18 @@
       "community": "astrology",
       "thread_id": "18652268851061482",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T13:31:47+00:00",
+      "text": "XXI · The World\n\nToday's card carries three gifts: completion, wholeness and fulfilment.\n\nRead it, then close your eyes for three breaths. 💫 💜",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_world",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18142830202631444",
+      "reply_id": "17923187934497060"
     }
   ],
   "ghosts": [

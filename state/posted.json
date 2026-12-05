@@ -1,5 +1,5 @@
 {
-  "counter": 217,
+  "counter": 218,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2462,6 +2462,16 @@
       "community": "astrology",
       "thread_id": "18653085487015952",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T14:31:59+00:00",
+      "text": "Fire, earth, air and water can work as a mirror. No chart needed. ✨\n\nFire acts. Earth builds. Air thinks. Water feels.\n\nThink of the last hard day you had. Which one did you reach for first, and which one did you leave out? Write for five minutes. 🔮",
+      "pillar": "astrology",
+      "format": "prompt",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18133240189879157",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -2524,6 +2534,11 @@
       "date": "2026-12-04T14:31:22+00:00",
       "text": "What's a place, real or imagined, where you feel most like yourself? Just name it, no need to explain. 💫",
       "thread_id": "17887575141527594"
+    },
+    {
+      "date": "2026-12-05T14:31:09+00:00",
+      "text": "Is there a sign you once ignored that you now wish you'd listened to? Tell me in one line. 🔮",
+      "thread_id": "18440805493196071"
     }
   ],
   "started": "2026-11-23"

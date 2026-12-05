@@ -1,5 +1,5 @@
 {
-  "counter": 228,
+  "counter": 229,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2592,6 +2592,18 @@
       "community": "astrology",
       "thread_id": "18078943517784076",
       "reply_id": "17958546087038872"
+    },
+    {
+      "date": "2026-12-05T21:31:32+00:00",
+      "text": "V · The Hierophant\n\n⭐ Today's card carries three gifts: wisdom, tradition and guidance.\n\nKeep this one close.",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_hierophant",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18350876929280336",
+      "reply_id": null
     }
   ],
   "ghosts": [

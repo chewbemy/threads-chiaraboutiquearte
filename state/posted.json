@@ -1,5 +1,5 @@
 {
-  "counter": 225,
+  "counter": 226,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2556,6 +2556,18 @@
       "community": "tarot",
       "thread_id": "18363512143217808",
       "reply_id": "18366157741219194"
+    },
+    {
+      "date": "2026-12-05T19:31:35+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nA soft note for Sagittarius: Where would you go tomorrow if nothing held you back?\n\nRead it, then close your eyes for three breaths. 💫 ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18083687420397664",
+      "reply_id": null
     }
   ],
   "ghosts": [

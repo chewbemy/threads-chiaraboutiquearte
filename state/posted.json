@@ -1,5 +1,5 @@
 {
-  "counter": 248,
+  "counter": 249,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2832,6 +2832,18 @@
       "community": "tarot",
       "thread_id": "17921864586521190",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T21:01:54+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nAquarius in three words: independent, ahead of their time, visionary. ✨ 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18082591130419936",
+      "reply_id": "18131908225860088"
     }
   ],
   "ghosts": [

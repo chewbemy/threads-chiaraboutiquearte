@@ -1,5 +1,5 @@
 {
-  "counter": 247,
+  "counter": 248,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2819,6 +2819,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18123552539068097",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T20:31:37+00:00",
+      "text": "XII · The Hanged Man\n\nYour sign to stop waiting: The Hanged Man, the card of surrender.\n\nHold onto this energy today.\n\n💫🌟",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_hanged_man",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17921864586521190",
       "reply_id": null
     }
   ],

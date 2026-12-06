@@ -1,5 +1,5 @@
 {
-  "counter": 251,
+  "counter": 252,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2868,6 +2868,18 @@
       "community": "astrology",
       "thread_id": "17979886569153459",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T22:33:26+00:00",
+      "text": "Pisces\n\nPisces: the two fishes tied together by a golden cord.\n\nA little magic for your feed. 🌟 💜",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17912176683330163",
+      "reply_id": "18127109980919019"
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 236,
+  "counter": 237,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2688,6 +2688,18 @@
       "community": "astrology",
       "thread_id": "18161226805577970",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T14:01:40+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nTaurus in three words: sensual, steady, patient.\n\nLet this one stay with you tonight. 💫 ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18351732868253012",
+      "reply_id": "17915520189663642"
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 252,
+  "counter": 253,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2880,6 +2880,18 @@
       "community": "astrology",
       "thread_id": "17912176683330163",
       "reply_id": "18127109980919019"
+    },
+    {
+      "date": "2026-12-06T23:32:07+00:00",
+      "text": "Cygnus\n\n💫 Some stars have been telling the same story for millennia. Cygnus: the swan flying along the Milky Way with open wings.\n\nKeep this one close.",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:cygnus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18136970035746289",
+      "reply_id": null
     }
   ],
   "ghosts": [

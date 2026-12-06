@@ -1,5 +1,5 @@
 {
-  "counter": 250,
+  "counter": 251,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2855,6 +2855,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "17942181342124024",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T22:02:09+00:00",
+      "text": "Pegasus\n\nSome stars have been telling the same story for millennia. Pegasus: the winged horse, its great square marking autumn nights.\n\nA little magic for your feed.\n\n🌟⭐",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:pegasus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17979886569153459",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 238,
+  "counter": 239,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2711,6 +2711,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18116137598590597",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T15:01:54+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nPisces in three words: empathic, dreamy, guided by intuition. 💜 💫 ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18122931052966217",
       "reply_id": null
     }
   ],

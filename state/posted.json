@@ -1,5 +1,5 @@
 {
-  "counter": 270,
+  "counter": 271,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3092,6 +3092,18 @@
       "community": "tarot",
       "thread_id": "18360765961168380",
       "reply_id": "17974366779206576"
+    },
+    {
+      "date": "2026-12-07T21:02:28+00:00",
+      "text": "Virgo\n\nTonight's star story is Virgo, the maiden holding Spica, the ear of wheat.\n\nPause here for a moment. 💜 💫 🔮",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18122586812063768",
+      "reply_id": null
     }
   ],
   "ghosts": [

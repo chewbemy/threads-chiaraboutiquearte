@@ -1,5 +1,5 @@
 {
-  "counter": 256,
+  "counter": 257,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2927,6 +2927,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18083376470725057",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T13:31:40+00:00",
+      "text": "Scorpio · Oct 23 – Nov 21\n\nScorpio in three words: intense, unafraid of the deep, magnetic.\n\nHold onto this energy today. ✨ 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:scorpio",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18124869076985085",
       "reply_id": null
     }
   ],

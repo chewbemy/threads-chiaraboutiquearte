@@ -1,5 +1,5 @@
 {
-  "counter": 259,
+  "counter": 260,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2961,6 +2961,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18511057753100480",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T15:01:56+00:00",
+      "text": "XV · The Devil\n\nToday's card carries three gifts: attachment, shadow and liberation.\n\nPause here for a moment.\n\n⭐",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_devil",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17919118233507887",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 268,
+  "counter": 269,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3067,6 +3067,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18004083192046238",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T20:01:53+00:00",
+      "text": "Scorpio · Oct 23 – Nov 21\n\nIf you are a Scorpio, this one is yours. Save it for your season.\n\nSend it to someone who needs the reminder. 💜 ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:scorpio",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18097638074339693",
       "reply_id": null
     }
   ],

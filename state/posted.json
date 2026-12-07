@@ -1,5 +1,5 @@
 {
-  "counter": 264,
+  "counter": 265,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3020,6 +3020,18 @@
       "community": "astrology",
       "thread_id": "17918472504482509",
       "reply_id": "18120775651820436"
+    },
+    {
+      "date": "2026-12-07T18:01:49+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nThe Virgo way of loving: quietly wise, devoted, all in.\n\nRead it, then close your eyes for three breaths.\n\n✨💜🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18118233038122111",
+      "reply_id": null
     }
   ],
   "ghosts": [

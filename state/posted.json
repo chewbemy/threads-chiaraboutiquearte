@@ -1,5 +1,5 @@
 {
-  "counter": 258,
+  "counter": 259,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -2952,6 +2952,16 @@
       "community": "astrology",
       "thread_id": "18123145435787921",
       "reply_id": "18113024954294682"
+    },
+    {
+      "date": "2026-12-07T14:32:02+00:00",
+      "text": "We read our sign to find what fits.\n\nTry the opposite. Find the one line that doesn't sound like you, and write about it for five minutes. Did you outgrow it? Or did you hide it?\n\nA mirror teaches more when it surprises you. 🔮💜",
+      "pillar": "astrology",
+      "format": "reframe",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18511057753100480",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -3024,6 +3034,11 @@
       "date": "2026-12-06T14:31:12+00:00",
       "text": "💫 What's one kind sentence you'd love to hear today? Something simple, just for you. One line is enough. 💜",
       "thread_id": "18258956512311023"
+    },
+    {
+      "date": "2026-12-07T14:31:14+00:00",
+      "text": "What's one thing you did this week that your future self will quietly thank you for? Tiny counts. 🌟",
+      "thread_id": "17968512012219330"
     }
   ],
   "started": "2026-11-23"

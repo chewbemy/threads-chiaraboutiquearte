@@ -1,5 +1,5 @@
 {
-  "counter": 273,
+  "counter": 274,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3128,6 +3128,18 @@
       "community": "astrology",
       "thread_id": "18646422955048212",
       "reply_id": "17923336398531373"
+    },
+    {
+      "date": "2026-12-07T22:32:11+00:00",
+      "text": "Ursa Major\n\nMake a wish on Ursa Major, the great bear that has guided travellers home for thousands of years. 💫 ⭐",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:ursa_major",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17981242104156495",
+      "reply_id": null
     }
   ],
   "ghosts": [

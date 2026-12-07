@@ -1,5 +1,5 @@
 {
-  "counter": 265,
+  "counter": 266,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3031,6 +3031,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18118233038122111",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T18:31:38+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nCancer in three words: tender, protective, intuitive.\n\nYour daily dose of stardust. ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18138002917798145",
       "reply_id": null
     }
   ],

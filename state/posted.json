@@ -1,5 +1,5 @@
 {
-  "counter": 274,
+  "counter": 275,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3139,6 +3139,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17981242104156495",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T23:01:52+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nPisces energy: guided by intuition, dreamy and empathic.\n\nPause here for a moment. 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18134944117693363",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 266,
+  "counter": 267,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3044,6 +3044,18 @@
       "community": "astrology",
       "thread_id": "18138002917798145",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T19:02:23+00:00",
+      "text": "Taurus\n\nTonight's star story is Taurus, the bull who carries the Pleiades on his shoulder.\n\nLet this one stay with you tonight. 💫 💜",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17925137982463689",
+      "reply_id": "18113557568220213"
     }
   ],
   "ghosts": [

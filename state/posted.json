@@ -1,5 +1,5 @@
 {
-  "counter": 299,
+  "counter": 300,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3440,6 +3440,18 @@
       "community": "astrology",
       "thread_id": "18121813682102510",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T23:32:02+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nA soft note for Capricorn: What are you building that your future self will thank you for?\n\nLet this one stay with you tonight. 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18036208139693373",
+      "reply_id": "17938356273148026"
     }
   ],
   "ghosts": [

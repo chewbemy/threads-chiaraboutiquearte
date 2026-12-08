@@ -1,5 +1,5 @@
 {
-  "counter": 287,
+  "counter": 288,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3296,6 +3296,18 @@
       "community": "tarot",
       "thread_id": "18035061326873270",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T17:31:41+00:00",
+      "text": "VII · The Chariot\n\nJournal prompt: where in your life are you ready for drive?\n\nPause here for a moment.\n\n🌟💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_chariot",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18664487392043650",
+      "reply_id": "17923575927531799"
     }
   ],
   "ghosts": [

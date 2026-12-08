@@ -1,5 +1,5 @@
 {
-  "counter": 281,
+  "counter": 282,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3224,6 +3224,18 @@
       "community": "tarot",
       "thread_id": "17970369680981453",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T14:31:56+00:00",
+      "text": "VIII · Strength\n\nPull this card and breathe. Courage, patience, soft power.\n\nYour daily dose of stardust. 🔮 ⭐",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:strength",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18346626415258205",
+      "reply_id": "18121303622026387"
     }
   ],
   "ghosts": [
@@ -3301,6 +3313,11 @@
       "date": "2026-12-07T14:31:14+00:00",
       "text": "What's one thing you did this week that your future self will quietly thank you for? Tiny counts. 🌟",
       "thread_id": "17968512012219330"
+    },
+    {
+      "date": "2026-12-08T14:31:19+00:00",
+      "text": "💜 What's one object you own that feels a little bit magical? A stone, a mug, an old scarf. Just name it, no need to explain.",
+      "thread_id": "18131002240922829"
     }
   ],
   "started": "2026-11-23"

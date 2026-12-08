@@ -1,5 +1,5 @@
 {
-  "counter": 277,
+  "counter": 278,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3175,6 +3175,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18038693018671997",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T12:32:14+00:00",
+      "text": "Aquarius\n\nLook up tonight and find Aquarius, the water bearer pouring a river of stars.\n\nRead it, then close your eyes for three breaths.\n\n⭐💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17924387091246201",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 284,
+  "counter": 285,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3260,6 +3260,18 @@
       "community": "astrology",
       "thread_id": "18352426957265622",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T16:01:53+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nWhat the stars gave Sagittarius: a heart that is optimistic and a mind that is free.\n\nPause here for a moment. 🌟 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18129495968297240",
+      "reply_id": "18085322735429949"
     }
   ],
   "ghosts": [

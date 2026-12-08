@@ -1,5 +1,5 @@
 {
-  "counter": 285,
+  "counter": 286,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3272,6 +3272,18 @@
       "community": "astrology",
       "thread_id": "18129495968297240",
       "reply_id": "18085322735429949"
+    },
+    {
+      "date": "2026-12-08T16:31:44+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nGemini in three words: endlessly talkative, playful, curious. 💫 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18123245000585036",
+      "reply_id": null
     }
   ],
   "ghosts": [

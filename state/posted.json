@@ -1,5 +1,5 @@
 {
-  "counter": 283,
+  "counter": 284,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3247,6 +3247,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17930662059443540",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T15:31:49+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nBorn between Jun 21 – Jul 22? Then you know: deeply caring first, intuitive always.\n\nLet this one stay with you tonight. 🔮 ⭐ 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18352426957265622",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 280,
+  "counter": 281,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3211,6 +3211,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18418420567092232",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T14:01:55+00:00",
+      "text": "X · Wheel Of Fortune\n\nAffirmation from Wheel Of Fortune: “I welcome cycles into my life.”\n\nRead it, then close your eyes for three breaths.\n\n✨⭐",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:wheel_of_fortune",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17970369680981453",
       "reply_id": null
     }
   ],

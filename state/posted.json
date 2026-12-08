@@ -1,5 +1,5 @@
 {
-  "counter": 296,
+  "counter": 297,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3404,6 +3404,18 @@
       "community": "astrology",
       "thread_id": "17960672289335777",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T22:02:21+00:00",
+      "text": "Scorpio · Oct 23 – Nov 21\n\nRepeat after me, Scorpio: “I let go of what no longer deserves my energy.” 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:scorpio",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17943959796402871",
+      "reply_id": "18404519644163340"
     }
   ],
   "ghosts": [

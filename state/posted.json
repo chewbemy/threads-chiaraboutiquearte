@@ -1,5 +1,5 @@
 {
-  "counter": 276,
+  "counter": 277,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3164,6 +3164,18 @@
       "community": "astrology",
       "thread_id": "17922132033521475",
       "reply_id": "17977542549190500"
+    },
+    {
+      "date": "2026-12-08T12:01:59+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nWhat the stars gave Virgo: a heart that is quietly wise and a mind that is thoughtful.\n\nWritten in the stars, delivered to you.\n\n💫🔮💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18038693018671997",
+      "reply_id": null
     }
   ],
   "ghosts": [

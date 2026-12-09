@@ -1,5 +1,5 @@
 {
-  "counter": 322,
+  "counter": 323,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3715,6 +3715,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18170828878492056",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T23:01:58+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nDear Taurus, your earth nature is not too much. It is exactly enough.\n\nScreenshot it, set it as your wallpaper. ✨ 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18121787678159061",
       "reply_id": null
     }
   ],

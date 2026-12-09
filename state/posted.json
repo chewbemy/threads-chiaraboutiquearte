@@ -1,5 +1,5 @@
 {
-  "counter": 303,
+  "counter": 304,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3488,6 +3488,18 @@
       "community": "tarot",
       "thread_id": "18124979165046891",
       "reply_id": "18179693986485420"
+    },
+    {
+      "date": "2026-12-09T13:31:51+00:00",
+      "text": "VI · The Lovers\n\nKeywords: union, choice, alignment.\n\nWritten in the stars, delivered to you.\n\n✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_lovers",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18079831793607686",
+      "reply_id": null
     }
   ],
   "ghosts": [

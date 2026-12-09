@@ -1,5 +1,5 @@
 {
-  "counter": 310,
+  "counter": 311,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3571,6 +3571,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "17912311830332374",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T17:01:55+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nTo every Capricorn: you are ambitious and built to last. Never let anyone dim that.\n\nA little magic for your feed. ⭐ 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17974364868007974",
       "reply_id": null
     }
   ],

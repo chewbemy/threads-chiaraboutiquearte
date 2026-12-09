@@ -1,5 +1,5 @@
 {
-  "counter": 307,
+  "counter": 308,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3535,6 +3535,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18099883412159833",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T15:32:13+00:00",
+      "text": "Draco\n\n💜 Draco: the dragon coiled around the pole, guardian of the golden apples.",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:draco",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18143306110723031",
       "reply_id": null
     }
   ],

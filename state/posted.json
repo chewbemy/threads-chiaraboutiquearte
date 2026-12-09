@@ -1,5 +1,5 @@
 {
-  "counter": 306,
+  "counter": 307,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3524,6 +3524,18 @@
       "community": "astrology",
       "thread_id": "18114617642227410",
       "reply_id": "18128663327476844"
+    },
+    {
+      "date": "2026-12-09T15:02:35+00:00",
+      "text": "Aries\n\nAncient sailors read Aries like a map: the ram with the golden fleece, first of the old zodiac.\n\nSend it to someone who needs the reminder. ⭐ 💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:aries",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18099883412159833",
+      "reply_id": null
     }
   ],
   "ghosts": [

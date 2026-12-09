@@ -1,5 +1,5 @@
 {
-  "counter": 317,
+  "counter": 318,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3656,6 +3656,18 @@
       "community": "tarot",
       "thread_id": "18038309927731433",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T20:31:47+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n💫 Sagittarius energy: free, always seeking meaning and adventurous.\n\nKeep this one close. ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17925673818532817",
+      "reply_id": "18090693248317236"
     }
   ],
   "ghosts": [

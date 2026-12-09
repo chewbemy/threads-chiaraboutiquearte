@@ -1,5 +1,5 @@
 {
-  "counter": 316,
+  "counter": 317,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3643,6 +3643,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18149319340510384",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T20:02:09+00:00",
+      "text": "XVIII · The Moon\n\nKeywords: dreams, illusion, the subconscious.\n\nSend it to someone who needs the reminder. 🌟 ⭐",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_moon",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18038309927731433",
       "reply_id": null
     }
   ],

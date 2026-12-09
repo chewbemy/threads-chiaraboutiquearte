@@ -1,5 +1,5 @@
 {
-  "counter": 314,
+  "counter": 315,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3620,6 +3620,18 @@
       "community": "astrology",
       "thread_id": "18135251524890472",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T19:02:15+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nTaurus energy: patient, loyal and sensual.\n\nA little magic for your feed. ✨ 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18117280034125453",
+      "reply_id": "18134246389893279"
     }
   ],
   "ghosts": [

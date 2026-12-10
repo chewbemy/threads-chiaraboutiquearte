@@ -1,5 +1,5 @@
 {
-  "counter": 330,
+  "counter": 331,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3812,6 +3812,18 @@
       "community": "tarot",
       "thread_id": "17984928003123514",
       "reply_id": "18130287844921522"
+    },
+    {
+      "date": "2026-12-10T15:02:10+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\n🔮 Cancer energy: tender, intuitive and protective. ⭐ 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18123692965971896",
+      "reply_id": null
     }
   ],
   "ghosts": [

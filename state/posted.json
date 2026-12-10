@@ -1,5 +1,5 @@
 {
-  "counter": 338,
+  "counter": 339,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3908,6 +3908,18 @@
       "community": "astrology",
       "thread_id": "17903326833485873",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T19:02:02+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\n💜 Born between Jul 23 – Aug 22? Then you know: brave of heart first, warm always.\n\nBreathe in, read it twice. 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18128746465900002",
+      "reply_id": "18099024422174565"
     }
   ],
   "ghosts": [

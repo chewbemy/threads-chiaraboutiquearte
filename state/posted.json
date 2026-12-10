@@ -1,5 +1,5 @@
 {
-  "counter": 346,
+  "counter": 347,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4003,6 +4003,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18084763235442855",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T23:02:03+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nCapricorn in three words: patient, grounded, built to last. ✨ 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18136118519500060",
       "reply_id": null
     }
   ],

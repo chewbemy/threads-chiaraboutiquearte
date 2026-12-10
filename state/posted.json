@@ -1,5 +1,5 @@
 {
-  "counter": 329,
+  "counter": 330,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3800,6 +3800,18 @@
       "community": "astrology",
       "thread_id": "18137978506775443",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T14:32:12+00:00",
+      "text": "I · The Magician\n\nKeywords: willpower, manifestation, skill.\n\nPause here for a moment. 💫 🌟",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_magician",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "17984928003123514",
+      "reply_id": "18130287844921522"
     }
   ],
   "ghosts": [
@@ -3887,6 +3899,11 @@
       "date": "2026-12-09T14:31:24+00:00",
       "text": "What's one thing you've been avoiding that you suspect would feel lighter once you did it? Just name it, no pressure. ⭐",
       "thread_id": "18028588574869451"
+    },
+    {
+      "date": "2026-12-10T14:31:35+00:00",
+      "text": "What's one thing you'd tell your younger self about trusting yourself? Keep it to one line. Short is perfect. ✨",
+      "thread_id": "17949664881379923"
     }
   ],
   "started": "2026-11-23"

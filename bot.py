@@ -593,6 +593,15 @@ def run_visual(state, now):
         if score <= 0.6:
             break
     caption = best or captions.make_caption(subject, palette, rng)
+    # bio call to action: on some posts WITHOUT the link reply, one short line that points
+    # to the shop link in the bio (config "bio_cta"), to bring more visits to the shop
+    cta = CONFIG.get("bio_cta") or {}
+    if cta.get("enabled") and not product and cta.get("lines") and rng.random() < cta.get("share", 0.25):
+        line = rng.choice(cta["lines"])
+        if len(emojis_in(caption)) + len(emojis_in(line)) > CONFIG["emoji"]["max"]:
+            line = line.rstrip(" " + "".join(CONFIG["emoji"]["palette"]))  # keep the emoji cap
+        if threads_len(caption) + 2 + threads_len(line) <= CONFIG["max_post_chars"]:
+            caption = f"{caption}\n\n{line}"
     if product and product.get("reply_intros"):
         intro = rng.choice(product["reply_intros"])
         intro = f"{intro} {rng.choice(palette)}" if rng.random() < 0.6 else intro

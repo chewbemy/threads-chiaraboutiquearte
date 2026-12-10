@@ -411,5 +411,17 @@
     "product": "zodiac_pack",
     "note": "75% of posts (share) are zodiac signs or constellations in Astrology Threads, and the link replies (one post in three) point only to the zodiac video pack. The other 25% are tests without links: tarot, moon, planets and elements in the other communities. Remove this block to go back to the old mix.",
     "share": 0.75
+  },
+  "bio_cta": {
+    "enabled": true,
+    "share": 0.3,
+    "note": "Dec 2026: about 3 posts in 10 among those WITHOUT the link reply end with one line pointing to the shop link in the bio.",
+    "lines": [
+      "If you like my art, you'll find the rest of it through the link in my bio 💜",
+      "Love this style? There's more of my plum and gold art in my bio ✨",
+      "More art like this in my little shop, the link is in my bio 🔮",
+      "If this one speaks to you, the whole collection is linked in my bio 💫",
+      "Like my art? My shop is one tap away, in my bio ⭐"
+    ]
   }
 }

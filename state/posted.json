@@ -1,5 +1,5 @@
 {
-  "counter": 340,
+  "counter": 341,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3931,6 +3931,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18364187767169679",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T20:02:13+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nBorn between Nov 22 – Dec 21? Then you know: always seeking meaning first, optimistic always.\n\n🌟🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18184481566432577",
       "reply_id": null
     }
   ],

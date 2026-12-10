@@ -1,5 +1,5 @@
 {
-  "counter": 331,
+  "counter": 332,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3823,6 +3823,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18123692965971896",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T15:31:53+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n✨ Sagittarius season is a reminder to be adventurous, even for a day.\n\nPause here for a moment.",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18168072247495206",
       "reply_id": null
     }
   ],

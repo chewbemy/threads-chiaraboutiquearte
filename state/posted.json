@@ -1,5 +1,5 @@
 {
-  "counter": 336,
+  "counter": 337,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3884,6 +3884,18 @@
       "community": "astrology",
       "thread_id": "17977619787170528",
       "reply_id": "18179716390483234"
+    },
+    {
+      "date": "2026-12-10T18:02:12+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nVirgo in three words: quietly wise, devoted, precise.\n\nYour daily dose of stardust. ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18104352155673799",
+      "reply_id": null
     }
   ],
   "ghosts": [

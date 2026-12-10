@@ -1,5 +1,5 @@
 {
-  "counter": 333,
+  "counter": 334,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3848,6 +3848,18 @@
       "community": "tarot",
       "thread_id": "18158202241493464",
       "reply_id": "18512549428100806"
+    },
+    {
+      "date": "2026-12-10T16:31:47+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nA soft note for Aries: What would you start today if you knew you couldn't fail?\n\nSave this for the day you need it. ✨ 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17969490906009905",
+      "reply_id": null
     }
   ],
   "ghosts": [

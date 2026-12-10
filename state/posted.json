@@ -1,5 +1,5 @@
 {
-  "counter": 344,
+  "counter": 345,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3980,6 +3980,18 @@
       "community": "astrology",
       "thread_id": "17919033054491544",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T22:01:56+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nRepeat after me, Taurus: “I am allowed to slow down and enjoy what I have built.” ✨ 🌟 ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18024349283988635",
+      "reply_id": "18383095453213530"
     }
   ],
   "ghosts": [

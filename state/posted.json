@@ -1,5 +1,5 @@
 {
-  "counter": 347,
+  "counter": 348,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4016,6 +4016,18 @@
       "community": "astrology",
       "thread_id": "18136118519500060",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T23:31:47+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n✨ Journal prompt for Sagittarius energy: Where would you go tomorrow if nothing held you back?",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18122596834778934",
+      "reply_id": "18133668892848957"
     }
   ],
   "ghosts": [

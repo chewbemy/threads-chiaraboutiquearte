@@ -1,5 +1,5 @@
 {
-  "counter": 341,
+  "counter": 342,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -3944,6 +3944,18 @@
       "community": "astrology",
       "thread_id": "18184481566432577",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T20:31:44+00:00",
+      "text": "Scorpio · Oct 23 – Nov 21\n\n🔮 The Scorpio way of loving: unafraid of the deep, intense, all in.\n\nRead it, then close your eyes for three breaths.",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:scorpio",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18151615531600538",
+      "reply_id": "18060243278586478"
     }
   ],
   "ghosts": [

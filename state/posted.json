@@ -1,5 +1,5 @@
 {
-  "counter": 371,
+  "counter": 372,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4304,6 +4304,18 @@
       "community": "astrology",
       "thread_id": "17930408628199910",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T23:31:51+00:00",
+      "text": "IX · The Hermit\n\nThe Hermit reminds you that reflection is allowed. ⭐ 💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_hermit",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18229883938337306",
+      "reply_id": "18137229913763873"
     }
   ],
   "ghosts": [

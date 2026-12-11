@@ -1,5 +1,5 @@
 {
-  "counter": 369,
+  "counter": 370,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4280,6 +4280,18 @@
       "community": "astrology",
       "thread_id": "18139419823790183",
       "reply_id": "18128432144288505"
+    },
+    {
+      "date": "2026-12-11T22:31:54+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\n⭐ A soft note for Taurus: What small comfort makes you feel truly safe?\n\nKeep this one close. ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18364850224216082",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 368,
+  "counter": 369,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4268,6 +4268,18 @@
       "community": "tarot",
       "thread_id": "17960022789297221",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T22:02:22+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nPisces affirmation: “My dreams are messages worth listening to.”\n\nSend it to someone who needs the reminder.\n\n💜🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18139419823790183",
+      "reply_id": "18128432144288505"
     }
   ],
   "ghosts": [

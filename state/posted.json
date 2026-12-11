@@ -1,5 +1,5 @@
 {
-  "counter": 356,
+  "counter": 357,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4124,6 +4124,18 @@
       "community": "astrology",
       "thread_id": "17970640908210577",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T16:02:03+00:00",
+      "text": "X · Wheel Of Fortune\n\nYour sign to stop waiting: Wheel Of Fortune, the card of cycles.\n\nHold onto this energy today.\n\n✨💜",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:wheel_of_fortune",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18129175303810878",
+      "reply_id": "18105384977538009"
     }
   ],
   "ghosts": [

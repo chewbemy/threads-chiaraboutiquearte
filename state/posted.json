@@ -1,5 +1,5 @@
 {
-  "counter": 362,
+  "counter": 363,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4196,6 +4196,18 @@
       "community": "astrology",
       "thread_id": "18082974941436402",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T19:02:26+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n💫 To every Sagittarius: you are always seeking meaning and adventurous. Never let anyone dim that. ⭐ 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18119587937127494",
+      "reply_id": "18122117276116153"
     }
   ],
   "ghosts": [

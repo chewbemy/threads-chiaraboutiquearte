@@ -1,5 +1,5 @@
 {
-  "counter": 354,
+  "counter": 355,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4100,6 +4100,18 @@
       "community": "tarot",
       "thread_id": "17909812005352541",
       "reply_id": "18169928866492878"
+    },
+    {
+      "date": "2026-12-11T15:02:01+00:00",
+      "text": "VII · The Chariot\n\nKeywords: drive, victory, direction.\n\nWritten in the stars, delivered to you. 💜 🔮",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_chariot",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18117963614133507",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 370,
+  "counter": 371,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4291,6 +4291,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18364850224216082",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T23:02:01+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nDear Cancer, your water nature is not too much. It is exactly enough.\n\nBreathe in, read it twice. ⭐ 🔮\n\nLove this style? There's more of my plum and gold art in my bio ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17930408628199910",
       "reply_id": null
     }
   ],

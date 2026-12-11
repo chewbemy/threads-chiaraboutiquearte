@@ -1,5 +1,5 @@
 {
-  "counter": 363,
+  "counter": 364,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4208,6 +4208,18 @@
       "community": "astrology",
       "thread_id": "18119587937127494",
       "reply_id": "18122117276116153"
+    },
+    {
+      "date": "2026-12-11T19:32:23+00:00",
+      "text": "Pegasus\n\nAncient sailors read Pegasus like a map: the winged horse, its great square marking autumn nights.\n\nSave this for the day you need it. 💫 🔮 💜",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:pegasus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18130782419491168",
+      "reply_id": null
     }
   ],
   "ghosts": [

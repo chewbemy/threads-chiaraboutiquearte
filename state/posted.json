@@ -1,5 +1,5 @@
 {
-  "counter": 374,
+  "counter": 375,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4340,6 +4340,18 @@
       "community": "tarot",
       "thread_id": "17917402245582437",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T13:01:59+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nA fire sign ruled by Jupiter. Adventurous, free, optimistic.\n\nScreenshot it, set it as your wallpaper.\n\n💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18422380468090090",
+      "reply_id": "18179768875460061"
     }
   ],
   "ghosts": [

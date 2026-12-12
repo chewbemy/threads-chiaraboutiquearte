@@ -1,5 +1,5 @@
 {
-  "counter": 385,
+  "counter": 386,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4471,6 +4471,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18102982583428083",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T18:32:37+00:00",
+      "text": "Perseus\n\nPerseus: the hero who came back from the impossible.\n\nRead it, then close your eyes for three breaths.\n\n🌟💫🔮",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:perseus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18037834574913232",
       "reply_id": null
     }
   ],

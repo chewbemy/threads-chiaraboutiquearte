@@ -1,5 +1,5 @@
 {
-  "counter": 381,
+  "counter": 382,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4424,6 +4424,18 @@
       "community": "astrology",
       "thread_id": "18505181842107311",
       "reply_id": "18070100534540983"
+    },
+    {
+      "date": "2026-12-12T16:31:47+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\n🔮 A earth sign ruled by Saturn. Grounded, built to last, ambitious.\n\nYour daily dose of stardust.\n\nIf you like my art, you'll find the rest of it through the link in my bio 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18120262433123419",
+      "reply_id": null
     }
   ],
   "ghosts": [

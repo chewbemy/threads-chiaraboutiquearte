@@ -1,5 +1,5 @@
 {
-  "counter": 392,
+  "counter": 393,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4556,6 +4556,18 @@
       "community": "astrology",
       "thread_id": "18661599922058477",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T22:02:14+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nJournal prompt for Gemini energy: Which idea have you not been able to stop thinking about?\n\n✨⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18111034583371904",
+      "reply_id": "18120682403154104"
     }
   ],
   "ghosts": [

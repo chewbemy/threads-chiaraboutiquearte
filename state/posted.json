@@ -1,5 +1,5 @@
 {
-  "counter": 376,
+  "counter": 377,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4363,6 +4363,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17986651179136250",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T14:01:57+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nTaurus energy: loyal, steady and sensual. ⭐ 🌟 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17882326143634665",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 387,
+  "counter": 388,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4496,6 +4496,18 @@
       "community": "astrology",
       "thread_id": "18386359162209795",
       "reply_id": "18023719799739910"
+    },
+    {
+      "date": "2026-12-12T19:32:18+00:00",
+      "text": "Cancer\n\n💜 Look up tonight and find Cancer, the crab, keeper of the Beehive star cluster.\n\nScreenshot it, set it as your wallpaper. 🔮\n\nMore art like this in my little shop, the link is in my bio 🔮",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18298648927288024",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,5 +1,5 @@
 {
-  "counter": 393,
+  "counter": 394,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4568,6 +4568,18 @@
       "community": "astrology",
       "thread_id": "18111034583371904",
       "reply_id": "18120682403154104"
+    },
+    {
+      "date": "2026-12-12T22:32:27+00:00",
+      "text": "Cygnus\n\nAncient sailors read Cygnus like a map: the swan flying along the Milky Way with open wings.\n\nWritten in the stars, delivered to you.\n\n💫🔮🌟\n\nIf you like my art, you'll find the rest of it through the link in my bio",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:cygnus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17972716989235102",
+      "reply_id": null
     }
   ],
   "ghosts": [

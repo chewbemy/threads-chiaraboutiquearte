@@ -1,5 +1,5 @@
 {
-  "counter": 372,
+  "counter": 373,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4316,6 +4316,18 @@
       "community": "tarot",
       "thread_id": "18229883938337306",
       "reply_id": "18137229913763873"
+    },
+    {
+      "date": "2026-12-12T12:02:33+00:00",
+      "text": "Full Moon\n\nUnder the Full Moon, give your energy to illumination.\n\nPause here for a moment.\n\n⭐",
+      "pillar": "visual:moon",
+      "test": true,
+      "format": "video",
+      "subject": "moon:full_moon",
+      "product": null,
+      "community": "mindfulness",
+      "thread_id": "18157188328545730",
+      "reply_id": null
     }
   ],
   "ghosts": [

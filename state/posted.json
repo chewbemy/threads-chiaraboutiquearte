@@ -1,5 +1,5 @@
 {
-  "counter": 380,
+  "counter": 381,
   "posts": [
     {
       "date": "2026-11-23T12:28:38+00:00",
@@ -4412,6 +4412,18 @@
       "community": "astrology",
       "thread_id": "18121547624096438",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T16:01:59+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\n💜 Dear Gemini, your air nature is not too much. It is exactly enough.\n\nPause here for a moment.",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18505181842107311",
+      "reply_id": "18070100534540983"
     }
   ],
   "ghosts": [

@@ -1,16 +1,6 @@
 {
-  "counter": 417,
+  "counter": 418,
   "posts": [
-    {
-      "date": "2026-11-25T16:31:10+00:00",
-      "text": "Today I caught myself saying, \"I'm always running late.\" I was standing at the door, keys in hand, and I wasn't even late.\n\nI noticed how easily I'd said it, like a fact about me. So I tried a new sentence out loud: \"I arrive with time to spare.\" It felt a bit silly. Then my shoulders dropped.\n\nWe repeat small sentences about ourselves all day. 💜",
-      "pillar": "assumption",
-      "format": "observation",
-      "product": "assumption",
-      "community": "assumption",
-      "thread_id": "17942223717402161",
-      "reply_id": "18100177703126183"
-    },
     {
       "date": "2026-11-25T18:01:27+00:00",
       "text": "Myth: shadow work means fighting your inner critic until it goes quiet.\n\nTruth: the critic is often a nervous guard doing an old job. Try asking it, \"What are you afraid will happen if I relax?\" Write the first answer you hear, even if it sounds small or silly.\n\nYou don't have to obey it. Just listen once, the way you'd listen to a worried neighbor. 💫",
@@ -4684,6 +4674,18 @@
       "community": "tarot",
       "thread_id": "18077561093789918",
       "reply_id": "18031273721934077"
+    },
+    {
+      "date": "2026-12-13T22:32:30+00:00",
+      "text": "Full Moon\n\n💫 Three words for the Full Moon: illumination, gratitude, release. 🌟 💜\n\nIf this one speaks to you, the whole collection is linked in my bio",
+      "pillar": "visual:moon",
+      "test": true,
+      "format": "video",
+      "subject": "moon:full_moon",
+      "product": null,
+      "community": "meditation",
+      "thread_id": "18210492643372713",
+      "reply_id": null
     }
   ],
   "ghosts": [

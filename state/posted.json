@@ -1,16 +1,6 @@
 {
-  "counter": 408,
+  "counter": 409,
   "posts": [
-    {
-      "date": "2026-11-24T16:31:03+00:00",
-      "text": "Shadow work can start with one small trigger.\n\nThink of the last time something someone said stung more than it should have. Write this:\n\nWhat part of me felt threatened in that moment, and what did it need from me?\n\nAnswer like you're talking to a scared friend, not a suspect. 💜🔮",
-      "pillar": "shadow",
-      "format": "prompt",
-      "product": null,
-      "community": null,
-      "thread_id": "17867023554695542",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T18:01:21+00:00",
       "text": "You don't need candles, crystals or perfect timing for a moon ritual. 🌟\n\nAt a new moon, write one sentence: what I'd like to make room for.\n\nAt a full moon, write one more: what I'm ready to put down.\n\nTwo sentences, a few minutes of quiet. The pause is the ritual. 💜",
@@ -4666,6 +4656,18 @@
       "community": "tarot",
       "thread_id": "18203176246389989",
       "reply_id": "18132887287889310"
+    },
+    {
+      "date": "2026-12-13T18:02:35+00:00",
+      "text": "Virgo\n\n🌟 Make a wish on Virgo, the maiden holding Spica, the ear of wheat. 💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18162127843517600",
+      "reply_id": null
     }
   ],
   "ghosts": [

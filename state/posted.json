@@ -1,16 +1,6 @@
 {
-  "counter": 410,
+  "counter": 411,
   "posts": [
-    {
-      "date": "2026-11-24T19:31:08+00:00",
-      "text": "Today a friend asked what my sign says about me. I almost answered with a list of traits.\n\nInstead I thought of the last time I got restless in a quiet room. I wrote down what I did: tidied, snacked, checked my phone.\n\nThe sign didn't explain it. But it gave me a gentle question to ask: what am I avoiding feeling? ✨",
-      "pillar": "astrology",
-      "format": "observation",
-      "product": null,
-      "community": null,
-      "thread_id": "18126032233942413",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T21:01:15+00:00",
       "text": "Myth: mindfulness means clearing your mind until it's quiet.\n\nTruth: your mind will keep talking. That's fine. The practice is noticing where your feet are, then coming back to them.\n\nNext time you wait for a kettle or a red light, press your heels into the floor. Feel the weight. When thoughts drift, return to your heels. That's the whole thing. ⭐",
@@ -4670,6 +4660,18 @@
       "community": "astrology",
       "thread_id": "18106782791173981",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T19:01:52+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nTo every Capricorn: you are built to last and ambitious. Never let anyone dim that.\n\nPause here for a moment. 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17884527696632901",
+      "reply_id": "17956299612343552"
     }
   ],
   "ghosts": [

@@ -1,16 +1,6 @@
 {
-  "counter": 409,
+  "counter": 410,
   "posts": [
-    {
-      "date": "2026-11-24T18:01:21+00:00",
-      "text": "You don't need candles, crystals or perfect timing for a moon ritual. 🌟\n\nAt a new moon, write one sentence: what I'd like to make room for.\n\nAt a full moon, write one more: what I'm ready to put down.\n\nTwo sentences, a few minutes of quiet. The pause is the ritual. 💜",
-      "pillar": "moon",
-      "format": "reframe",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17915221473659555",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T19:31:08+00:00",
       "text": "Today a friend asked what my sign says about me. I almost answered with a list of traits.\n\nInstead I thought of the last time I got restless in a quiet room. I wrote down what I did: tidied, snacked, checked my phone.\n\nThe sign didn't explain it. But it gave me a gentle question to ask: what am I avoiding feeling? ✨",
@@ -4667,6 +4657,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18162127843517600",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T18:32:25+00:00",
+      "text": "Ursa Minor\n\n✨ Ancient sailors read Ursa Minor like a map: the little bear holding Polaris, the star that does not move.",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:ursa_minor",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18106782791173981",
       "reply_id": null
     }
   ],

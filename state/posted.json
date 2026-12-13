@@ -1,16 +1,6 @@
 {
-  "counter": 403,
+  "counter": 404,
   "posts": [
-    {
-      "date": "2026-11-23T20:01:15+00:00",
-      "text": "Today I stood in the kitchen with two shirts in my hands, unable to choose.\n\nI stopped. One breath. Then I asked, which one feels lighter?\n\nMy body answered before my thoughts did. A small lean, like a quiet yes.\n\nI think intuition is often that small. Not a loud voice, just a lean. Try asking your body a tiny question today and see what it does. 🌟",
-      "pillar": "intuition",
-      "format": "observation",
-      "product": null,
-      "community": "meditation",
-      "thread_id": "17993914514867159",
-      "reply_id": null
-    },
     {
       "date": "2026-11-23T22:01:20+00:00",
       "text": "Myth: scripting only works if you write it perfectly, in the right words, at the right hour.\n\nTruth: it's just a rehearsal. Write one ordinary scene as if it already happened. Where you are, what you hear, how your shoulders feel.\n\nThree real details beat ten pages of big claims. Keep it short, keep it believable to you. ✨💜",
@@ -4655,6 +4645,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18099851111159802",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T15:31:58+00:00",
+      "text": "XIX · The Sun\n\nPull this card and breathe. Joy, success, vitality.\n\nHold onto this energy today.\n\n🌟",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_sun",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18080735750775083",
       "reply_id": null
     }
   ],

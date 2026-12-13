@@ -1,16 +1,6 @@
 {
-  "counter": 401,
+  "counter": 402,
   "posts": [
-    {
-      "date": "2026-11-23T15:53:32+00:00",
-      "text": "Gratitude works better when it gets specific.\n\nTonight, try this prompt:\n\nWhat did my body do for me today that I never thanked it for?\n\nMaybe your feet carried you through a long shift. Maybe your hands made a warm meal. Write it down and say thank you, in plain words. 💜✨",
-      "pillar": "gratitude",
-      "format": "prompt",
-      "product": null,
-      "community": "mindfulness",
-      "thread_id": "18098218676675853",
-      "reply_id": null
-    },
     {
       "date": "2026-11-23T18:01:17+00:00",
       "text": "You don't need to find time to journal.\n\nYou need a smaller page.\n\nKeep a notebook open beside your kettle or your bed. Write just one sentence: \"Today I noticed...\" and finish it. Done in under a minute. 🔮\n\nA habit sticks when it's easy to repeat.",
@@ -4654,6 +4644,16 @@
       "community": "astrology",
       "thread_id": "18129874075917905",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T14:32:22+00:00",
+      "text": "Myth: your sign is a verdict on who you are.\n\nTruth: it works better as a mirror. Pick one trait you were told about your sign. Write down two times this week it showed up, and one time it did not. Notice what surprises you. That gap is where you actually get to know yourself. ✨",
+      "pillar": "astrology",
+      "format": "myth",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18119475176597665",
+      "reply_id": "18164294332507423"
     }
   ],
   "ghosts": [
@@ -4756,6 +4756,11 @@
       "date": "2026-12-12T14:31:28+00:00",
       "text": "What's one number that keeps showing up in your life? A date, a time, a street. Does it feel like a hello? 🔮 One line is fine.",
       "thread_id": "18033813248879748"
+    },
+    {
+      "date": "2026-12-13T14:31:37+00:00",
+      "text": "What's something you did before a big moment to feel steady? A breath, a phrase, a lucky ring. Tell me in one line. 💫",
+      "thread_id": "18224643235361585"
     }
   ],
   "started": "2026-11-23"

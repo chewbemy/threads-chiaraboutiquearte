@@ -1,16 +1,6 @@
 {
-  "counter": 415,
+  "counter": 416,
   "posts": [
-    {
-      "date": "2026-11-25T14:31:31+00:00",
-      "text": "A letter from your future self feels more real when it describes an ordinary morning, not a big finish line.\n\nTry this prompt:\n\nDear me, it's a year from now and I'm writing to you from my favorite spot at home. This is how my morning goes, from the first sound to the first sip...\n\nWrite for ten minutes. Use what you see, hear and feel. 🔮✨",
-      "pillar": "scripting",
-      "format": "prompt",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "18138429880734625",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T15:31:12+00:00",
       "text": "Old story: \"I'm just bad with money.\"\n\nNewer story: \"I'm still learning how I feel about money.\"\n\nOne is a verdict. The other leaves a door open.\n\nTry writing the first money sentence you remember hearing as a child. Then ask yourself if you want to keep it. 💫",
@@ -4679,6 +4669,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18135090227479789",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T21:31:58+00:00",
+      "text": "Scorpio · Oct 23 – Nov 21\n\nBorn between Oct 23 – Nov 21? Then you know: magnetic first, intense always.\n\nSend it to someone who needs the reminder. ✨\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:scorpio",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17983869494920559",
       "reply_id": null
     }
   ],

@@ -1,16 +1,6 @@
 {
-  "counter": 418,
+  "counter": 419,
   "posts": [
-    {
-      "date": "2026-11-25T18:01:27+00:00",
-      "text": "Myth: shadow work means fighting your inner critic until it goes quiet.\n\nTruth: the critic is often a nervous guard doing an old job. Try asking it, \"What are you afraid will happen if I relax?\" Write the first answer you hear, even if it sounds small or silly.\n\nYou don't have to obey it. Just listen once, the way you'd listen to a worried neighbor. 💫",
-      "pillar": "shadow",
-      "format": "myth",
-      "product": null,
-      "community": null,
-      "thread_id": "18124350292948335",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T19:31:10+00:00",
       "text": "Try this tonight, before you sleep.\n\nStep to a window or the door. Look toward the sky for one minute. Clouds or clear, it doesn't matter. ✨\n\nBreathe out slowly and name one thing you're ready to set down for the night. Then choose one word you'd like to carry into tomorrow.\n\nOne thing released, one thing welcomed. That's a whole moon ritual in a minute. 💜",
@@ -4685,6 +4675,18 @@
       "product": null,
       "community": "meditation",
       "thread_id": "18210492643372713",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T23:02:02+00:00",
+      "text": "XIV · Temperance\n\nTemperance reminds you that moderation is allowed.\n\n💜",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:temperance",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18100028477689969",
       "reply_id": null
     }
   ],

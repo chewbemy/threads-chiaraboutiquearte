@@ -1,16 +1,6 @@
 {
-  "counter": 414,
+  "counter": 415,
   "posts": [
-    {
-      "date": "2026-11-25T13:01:25+00:00",
-      "text": "A two-minute journal practice for the end of a day.\n\n1. Open to a blank line. Write the date or just \"Today.\"\n\n2. Finish this sentence once: \"Something small I want to keep from today is...\"\n\n3. Add one detail, like a color, a sound or a word someone said.\n\nClose the notebook. One kept moment is enough. 🔮✨",
-      "pillar": "journaling",
-      "format": "micro_practice",
-      "product": "journal2027",
-      "community": null,
-      "thread_id": "18002035266041670",
-      "reply_id": "18114792128265324"
-    },
     {
       "date": "2026-11-25T14:31:31+00:00",
       "text": "A letter from your future self feels more real when it describes an ordinary morning, not a big finish line.\n\nTry this prompt:\n\nDear me, it's a year from now and I'm writing to you from my favorite spot at home. This is how my morning goes, from the first sound to the first sip...\n\nWrite for ten minutes. Use what you see, hear and feel. 🔮✨",
@@ -4678,6 +4668,18 @@
       "community": "astrology",
       "thread_id": "18137344447767439",
       "reply_id": "17909641674351864"
+    },
+    {
+      "date": "2026-12-13T21:02:42+00:00",
+      "text": "Draco\n\nTonight's star story is Draco, the dragon coiled around the pole, guardian of the golden apples. ⭐ ✨",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:draco",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18135090227479789",
+      "reply_id": null
     }
   ],
   "ghosts": [

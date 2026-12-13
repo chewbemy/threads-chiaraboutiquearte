@@ -1,16 +1,6 @@
 {
-  "counter": 419,
+  "counter": 420,
   "posts": [
-    {
-      "date": "2026-11-25T19:31:10+00:00",
-      "text": "Try this tonight, before you sleep.\n\nStep to a window or the door. Look toward the sky for one minute. Clouds or clear, it doesn't matter. ✨\n\nBreathe out slowly and name one thing you're ready to set down for the night. Then choose one word you'd like to carry into tomorrow.\n\nOne thing released, one thing welcomed. That's a whole moon ritual in a minute. 💜",
-      "pillar": "moon",
-      "format": "tonight",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18132818944896677",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T20:31:10+00:00",
       "text": "A worry in your head has no edges. It loops, grows and comes back when you try to sleep.\n\nThe same worry on paper has edges. It fits on one line, and you can see where it ends.\n\nWhat is one thing that keeps circling in your mind, and how would it look as a single sentence on a page? 🔮",
@@ -4688,6 +4678,18 @@
       "community": "tarot",
       "thread_id": "18100028477689969",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T23:31:43+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nA earth sign ruled by Mercury. Thoughtful, quietly wise, devoted.\n\nLet this one stay with you tonight. 🔮 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18080852123460912",
+      "reply_id": "18137861890679831"
     }
   ],
   "ghosts": [

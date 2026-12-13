@@ -1,16 +1,6 @@
 {
-  "counter": 407,
+  "counter": 408,
   "posts": [
-    {
-      "date": "2026-11-24T15:01:19+00:00",
-      "text": "A two-minute practice for tonight, in bed with the light off.\n\n1. Pick one small scene from tomorrow. Brushing your teeth, a walk, a cup of tea.\n\n2. Play it as the person you want to be. Feel your feet, hear the room, notice how calm your face is.\n\n3. Whisper one plain sentence: \"Yes, this is me.\"\n\nThen sleep. 🌟💜",
-      "pillar": "assumption",
-      "format": "micro_practice",
-      "product": null,
-      "community": "assumption",
-      "thread_id": "18116999342160030",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T16:31:03+00:00",
       "text": "Shadow work can start with one small trigger.\n\nThink of the last time something someone said stung more than it should have. Write this:\n\nWhat part of me felt threatened in that moment, and what did it need from me?\n\nAnswer like you're talking to a scared friend, not a suspect. 💜🔮",
@@ -4664,6 +4654,18 @@
       "community": "tarot",
       "thread_id": "18144308452623572",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T17:31:55+00:00",
+      "text": "XVII · The Star\n\nWhen The Star appears, it rarely whispers. It speaks of hope and healing.\n\nA little magic for your feed.\n\n🌟✨💜",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_star",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18203176246389989",
+      "reply_id": "18132887287889310"
     }
   ],
   "ghosts": [

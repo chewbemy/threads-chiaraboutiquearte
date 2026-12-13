@@ -1,16 +1,6 @@
 {
-  "counter": 404,
+  "counter": 405,
   "posts": [
-    {
-      "date": "2026-11-23T22:01:20+00:00",
-      "text": "Myth: scripting only works if you write it perfectly, in the right words, at the right hour.\n\nTruth: it's just a rehearsal. Write one ordinary scene as if it already happened. Where you are, what you hear, how your shoulders feel.\n\nThree real details beat ten pages of big claims. Keep it short, keep it believable to you. ✨💜",
-      "pillar": "scripting",
-      "format": "myth",
-      "product": null,
-      "community": null,
-      "thread_id": "18130870741920402",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T12:01:22+00:00",
       "text": "Try this tonight, before you sleep.\n\nThink of one thing money did for you today. A bus fare. A cup of tea. Electricity for your lamp.\n\nThen notice any thought that says \"never enough.\" Don't argue with it. Just say, \"I hear you,\" and go back to the lamp.\n\nSmall, honest thanks can soften an old story. ⭐💜",
@@ -4658,6 +4648,18 @@
       "community": "tarot",
       "thread_id": "18080735750775083",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T16:02:18+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nGemini affirmation: “My curiosity is a compass, not a distraction.”\n\nA little magic for your feed. 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18101345783487342",
+      "reply_id": "17958338139343275"
     }
   ],
   "ghosts": [

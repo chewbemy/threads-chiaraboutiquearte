@@ -1,16 +1,6 @@
 {
-  "counter": 400,
+  "counter": 401,
   "posts": [
-    {
-      "date": "2026-11-23T12:28:38+00:00",
-      "text": "A two-minute reset you can do at any sink.\n\nTurn on the tap. Let your hands rest under the water and notice the temperature.\n\nFollow the sound of it for three slow breaths.\n\nThen dry your hands one finger at a time. Slowly.\n\nNothing to fix. You just arrive back in your body. 💫",
-      "pillar": "mindfulness",
-      "format": "micro_practice",
-      "product": null,
-      "community": null,
-      "thread_id": "17996500671027983",
-      "reply_id": null
-    },
     {
       "date": "2026-11-23T15:53:32+00:00",
       "text": "Gratitude works better when it gets specific.\n\nTonight, try this prompt:\n\nWhat did my body do for me today that I never thanked it for?\n\nMaybe your feet carried you through a long shift. Maybe your hands made a warm meal. Write it down and say thank you, in plain words. 💜✨",
@@ -4651,6 +4641,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18161604859454635",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T14:02:12+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nTaurus affirmation: “I am allowed to slow down and enjoy what I have built.”\n\nBreathe in, read it twice. 🌟 ✨ 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18129874075917905",
       "reply_id": null
     }
   ],

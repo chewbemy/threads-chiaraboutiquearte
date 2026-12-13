@@ -1,16 +1,6 @@
 {
-  "counter": 412,
+  "counter": 413,
   "posts": [
-    {
-      "date": "2026-11-24T22:31:02+00:00",
-      "text": "Try this tonight, in the last minute before sleep.\n\nPlace one hand on your chest. Say quietly to yourself what you'd say to a tired friend: \"You did enough today. You can stop now.\"\n\nNotice if part of you argues. That's okay. Say it once more, slowly, and let the pillow hold the rest. ⭐",
-      "pillar": "gratitude",
-      "format": "tonight",
-      "product": null,
-      "community": null,
-      "thread_id": "18118069229155569",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T12:01:17+00:00",
       "text": "Sometimes I close my eyes and rest my attention on the space between my eyebrows. I don't try to see anything. I just stay there for a few breaths.\n\nOften a small thing surfaces. A tension I ignored, or a quiet yes or no.\n\nWhen you go still, what is the first small thing you notice? 💫",
@@ -4673,6 +4663,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17958680730343992",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T20:02:00+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nA earth sign ruled by Venus. Steady, patient, loyal.\n\nBreathe in, read it twice. 💫 💜 ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18087810728729318",
       "reply_id": null
     }
   ],

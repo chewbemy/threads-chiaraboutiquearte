@@ -1,16 +1,6 @@
 {
-  "counter": 416,
+  "counter": 417,
   "posts": [
-    {
-      "date": "2026-11-25T15:31:12+00:00",
-      "text": "Old story: \"I'm just bad with money.\"\n\nNewer story: \"I'm still learning how I feel about money.\"\n\nOne is a verdict. The other leaves a door open.\n\nTry writing the first money sentence you remember hearing as a child. Then ask yourself if you want to keep it. 💫",
-      "pillar": "money",
-      "format": "reframe",
-      "product": null,
-      "community": null,
-      "thread_id": "17933317662424625",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T16:31:10+00:00",
       "text": "Today I caught myself saying, \"I'm always running late.\" I was standing at the door, keys in hand, and I wasn't even late.\n\nI noticed how easily I'd said it, like a fact about me. So I tried a new sentence out loud: \"I arrive with time to spare.\" It felt a bit silly. Then my shoulders dropped.\n\nWe repeat small sentences about ourselves all day. 💜",
@@ -4682,6 +4672,18 @@
       "community": "astrology",
       "thread_id": "17983869494920559",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T22:02:15+00:00",
+      "text": "XII · The Hanged Man\n\n💜 Today's card carries three gifts: surrender, new perspective and pause.\n\nHold onto this energy today. 🔮 ✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_hanged_man",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18077561093789918",
+      "reply_id": "18031273721934077"
     }
   ],
   "ghosts": [

@@ -1,16 +1,6 @@
 {
-  "counter": 411,
+  "counter": 412,
   "posts": [
-    {
-      "date": "2026-11-24T21:01:15+00:00",
-      "text": "Myth: mindfulness means clearing your mind until it's quiet.\n\nTruth: your mind will keep talking. That's fine. The practice is noticing where your feet are, then coming back to them.\n\nNext time you wait for a kettle or a red light, press your heels into the floor. Feel the weight. When thoughts drift, return to your heels. That's the whole thing. ⭐",
-      "pillar": "mindfulness",
-      "format": "myth",
-      "product": null,
-      "community": "mindfulness",
-      "thread_id": "17965569528000570",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T22:31:02+00:00",
       "text": "Try this tonight, in the last minute before sleep.\n\nPlace one hand on your chest. Say quietly to yourself what you'd say to a tired friend: \"You did enough today. You can stop now.\"\n\nNotice if part of you argues. That's okay. Say it once more, slowly, and let the pillow hold the rest. ⭐",
@@ -4672,6 +4662,18 @@
       "community": "astrology",
       "thread_id": "17884527696632901",
       "reply_id": "17956299612343552"
+    },
+    {
+      "date": "2026-12-13T19:32:22+00:00",
+      "text": "Orion\n\n💫 Make a wish on Orion, the great hunter of winter skies, three bright stars at his belt.\n\nA little magic for your feed.",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:orion",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17958680730343992",
+      "reply_id": null
     }
   ],
   "ghosts": [

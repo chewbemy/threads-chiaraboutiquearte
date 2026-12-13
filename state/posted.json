@@ -1,16 +1,6 @@
 {
-  "counter": 413,
+  "counter": 414,
   "posts": [
-    {
-      "date": "2026-11-25T12:01:17+00:00",
-      "text": "Sometimes I close my eyes and rest my attention on the space between my eyebrows. I don't try to see anything. I just stay there for a few breaths.\n\nOften a small thing surfaces. A tension I ignored, or a quiet yes or no.\n\nWhen you go still, what is the first small thing you notice? 💫",
-      "pillar": "intuition",
-      "format": "question",
-      "product": null,
-      "community": "meditation",
-      "thread_id": "18109005956367899",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T13:01:25+00:00",
       "text": "A two-minute journal practice for the end of a day.\n\n1. Open to a blank line. Write the date or just \"Today.\"\n\n2. Finish this sentence once: \"Something small I want to keep from today is...\"\n\n3. Add one detail, like a color, a sound or a word someone said.\n\nClose the notebook. One kept moment is enough. 🔮✨",
@@ -4676,6 +4666,18 @@
       "community": "astrology",
       "thread_id": "18087810728729318",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T20:31:46+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nJournal prompt for Leo energy: When did you last let yourself be truly seen?\n\n✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18137344447767439",
+      "reply_id": "17909641674351864"
     }
   ],
   "ghosts": [

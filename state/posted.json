@@ -1,16 +1,6 @@
 {
-  "counter": 402,
+  "counter": 403,
   "posts": [
-    {
-      "date": "2026-11-23T18:01:17+00:00",
-      "text": "You don't need to find time to journal.\n\nYou need a smaller page.\n\nKeep a notebook open beside your kettle or your bed. Write just one sentence: \"Today I noticed...\" and finish it. Done in under a minute. 🔮\n\nA habit sticks when it's easy to repeat.",
-      "pillar": "journaling",
-      "format": "reframe",
-      "product": null,
-      "community": null,
-      "thread_id": "18135522364749945",
-      "reply_id": null
-    },
     {
       "date": "2026-11-23T20:01:15+00:00",
       "text": "Today I stood in the kitchen with two shirts in my hands, unable to choose.\n\nI stopped. One breath. Then I asked, which one feels lighter?\n\nMy body answered before my thoughts did. A small lean, like a quiet yes.\n\nI think intuition is often that small. Not a loud voice, just a lean. Try asking your body a tiny question today and see what it does. 🌟",
@@ -4654,6 +4644,18 @@
       "community": "astrology",
       "thread_id": "18119475176597665",
       "reply_id": "18164294332507423"
+    },
+    {
+      "date": "2026-12-13T15:02:00+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nA water sign ruled by Neptune. Creative, empathic, guided by intuition.\n\n💫\n\nIf this one speaks to you, the whole collection is linked in my bio 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18099851111159802",
+      "reply_id": null
     }
   ],
   "ghosts": [

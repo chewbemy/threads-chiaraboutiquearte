@@ -1,16 +1,6 @@
 {
-  "counter": 420,
+  "counter": 421,
   "posts": [
-    {
-      "date": "2026-11-25T20:31:10+00:00",
-      "text": "A worry in your head has no edges. It loops, grows and comes back when you try to sleep.\n\nThe same worry on paper has edges. It fits on one line, and you can see where it ends.\n\nWhat is one thing that keeps circling in your mind, and how would it look as a single sentence on a page? 🔮",
-      "pillar": "journaling",
-      "format": "question",
-      "product": "scripting",
-      "community": null,
-      "thread_id": "17942139366407628",
-      "reply_id": "17923782231461159"
-    },
     {
       "date": "2026-11-25T21:31:15+00:00",
       "text": "A one-minute practice for the doorway.\n\n1. Before you walk into a new room, stop at the threshold. Rest one hand on the frame.\n\n2. Take one slow breath out. Feel the wood or the metal under your palm.\n\n3. Step through when you're ready, not before.\n\nYou carry less of the last room into the next one. 🌟",
@@ -4690,6 +4680,18 @@
       "community": "astrology",
       "thread_id": "18080852123460912",
       "reply_id": "18137861890679831"
+    },
+    {
+      "date": "2026-12-14T12:01:53+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nIf you are a Sagittarius, this one is yours. Save it for your season.\n\nRead it, then close your eyes for three breaths.\n\n⭐💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17923889712497088",
+      "reply_id": null
     }
   ],
   "ghosts": [

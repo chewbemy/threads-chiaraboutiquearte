@@ -1,16 +1,6 @@
 {
-  "counter": 430,
+  "counter": 431,
   "posts": [
-    {
-      "date": "2026-11-26T17:31:06+00:00",
-      "text": "We say: \"I'll journal when I have something worth writing.\"\n\nTry the other way around. You write when you have nothing, and a small something shows up. A tired sentence is enough to start.\n\nOpen to a fresh line and write: \"Right now I feel...\" Finish it once, even if it's just \"hungry and a bit flat.\" 🌟",
-      "pillar": "journaling",
-      "format": "reframe",
-      "product": null,
-      "community": null,
-      "thread_id": "18067876991795624",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T18:01:22+00:00",
       "text": "I was waiting for the lift today, scrolling out of habit. The doors opened and I realized I had not looked up once.\n\nSo on the way down I stood still and counted three things I could hear. A hum, a cough, my own footsteps on the floor.\n\nIt took ten seconds. Waiting rooms like that are all around us, if we notice them. 💫",
@@ -4709,6 +4699,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18124147274076076",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T17:02:05+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nDear Cancer, your water nature is not too much. It is exactly enough.\n\nSave this for the day you need it. ⭐ ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18134617120876515",
       "reply_id": null
     }
   ],

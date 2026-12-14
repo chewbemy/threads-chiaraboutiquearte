@@ -1,16 +1,6 @@
 {
-  "counter": 436,
+  "counter": 437,
   "posts": [
-    {
-      "date": "2026-11-26T22:31:08+00:00",
-      "text": "Gratitude lands deeper when it's about a person, not a list.\n\nTry this prompt tonight:\n\nWho made my day a little easier without knowing it, and what exactly did they do?\n\nMaybe a stranger held a door. Maybe someone left the last seat free. Write the small action in one plain sentence, then see how it feels to name it. 🌟",
-      "pillar": "gratitude",
-      "format": "prompt",
-      "product": null,
-      "community": null,
-      "thread_id": "18124740304955664",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T23:31:09+00:00",
       "text": "A mental diet doesn't mean banning every unwanted thought. ⭐\n\nThoughts will visit. What grows is the one you retell, replay and add to.\n\nSo let the old one pass without a debate. Then say one plain sentence in the voice of who you're becoming: \"I handle things calmly.\"\n\nSay it as if it's already true. 💜",
@@ -4721,6 +4711,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18140965855661599",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T20:01:56+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nThe Sagittarius way of loving: always seeking meaning, adventurous, all in.\n\n💜⭐🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17981057723938249",
       "reply_id": null
     }
   ],

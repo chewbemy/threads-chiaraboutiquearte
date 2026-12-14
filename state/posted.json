@@ -1,16 +1,6 @@
 {
-  "counter": 438,
+  "counter": 439,
   "posts": [
-    {
-      "date": "2026-11-27T12:01:34+00:00",
-      "text": "Today I told the same story about an awkward phone call three times. By the third time, it had grown. More details, more drama, a worse ending than the real one.\n\nI noticed that retelling is feeding. So the fourth time I said, \"It was awkward. It's done.\" Then I pictured the call ending calmly, just for a few seconds. ✨\n\nNext time, notice what you're feeding. 💜",
-      "pillar": "assumption",
-      "format": "observation",
-      "product": "assumption",
-      "community": null,
-      "thread_id": "17971302537215396",
-      "reply_id": "18226559869347202"
-    },
     {
       "date": "2026-11-27T13:02:07+00:00",
       "text": "First Quarter\n\nThe First Quarter is not asking you to rush. It asks for action.\n\nSend it to someone who needs the reminder.\n\n💫",
@@ -4726,6 +4716,18 @@
       "community": "astrology",
       "thread_id": "18355446787283715",
       "reply_id": "18108932456456271"
+    },
+    {
+      "date": "2026-12-14T21:01:58+00:00",
+      "text": "II · The High Priestess\n\n🌟 If this card found you today, read it as a sign of intuition. 🔮 💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_high_priestess",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18198551692404810",
+      "reply_id": null
     }
   ],
   "ghosts": [

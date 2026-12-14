@@ -1,16 +1,6 @@
 {
-  "counter": 435,
+  "counter": 436,
   "posts": [
-    {
-      "date": "2026-11-26T21:31:10+00:00",
-      "text": "Scripting gets easier in the past tense. ✨\n\nTry this in two minutes:\n\n1. Pick something small that's coming up. A phone call, a meeting, a walk.\n\n2. Write three lines as if it already went well. \"I called her. My voice was steady. We both laughed.\"\n\n3. Add one detail you could hear or touch. A warm mug, rain on the window.\n\nKeep it believable to you. 💜",
-      "pillar": "scripting",
-      "format": "micro_practice",
-      "product": "scripting",
-      "community": "manifestation",
-      "thread_id": "18133499519492541",
-      "reply_id": "18102944849537559"
-    },
     {
       "date": "2026-11-26T22:31:08+00:00",
       "text": "Gratitude lands deeper when it's about a person, not a list.\n\nTry this prompt tonight:\n\nWho made my day a little easier without knowing it, and what exactly did they do?\n\nMaybe a stranger held a door. Maybe someone left the last seat free. Write the small action in one plain sentence, then see how it feels to name it. 🌟",
@@ -4720,6 +4710,18 @@
       "community": "astrology",
       "thread_id": "18142439494729542",
       "reply_id": "18019434443988805"
+    },
+    {
+      "date": "2026-12-14T19:31:39+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nAquarius in three words: visionary, independent, original.\n\nLet this one stay with you tonight.\n\n🔮🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18140965855661599",
+      "reply_id": null
     }
   ],
   "ghosts": [

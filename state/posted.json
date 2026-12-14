@@ -1,17 +1,6 @@
 {
-  "counter": 439,
+  "counter": 440,
   "posts": [
-    {
-      "date": "2026-11-27T13:02:07+00:00",
-      "text": "First Quarter\n\nThe First Quarter is not asking you to rush. It asks for action.\n\nSend it to someone who needs the reminder.\n\n💫",
-      "pillar": "visual:moon",
-      "format": "video",
-      "subject": "moon:first_quarter",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "17892946521468329",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T13:33:19+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\nThe Virgo way of loving: thoughtful, precise, all in.\n\nA little magic for your feed. ✨ ⭐ 💫",
@@ -4727,6 +4716,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18198551692404810",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T21:31:48+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nPisces season is a reminder to be guided by intuition, even for a day.\n\nLet this one stay with you tonight.\n\n✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18153261802487142",
       "reply_id": null
     }
   ],

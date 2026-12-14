@@ -1,16 +1,6 @@
 {
-  "counter": 422,
+  "counter": 423,
   "posts": [
-    {
-      "date": "2026-11-25T22:31:06+00:00",
-      "text": "A sign can be a mirror, not a verdict.\n\nPick the element you feel closest to: fire, earth, air or water. Then write:\n\nWhen I'm at my best, how does that element show up in me? And when I'm worn out, what does it look like when it's too much or too little?\n\nAnswer with one real moment for each. 💫",
-      "pillar": "astrology",
-      "format": "prompt",
-      "product": null,
-      "community": null,
-      "thread_id": "18060744668804085",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T23:31:14+00:00",
       "text": "We think intuition is a voice that should arrive loud and clear. So we wait, and hear nothing, and decide we don't have any.\n\nTry this: it's usually a lean, not a voice. A small pull toward, a small pull away.\n\nSit for one minute. Ask a simple yes or no question. Notice your chest, not your thoughts. ✨",
@@ -4694,6 +4684,18 @@
       "community": "astrology",
       "thread_id": "18024994979732559",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T13:01:56+00:00",
+      "text": "VIII · Strength\n\nToday's card carries three gifts: courage, patience and soft power.\n\nRead it, then close your eyes for three breaths. 🌟 💫 💜",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:strength",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18054164195827479",
+      "reply_id": "18113179058213697"
     }
   ],
   "ghosts": [

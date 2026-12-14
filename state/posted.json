@@ -1,16 +1,6 @@
 {
-  "counter": 425,
+  "counter": 426,
   "posts": [
-    {
-      "date": "2026-11-26T13:01:34+00:00",
-      "text": "Myth: 3-6-9 and 55x5 work like secret codes, so the numbers do the job.\n\nTruth: they're just ways to repeat one sentence.\n\n3-6-9: write it 3 times in the morning, 6 in the afternoon, 9 at night.\n55x5: write it 55 times a day for 5 days.\n\nPick a sentence you can half believe, and slow down on each line. The count holds you. Your attention is the point. ⭐💜",
-      "pillar": "scripting",
-      "format": "myth",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "18085550714344805",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T14:01:22+00:00",
       "text": "Tonight, take a scrap of paper and draw a line down the middle.\n\nOn the left, write one money fact. Only what you could show someone. \"Rent is due on the first.\" \"There are coins in my jar.\"\n\nOn the right, write the story your mind adds. \"I'll never catch up.\"\n\nLook at both for one slow breath. Often the fact is smaller than the story. ✨",
@@ -4700,6 +4690,18 @@
       "community": "astrology",
       "thread_id": "18007882767040032",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T14:31:55+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nWhat the stars gave Leo: a heart that is warm and a mind that is brave of heart. 💫 🌟 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18079120850778598",
+      "reply_id": "18222214540355895"
     }
   ],
   "ghosts": [
@@ -4807,6 +4809,11 @@
       "date": "2026-12-13T14:31:37+00:00",
       "text": "What's something you did before a big moment to feel steady? A breath, a phrase, a lucky ring. Tell me in one line. 💫",
       "thread_id": "18224643235361585"
+    },
+    {
+      "date": "2026-12-14T14:31:20+00:00",
+      "text": "What's a word or phrase you say to yourself when things feel heavy? Even a silly one counts. One line is plenty. 💜",
+      "thread_id": "17951088072076120"
     }
   ],
   "started": "2026-11-23"

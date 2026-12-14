@@ -1,16 +1,6 @@
 {
-  "counter": 429,
+  "counter": 430,
   "posts": [
-    {
-      "date": "2026-11-26T16:31:12+00:00",
-      "text": "🔮 A moon cycle lasts about a month. That's a kind size for a check-in, and you can use it on any night.\n\nTry this prompt:\n\nWhat is one thing I started quietly this past month, and what small step would help it grow over the next four weeks?\n\nWrite one real example, not a goal for the whole year. A small step you can picture is enough. ⭐",
-      "pillar": "moon",
-      "format": "prompt",
-      "product": "journal2027",
-      "community": "astrology",
-      "thread_id": "18429139738155636",
-      "reply_id": "18191856415365140"
-    },
     {
       "date": "2026-11-26T17:31:06+00:00",
       "text": "We say: \"I'll journal when I have something worth writing.\"\n\nTry the other way around. You write when you have nothing, and a small something shows up. A tired sentence is enough to start.\n\nOpen to a fresh line and write: \"Right now I feel...\" Finish it once, even if it's just \"hungry and a bit flat.\" 🌟",
@@ -4708,6 +4698,18 @@
       "community": "astrology",
       "thread_id": "18141971269658914",
       "reply_id": "18164200450504322"
+    },
+    {
+      "date": "2026-12-14T16:31:44+00:00",
+      "text": "XV · The Devil\n\nPull this card and breathe. Attachment, shadow, liberation.\n\nA little magic for your feed.\n\n💜✨\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_devil",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18124147274076076",
+      "reply_id": null
     }
   ],
   "ghosts": [

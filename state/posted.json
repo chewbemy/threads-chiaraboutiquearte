@@ -1,16 +1,6 @@
 {
-  "counter": 431,
+  "counter": 432,
   "posts": [
-    {
-      "date": "2026-11-26T18:01:22+00:00",
-      "text": "I was waiting for the lift today, scrolling out of habit. The doors opened and I realized I had not looked up once.\n\nSo on the way down I stood still and counted three things I could hear. A hum, a cough, my own footsteps on the floor.\n\nIt took ten seconds. Waiting rooms like that are all around us, if we notice them. 💫",
-      "pillar": "mindfulness",
-      "format": "observation",
-      "product": null,
-      "community": "mindfulness",
-      "thread_id": "18122390690060643",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T19:01:24+00:00",
       "text": "Myth: shadow work means digging up your darkest memories.\n\nTruth: your shadow also holds gifts you hid long ago. The loud laugh, the big idea, the clear \"no.\" ✨\n\nTry this prompt:\n\nWhat did I stop doing as a child because someone frowned or laughed?\n\nWrite one memory. Then ask what small piece of it you could welcome back this week. 🌟",
@@ -4712,6 +4702,18 @@
       "community": "astrology",
       "thread_id": "18134617120876515",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T17:32:11+00:00",
+      "text": "Taurus\n\nTonight's star story is Taurus, the bull who carries the Pleiades on his shoulder.\n\nA little magic for your feed.\n\n⭐💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17987137215138869",
+      "reply_id": "17991711918004101"
     }
   ],
   "ghosts": [

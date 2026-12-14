@@ -1,16 +1,6 @@
 {
-  "counter": 432,
+  "counter": 433,
   "posts": [
-    {
-      "date": "2026-11-26T19:01:24+00:00",
-      "text": "Myth: shadow work means digging up your darkest memories.\n\nTruth: your shadow also holds gifts you hid long ago. The loud laugh, the big idea, the clear \"no.\" ✨\n\nTry this prompt:\n\nWhat did I stop doing as a child because someone frowned or laughed?\n\nWrite one memory. Then ask what small piece of it you could welcome back this week. 🌟",
-      "pillar": "shadow",
-      "format": "myth",
-      "product": "shadow",
-      "community": null,
-      "thread_id": "17920413366537363",
-      "reply_id": "18392821504226245"
-    },
     {
       "date": "2026-11-26T20:01:12+00:00",
       "text": "Try this tonight, once the light is off.\n\nLie on your back and let your eyes rest closed. Ask one small question, like \"What do I need tomorrow?\" Then stop asking.\n\nBreathe and wait for ten slow breaths. Watch for a word, a picture, or just a feeling in your body.\n\nIf nothing comes, that's fine. You listened. Sleep with the question. 🔮💜",
@@ -4714,6 +4704,18 @@
       "community": "astrology",
       "thread_id": "17987137215138869",
       "reply_id": "17991711918004101"
+    },
+    {
+      "date": "2026-12-14T18:02:04+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nThe Virgo way of loving: devoted, thoughtful, all in.\n\n✨💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17885105577548742",
+      "reply_id": null
     }
   ],
   "ghosts": [

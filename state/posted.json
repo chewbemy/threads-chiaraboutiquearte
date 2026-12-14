@@ -1,16 +1,6 @@
 {
-  "counter": 421,
+  "counter": 422,
   "posts": [
-    {
-      "date": "2026-11-25T21:31:15+00:00",
-      "text": "A one-minute practice for the doorway.\n\n1. Before you walk into a new room, stop at the threshold. Rest one hand on the frame.\n\n2. Take one slow breath out. Feel the wood or the metal under your palm.\n\n3. Step through when you're ready, not before.\n\nYou carry less of the last room into the next one. 🌟",
-      "pillar": "mindfulness",
-      "format": "micro_practice",
-      "product": null,
-      "community": "mindfulness",
-      "thread_id": "18448952287131111",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T22:31:06+00:00",
       "text": "A sign can be a mirror, not a verdict.\n\nPick the element you feel closest to: fire, earth, air or water. Then write:\n\nWhen I'm at my best, how does that element show up in me? And when I'm worn out, what does it look like when it's too much or too little?\n\nAnswer with one real moment for each. 💫",
@@ -4691,6 +4681,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17923889712497088",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T12:31:40+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nCancer in three words: tender, deeply caring, protective.\n\nKeep this one close. 🔮 ⭐ 🌟\n\nLike my art? My shop is one tap away, in my bio",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18024994979732559",
       "reply_id": null
     }
   ],

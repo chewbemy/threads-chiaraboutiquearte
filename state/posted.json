@@ -1,17 +1,6 @@
 {
-  "counter": 442,
+  "counter": 443,
   "posts": [
-    {
-      "date": "2026-11-27T15:02:22+00:00",
-      "text": "Waning Crescent\n\nSmall Waning Crescent ritual: light a candle and write one line about rest.\n\nKeep this one close. ✨ ⭐",
-      "pillar": "visual:moon",
-      "format": "video",
-      "subject": "moon:waning_crescent",
-      "product": null,
-      "community": null,
-      "thread_id": "18113350138914942",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T15:32:38+00:00",
       "text": "Try this tonight, in the first minute after the light goes off.\n\nLet your hands be heavy on the blanket. Now find the oldest sound in the room: a fridge hum, a pipe, wind at the glass. Listen to it for five slow breaths.\n\nWhen your mind wanders off, come back to that one sound. It's a small anchor, and it's already there. 💫",
@@ -4731,6 +4720,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18460091152123972",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T23:01:54+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nA earth sign ruled by Saturn. Ambitious, grounded, built to last. 🔮 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18136051850306449",
       "reply_id": null
     }
   ],

@@ -1,17 +1,6 @@
 {
-  "counter": 440,
+  "counter": 441,
   "posts": [
-    {
-      "date": "2026-11-27T13:33:19+00:00",
-      "text": "Virgo · Aug 23 – Sep 22\n\nThe Virgo way of loving: thoughtful, precise, all in.\n\nA little magic for your feed. ✨ ⭐ 💫",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:virgo",
-      "product": null,
-      "community": null,
-      "thread_id": "17916403503473893",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T14:32:15+00:00",
       "text": "Myth: a new moon intention should be a long wish list, and the full moon is when you grade how it went.\n\nTruth: one small intention you can actually do is enough. Make it a verb. \"This month I'll walk after lunch.\"\n\nAt the full moon, skip the grading. Ask two things: what did this make room for, and what can I put down now? 💫",
@@ -4729,6 +4718,18 @@
       "community": "astrology",
       "thread_id": "18153261802487142",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T22:02:21+00:00",
+      "text": "Cygnus\n\nMake a wish on Cygnus, the swan flying along the Milky Way with open wings.\n\nSave this for the day you need it.\n\n💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:cygnus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17954331024362551",
+      "reply_id": "17927446815456452"
     }
   ],
   "ghosts": [

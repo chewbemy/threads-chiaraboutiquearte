@@ -1,16 +1,6 @@
 {
-  "counter": 428,
+  "counter": 429,
   "posts": [
-    {
-      "date": "2026-11-26T15:31:10+00:00",
-      "text": "A two-minute practice for when someone really gets on your nerves. ⭐\n\n1. Name the one quality that bothers you most. Loud, bossy, careless, always cheerful.\n\n2. Ask: \"Where does a small piece of this live in me, even quietly?\"\n\n3. Write the first answer you hear. Then add: \"Thank you for showing me.\"\n\nYou don't have to like them. You're only learning from the sting. 💜",
-      "pillar": "shadow",
-      "format": "micro_practice",
-      "product": null,
-      "community": null,
-      "thread_id": "18094077224697905",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T16:31:12+00:00",
       "text": "🔮 A moon cycle lasts about a month. That's a kind size for a check-in, and you can use it on any night.\n\nTry this prompt:\n\nWhat is one thing I started quietly this past month, and what small step would help it grow over the next four weeks?\n\nWrite one real example, not a goal for the whole year. A small step you can picture is enough. ⭐",
@@ -4706,6 +4696,18 @@
       "community": "astrology",
       "thread_id": "18435502969148288",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T16:01:57+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n⭐ Repeat after me, Sagittarius: “Every horizon I chase brings me closer to myself.”\n\nYour daily dose of stardust. 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18141971269658914",
+      "reply_id": "18164200450504322"
     }
   ],
   "ghosts": [

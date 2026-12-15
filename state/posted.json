@@ -1,17 +1,6 @@
 {
-  "counter": 449,
+  "counter": 450,
   "posts": [
-    {
-      "date": "2026-11-27T20:02:23+00:00",
-      "text": "XXI · The World\n\nSit with The World for a minute. What does completion mean for you right now?\n\nKeep this one close.\n\n🌟⭐💫",
-      "pillar": "visual:tarot",
-      "format": "video",
-      "subject": "tarot:the_world",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "17884548402548690",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T20:32:05+00:00",
       "text": "IV · The Emperor\n\nYour sign to stop waiting: The Emperor, the card of structure.\n\nRead it, then close your eyes for three breaths. 🔮 ⭐",
@@ -4740,6 +4729,18 @@
       "community": "astrology",
       "thread_id": "18002432189830960",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T14:32:00+00:00",
+      "text": "VI · The Lovers\n\nKeywords: union, choice, alignment.\n\nLet this one stay with you tonight. 💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_lovers",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18114371756610403",
+      "reply_id": "17982619266138112"
     }
   ],
   "ghosts": [
@@ -4852,6 +4853,11 @@
       "date": "2026-12-14T14:31:20+00:00",
       "text": "What's a word or phrase you say to yourself when things feel heavy? Even a silly one counts. One line is plenty. 💜",
       "thread_id": "17951088072076120"
+    },
+    {
+      "date": "2026-12-15T14:31:23+00:00",
+      "text": "What's one thing you've outgrown but still hold onto out of habit? A belief, a routine, a name. Tell me in a few words. 🌟",
+      "thread_id": "17898796716434472"
     }
   ],
   "started": "2026-11-23"

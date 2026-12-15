@@ -1,17 +1,6 @@
 {
-  "counter": 453,
+  "counter": 454,
   "posts": [
-    {
-      "date": "2026-11-27T22:32:03+00:00",
-      "text": "XVII · The Star\n\n🌟 Card of the moment: The Star. Let it ask you about renewal. ⭐",
-      "pillar": "visual:tarot",
-      "format": "video",
-      "subject": "tarot:the_star",
-      "product": "scripting",
-      "community": "manifestation",
-      "thread_id": "18086005898539497",
-      "reply_id": "18404373583203311"
-    },
     {
       "date": "2026-11-27T23:31:52+00:00",
       "text": "Corona Borealis\n\nTonight's star story is Corona Borealis, the crown of Ariadne, a small half circle of stars.\n\nRead it, then close your eyes for three breaths. 🔮",
@@ -4744,6 +4733,18 @@
       "community": "astrology",
       "thread_id": "18091211108308930",
       "reply_id": "18135111352616430"
+    },
+    {
+      "date": "2026-12-15T16:32:11+00:00",
+      "text": "Pegasus\n\nPegasus: the winged horse, its great square marking autumn nights.\n\nScreenshot it, set it as your wallpaper. 🌟 💜",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:pegasus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17883047889562763",
+      "reply_id": null
     }
   ],
   "ghosts": [

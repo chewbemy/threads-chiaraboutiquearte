@@ -1,17 +1,6 @@
 {
-  "counter": 455,
+  "counter": 456,
   "posts": [
-    {
-      "date": "2026-11-28T12:02:35+00:00",
-      "text": "Waning Gibbous\n\n🔮 Under the Waning Gibbous, give your energy to sharing.\n\nHold onto this energy today.",
-      "pillar": "visual:moon",
-      "format": "video",
-      "subject": "moon:waning_gibbous",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "17957155872301502",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T12:32:08+00:00",
       "text": "Water\n\nA Water ritual for today: make room for emotion.\n\nA little magic for your feed.\n\n✨🔮💜",
@@ -4746,6 +4735,18 @@
       "community": "tarot",
       "thread_id": "18039815033896593",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T17:31:38+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n🔮 Sagittarius season is a reminder to be optimistic, even for a day.\n\nSend it to someone who needs the reminder. 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18150586789597317",
+      "reply_id": "18120189626597299"
     }
   ],
   "ghosts": [

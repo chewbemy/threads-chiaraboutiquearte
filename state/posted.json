@@ -1,16 +1,6 @@
 {
-  "counter": 459,
+  "counter": 460,
   "posts": [
-    {
-      "date": "2026-11-28T14:32:09+00:00",
-      "text": "The third eye is a symbol, not something to force open. It points to the space between your brows, where your attention can rest with your eyes closed.\n\nTry three slow breaths with your focus there. No pictures needed. Just a soft place to look from. 🔮\n\nWhen you get that still, what is the first small thing you notice, and have you been stepping around it? 💫",
-      "pillar": "intuition",
-      "format": "question",
-      "product": "thirdeye",
-      "community": "meditation",
-      "thread_id": "18097752626187622",
-      "reply_id": "18669561619001528"
-    },
     {
       "date": "2026-11-28T15:03:20+00:00",
       "text": "The Sun\n\nThree gifts of The Sun: identity, vitality, purpose. ✨ 🔮 💜",
@@ -4750,6 +4740,18 @@
       "community": "astrology",
       "thread_id": "17915414307311129",
       "reply_id": "18449642149176906"
+    },
+    {
+      "date": "2026-12-15T19:31:44+00:00",
+      "text": "IV · The Emperor\n\nKeywords: structure, stability, leadership.\n\nSend it to someone who needs the reminder. 🔮",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_emperor",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17981502588167434",
+      "reply_id": null
     }
   ],
   "ghosts": [

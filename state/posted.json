@@ -1,17 +1,6 @@
 {
-  "counter": 456,
+  "counter": 457,
   "posts": [
-    {
-      "date": "2026-11-28T12:32:08+00:00",
-      "text": "Water\n\nA Water ritual for today: make room for emotion.\n\nA little magic for your feed.\n\n✨🔮💜",
-      "pillar": "visual:element",
-      "format": "video",
-      "subject": "element:water",
-      "product": "journal2027",
-      "community": null,
-      "thread_id": "18253467556313328",
-      "reply_id": "18135143560836786"
-    },
     {
       "date": "2026-11-28T13:32:16+00:00",
       "text": "V · The Hierophant\n\nWhen The Hierophant appears, it rarely whispers. It speaks of wisdom and guidance.\n\nKeep this one close.\n\n🔮🌟",
@@ -4747,6 +4736,18 @@
       "community": "astrology",
       "thread_id": "18150586789597317",
       "reply_id": "18120189626597299"
+    },
+    {
+      "date": "2026-12-15T18:02:00+00:00",
+      "text": "VII · The Chariot\n\n🌟 When The Chariot appears, it rarely whispers. It speaks of drive and direction. ⭐",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_chariot",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18103753199443256",
+      "reply_id": null
     }
   ],
   "ghosts": [

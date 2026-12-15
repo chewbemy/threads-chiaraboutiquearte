@@ -1,17 +1,6 @@
 {
-  "counter": 450,
+  "counter": 451,
   "posts": [
-    {
-      "date": "2026-11-27T20:32:05+00:00",
-      "text": "IV · The Emperor\n\nYour sign to stop waiting: The Emperor, the card of structure.\n\nRead it, then close your eyes for three breaths. 🔮 ⭐",
-      "pillar": "visual:tarot",
-      "format": "video",
-      "subject": "tarot:the_emperor",
-      "product": "money",
-      "community": null,
-      "thread_id": "18085162286415812",
-      "reply_id": "18378158785241115"
-    },
     {
       "date": "2026-11-27T21:32:08+00:00",
       "text": "XX · Judgement\n\n💫 Your sign to stop waiting: Judgement, the card of rebirth.\n\nWritten in the stars, delivered to you.",
@@ -4741,6 +4730,18 @@
       "community": "tarot",
       "thread_id": "18114371756610403",
       "reply_id": "17982619266138112"
+    },
+    {
+      "date": "2026-12-15T15:02:17+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nRepeat after me, Capricorn: “I build slowly, and what I build stays.”\n\n✨💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18105767159387239",
+      "reply_id": null
     }
   ],
   "ghosts": [

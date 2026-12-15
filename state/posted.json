@@ -1,17 +1,6 @@
 {
-  "counter": 466,
+  "counter": 467,
   "posts": [
-    {
-      "date": "2026-11-28T19:02:08+00:00",
-      "text": "XVI · The Tower\n\n🌟 Today's card carries three gifts: sudden change, revelation and awakening.\n\nScreenshot it, set it as your wallpaper. ⭐ 💫",
-      "pillar": "visual:tarot",
-      "format": "video",
-      "subject": "tarot:the_tower",
-      "product": null,
-      "community": null,
-      "thread_id": "18150905041497155",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T19:32:03+00:00",
       "text": "Leo · Jul 23 – Aug 22\n\nA fire sign ruled by Sun. Warm, generous, brave of heart.\n\nBreathe in, read it twice.\n\n💫✨",
@@ -4757,6 +4746,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18115029347579949",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T23:02:00+00:00",
+      "text": "0 · The Fool\n\nToday's card carries three gifts: new beginnings, trust and leap of faith.\n\nScreenshot it, set it as your wallpaper.\n\n💫\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_fool",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18126391895326931",
       "reply_id": null
     }
   ],

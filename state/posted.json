@@ -1,17 +1,6 @@
 {
-  "counter": 451,
+  "counter": 452,
   "posts": [
-    {
-      "date": "2026-11-27T21:32:08+00:00",
-      "text": "XX · Judgement\n\n💫 Your sign to stop waiting: Judgement, the card of rebirth.\n\nWritten in the stars, delivered to you.",
-      "pillar": "visual:tarot",
-      "format": "video",
-      "subject": "tarot:judgement",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "17916833232550756",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T22:02:20+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\nJournal prompt for Libra energy: Where in your life are you ready to restore balance?\n\n💫",
@@ -4741,6 +4730,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18105767159387239",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T15:32:24+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nTo every Virgo: you are precise and quietly wise. Never let anyone dim that.\n\nPause here for a moment. ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17963568543013254",
       "reply_id": null
     }
   ],

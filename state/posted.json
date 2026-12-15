@@ -1,17 +1,6 @@
 {
-  "counter": 446,
+  "counter": 447,
   "posts": [
-    {
-      "date": "2026-11-27T18:02:16+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\nCancer energy: deeply caring, intuitive and tender.\n\nPause here for a moment.\n\n🌟🔮",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": null,
-      "thread_id": "18116872150875366",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T18:32:07+00:00",
       "text": "Mars\n\n⭐ Three gifts of Mars: drive, desire, courage.\n\nA little magic for your feed. 💜 ✨",
@@ -4737,6 +4726,18 @@
       "community": "astrology",
       "thread_id": "17987206635134835",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T13:02:22+00:00",
+      "text": "Libra\n\nSome stars have been telling the same story for millennia. Libra: the scales, the only sign of the zodiac that is an object.\n\nKeep this one close. ✨ ⭐",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:libra",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18426243865159192",
+      "reply_id": "18197105317407861"
     }
   ],
   "ghosts": [

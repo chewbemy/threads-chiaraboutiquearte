@@ -1,17 +1,6 @@
 {
-  "counter": 454,
+  "counter": 455,
   "posts": [
-    {
-      "date": "2026-11-27T23:31:52+00:00",
-      "text": "Corona Borealis\n\nTonight's star story is Corona Borealis, the crown of Ariadne, a small half circle of stars.\n\nRead it, then close your eyes for three breaths. 🔮",
-      "pillar": "visual:constellation",
-      "format": "video",
-      "subject": "const:corona_borealis",
-      "product": null,
-      "community": null,
-      "thread_id": "18097521743503476",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T12:02:35+00:00",
       "text": "Waning Gibbous\n\n🔮 Under the Waning Gibbous, give your energy to sharing.\n\nHold onto this energy today.",
@@ -4744,6 +4733,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17883047889562763",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T17:01:58+00:00",
+      "text": "XII · The Hanged Man\n\n⭐ Your sign to stop waiting: The Hanged Man, the card of surrender.\n\nPause here for a moment. 🌟 💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_hanged_man",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18039815033896593",
       "reply_id": null
     }
   ],

@@ -1,17 +1,6 @@
 {
-  "counter": 447,
+  "counter": 448,
   "posts": [
-    {
-      "date": "2026-11-27T18:32:07+00:00",
-      "text": "Mars\n\n⭐ Three gifts of Mars: drive, desire, courage.\n\nA little magic for your feed. 💜 ✨",
-      "pillar": "visual:planet",
-      "format": "video",
-      "subject": "planet:mars",
-      "product": "journal2027",
-      "community": "astrology",
-      "thread_id": "18137226310680879",
-      "reply_id": "18400914418204744"
-    },
     {
       "date": "2026-11-27T19:02:16+00:00",
       "text": "I · The Magician\n\n⭐ Pull this card and breathe. Willpower, manifestation, skill.\n\nWritten in the stars, delivered to you. 💜",
@@ -4738,6 +4727,18 @@
       "community": "astrology",
       "thread_id": "18426243865159192",
       "reply_id": "18197105317407861"
+    },
+    {
+      "date": "2026-12-15T13:31:45+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nBorn between Nov 22 – Dec 21? Then you know: optimistic first, always seeking meaning always.\n\nWritten in the stars, delivered to you.\n\n🔮🌟\n\nIf this one speaks to you, the whole collection is linked in my bio 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17889412854512067",
+      "reply_id": null
     }
   ],
   "ghosts": [

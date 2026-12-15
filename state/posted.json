@@ -1,17 +1,6 @@
 {
-  "counter": 464,
+  "counter": 465,
   "posts": [
-    {
-      "date": "2026-11-28T17:32:11+00:00",
-      "text": "Cassiopeia\n\nTonight's star story is Cassiopeia, the queen on her throne, a bright W above the northern sky.\n\nKeep this one close.\n\n🌟",
-      "pillar": "visual:constellation",
-      "format": "video",
-      "subject": "const:cassiopeia",
-      "product": null,
-      "community": null,
-      "thread_id": "18663984979011246",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T18:02:08+00:00",
       "text": "Jupiter\n\n💜 Jupiter rules growth, luck, expansion. 🌟",
@@ -4756,6 +4745,18 @@
       "community": "astrology",
       "thread_id": "18033069482869876",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T22:01:55+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n🔮 A soft note for Sagittarius: Where would you go tomorrow if nothing held you back? ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18149507341591724",
+      "reply_id": "18083232440470895"
     }
   ],
   "ghosts": [

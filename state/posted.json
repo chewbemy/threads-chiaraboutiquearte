@@ -1,17 +1,6 @@
 {
-  "counter": 460,
+  "counter": 461,
   "posts": [
-    {
-      "date": "2026-11-28T15:03:20+00:00",
-      "text": "The Sun\n\nThree gifts of The Sun: identity, vitality, purpose. ✨ 🔮 💜",
-      "pillar": "visual:planet",
-      "format": "video",
-      "subject": "planet:sun",
-      "product": null,
-      "community": null,
-      "thread_id": "18118276841037649",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T15:32:07+00:00",
       "text": "Aquarius · Jan 20 – Feb 18\n\nThe Aquarius way of loving: original, ahead of their time, all in.\n\nScreenshot it, set it as your wallpaper. ✨ 💫 ⭐",
@@ -4751,6 +4740,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "17981502588167434",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T20:02:23+00:00",
+      "text": "Capricornus\n\nLook up tonight and find Capricornus, the sea-goat, half mountain climber, half creature of the deep.\n\nScreenshot it, set it as your wallpaper. 💜 ✨",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:capricornus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17955747387360022",
       "reply_id": null
     }
   ],

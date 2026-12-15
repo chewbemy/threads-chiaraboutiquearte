@@ -1,17 +1,6 @@
 {
-  "counter": 467,
+  "counter": 468,
   "posts": [
-    {
-      "date": "2026-11-28T19:32:03+00:00",
-      "text": "Leo · Jul 23 – Aug 22\n\nA fire sign ruled by Sun. Warm, generous, brave of heart.\n\nBreathe in, read it twice.\n\n💫✨",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18025282859943965",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T20:02:16+00:00",
       "text": "XV · The Devil\n\n⭐ The Devil reminds you that shadow is allowed.",
@@ -4759,6 +4748,18 @@
       "community": "tarot",
       "thread_id": "18126391895326931",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T23:31:34+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nRepeat after me, Virgo: “Done with care is better than done perfectly.”\n\nLet this one stay with you tonight. 🔮 💫 ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18143463487643930",
+      "reply_id": "17994770037084521"
     }
   ],
   "ghosts": [

@@ -1,17 +1,6 @@
 {
-  "counter": 458,
+  "counter": 459,
   "posts": [
-    {
-      "date": "2026-11-28T14:02:18+00:00",
-      "text": "Mercury\n\nAffirmation for Mercury energy: “I honour my mind.”\n\nSend it to someone who needs the reminder. 💫 ⭐ 💜",
-      "pillar": "visual:planet",
-      "format": "video",
-      "subject": "planet:mercury",
-      "product": null,
-      "community": null,
-      "thread_id": "18091347386289909",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T14:32:09+00:00",
       "text": "The third eye is a symbol, not something to force open. It points to the space between your brows, where your attention can rest with your eyes closed.\n\nTry three slow breaths with your focus there. No pictures needed. Just a soft place to look from. 🔮\n\nWhen you get that still, what is the first small thing you notice, and have you been stepping around it? 💫",
@@ -4749,6 +4738,18 @@
       "community": "tarot",
       "thread_id": "18111608098980996",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T19:02:02+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\n🔮 What the stars gave Capricorn: a heart that is built to last and a mind that is grounded.\n\nScreenshot it, set it as your wallpaper. 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17915414307311129",
+      "reply_id": "18449642149176906"
     }
   ],
   "ghosts": [

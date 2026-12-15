@@ -1,17 +1,6 @@
 {
-  "counter": 461,
+  "counter": 462,
   "posts": [
-    {
-      "date": "2026-11-28T15:32:07+00:00",
-      "text": "Aquarius · Jan 20 – Feb 18\n\nThe Aquarius way of loving: original, ahead of their time, all in.\n\nScreenshot it, set it as your wallpaper. ✨ 💫 ⭐",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:aquarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17980116902936510",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T16:32:05+00:00",
       "text": "Pegasus\n\n💫 Look up tonight and find Pegasus, the winged horse, its great square marking autumn nights.\n\nWritten in the stars, delivered to you.",
@@ -4752,6 +4741,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17955747387360022",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T20:32:13+00:00",
+      "text": "The Moon\n\nAffirmation for The Moon energy: “I honour my emotion.”\n\nSend it to someone who needs the reminder.\n\n💜",
+      "pillar": "visual:planet",
+      "test": true,
+      "format": "video",
+      "subject": "planet:moon",
+      "product": null,
+      "community": "manifestation",
+      "thread_id": "18174144880478476",
       "reply_id": null
     }
   ],

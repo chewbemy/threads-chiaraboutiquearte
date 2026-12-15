@@ -1,17 +1,6 @@
 {
-  "counter": 452,
+  "counter": 453,
   "posts": [
-    {
-      "date": "2026-11-27T22:02:20+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\nJournal prompt for Libra energy: Where in your life are you ready to restore balance?\n\n💫",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:libra",
-      "product": null,
-      "community": null,
-      "thread_id": "18126209951473107",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T22:32:03+00:00",
       "text": "XVII · The Star\n\n🌟 Card of the moment: The Star. Let it ask you about renewal. ⭐",
@@ -4743,6 +4732,18 @@
       "community": "astrology",
       "thread_id": "17963568543013254",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T16:01:56+00:00",
+      "text": "Libra · Sep 23 – Oct 22\n\nLibra season is a reminder to be a lover of beauty, even for a day.\n\nScreenshot it, set it as your wallpaper. ✨ 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:libra",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18091211108308930",
+      "reply_id": "18135111352616430"
     }
   ],
   "ghosts": [

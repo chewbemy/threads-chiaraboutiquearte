@@ -1,17 +1,6 @@
 {
-  "counter": 457,
+  "counter": 458,
   "posts": [
-    {
-      "date": "2026-11-28T13:32:16+00:00",
-      "text": "V · The Hierophant\n\nWhen The Hierophant appears, it rarely whispers. It speaks of wisdom and guidance.\n\nKeep this one close.\n\n🔮🌟",
-      "pillar": "visual:tarot",
-      "format": "video",
-      "subject": "tarot:the_hierophant",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "18135917845828787",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T14:02:18+00:00",
       "text": "Mercury\n\nAffirmation for Mercury energy: “I honour my mind.”\n\nSend it to someone who needs the reminder. 💫 ⭐ 💜",
@@ -4747,6 +4736,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18103753199443256",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T18:31:46+00:00",
+      "text": "XI · Justice\n\nKeywords: truth, balance, cause and effect.\n\nSend it to someone who needs the reminder. ✨\n\nLove this style? There's more of my plum and gold art in my bio ✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:justice",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18111608098980996",
       "reply_id": null
     }
   ],

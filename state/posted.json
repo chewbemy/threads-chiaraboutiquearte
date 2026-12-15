@@ -1,17 +1,6 @@
 {
-  "counter": 444,
+  "counter": 445,
   "posts": [
-    {
-      "date": "2026-11-27T16:32:01+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\n🌟 If you are a Sagittarius, this one is yours. Save it for your season.\n\nA little magic for your feed. 🔮 ⭐",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": "journal2027",
-      "community": null,
-      "thread_id": "18228878539338060",
-      "reply_id": "18148940737584828"
-    },
     {
       "date": "2026-11-27T17:02:16+00:00",
       "text": "III · The Empress\n\n✨ If this card found you today, read it as a sign of abundance.\n\nSave this for the day you need it.",
@@ -4735,6 +4724,18 @@
       "community": "tarot",
       "thread_id": "17915403327575780",
       "reply_id": "18108816041011657"
+    },
+    {
+      "date": "2026-12-15T12:01:57+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nA soft note for Taurus: What small comfort makes you feel truly safe?\n\n🔮💜\n\nIf this one speaks to you, the whole collection is linked in my bio 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18124823006605147",
+      "reply_id": null
     }
   ],
   "ghosts": [

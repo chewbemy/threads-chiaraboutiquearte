@@ -1,17 +1,6 @@
 {
-  "counter": 465,
+  "counter": 466,
   "posts": [
-    {
-      "date": "2026-11-28T18:02:08+00:00",
-      "text": "Jupiter\n\n💜 Jupiter rules growth, luck, expansion. 🌟",
-      "pillar": "visual:planet",
-      "format": "video",
-      "subject": "planet:jupiter",
-      "product": "journal2027",
-      "community": "astrology",
-      "thread_id": "18118944677608985",
-      "reply_id": "18403299199206162"
-    },
     {
       "date": "2026-11-28T19:02:08+00:00",
       "text": "XVI · The Tower\n\n🌟 Today's card carries three gifts: sudden change, revelation and awakening.\n\nScreenshot it, set it as your wallpaper. ⭐ 💫",
@@ -4757,6 +4746,18 @@
       "community": "astrology",
       "thread_id": "18149507341591724",
       "reply_id": "18083232440470895"
+    },
+    {
+      "date": "2026-12-15T22:31:49+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\n✨ Gemini in three words: quick, endlessly talkative, curious.\n\nScreenshot it, set it as your wallpaper.\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18115029347579949",
+      "reply_id": null
     }
   ],
   "ghosts": [

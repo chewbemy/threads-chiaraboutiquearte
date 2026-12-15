@@ -1,17 +1,6 @@
 {
-  "counter": 448,
+  "counter": 449,
   "posts": [
-    {
-      "date": "2026-11-27T19:02:16+00:00",
-      "text": "I · The Magician\n\n⭐ Pull this card and breathe. Willpower, manifestation, skill.\n\nWritten in the stars, delivered to you. 💜",
-      "pillar": "visual:tarot",
-      "format": "video",
-      "subject": "tarot:the_magician",
-      "product": null,
-      "community": null,
-      "thread_id": "18386900608233316",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T20:02:23+00:00",
       "text": "XXI · The World\n\nSit with The World for a minute. What does completion mean for you right now?\n\nKeep this one close.\n\n🌟⭐💫",
@@ -4738,6 +4727,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17889412854512067",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T14:02:27+00:00",
+      "text": "Sagittarius\n\n💜 Tonight's star story is Sagittarius, the archer aiming at the heart of the Milky Way.",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18002432189830960",
       "reply_id": null
     }
   ],

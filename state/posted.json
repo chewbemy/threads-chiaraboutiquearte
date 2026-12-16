@@ -1,17 +1,6 @@
 {
-  "counter": 478,
+  "counter": 479,
   "posts": [
-    {
-      "date": "2026-11-29T13:31:53+00:00",
-      "text": "Gemini · May 21 – Jun 20\n\n✨ A soft note for Gemini: Which idea have you not been able to stop thinking about?\n\nWritten in the stars, delivered to you.",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:gemini",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18107352851355058",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T14:02:23+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\nA soft note for Sagittarius: Where would you go tomorrow if nothing held you back?\n\nLet this one stay with you tonight.\n\n💫✨",
@@ -4768,6 +4757,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17988019997905314",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T17:02:02+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nA soft note for Cancer: Who makes you feel at home, and when did you last tell them?\n\nLet this one stay with you tonight. ✨ 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18158972785534224",
       "reply_id": null
     }
   ],

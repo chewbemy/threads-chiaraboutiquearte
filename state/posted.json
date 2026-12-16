@@ -1,17 +1,6 @@
 {
-  "counter": 473,
+  "counter": 474,
   "posts": [
-    {
-      "date": "2026-11-28T23:02:13+00:00",
-      "text": "Full Moon\n\nThe Full Moon is not asking you to rush. It asks for gratitude.\n\n🔮💜🌟",
-      "pillar": "visual:moon",
-      "format": "video",
-      "subject": "moon:full_moon",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "18130007785898709",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T23:32:03+00:00",
       "text": "The Moon\n\nJournal prompt: where is The Moon asking for your emotion? 💜",
@@ -4765,6 +4754,17 @@
       "community": "astrology",
       "thread_id": "18352474129253663",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T14:32:33+00:00",
+      "text": "Try this tonight, before you sleep.\n\nLook back at your day through the four elements. Was it fire (starting, pushing), earth (doing, fixing), air (thinking, talking) or water (feeling, resting)?\n\nWrite one line about the loudest element and one about the missing one. 🔮\n\nTomorrow, give the missing one five minutes. 💫",
+      "pillar": "astrology",
+      "format": "tonight",
+      "model": "claude-sonnet-5-5",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17921293596551815",
+      "reply_id": "18112602662569378"
     }
   ],
   "ghosts": [
@@ -4882,6 +4882,11 @@
       "date": "2026-12-15T14:31:23+00:00",
       "text": "What's one thing you've outgrown but still hold onto out of habit? A belief, a routine, a name. Tell me in a few words. 🌟",
       "thread_id": "17898796716434472"
+    },
+    {
+      "date": "2026-12-16T14:31:49+00:00",
+      "text": "What's a compliment you still keep with you? Not the biggest one. The one that stuck. ✨ One line is fine. 💜",
+      "thread_id": "18102585314671384"
     }
   ],
   "started": "2026-11-23"

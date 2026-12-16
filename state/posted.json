@@ -1,17 +1,6 @@
 {
-  "counter": 470,
+  "counter": 471,
   "posts": [
-    {
-      "date": "2026-11-28T21:02:13+00:00",
-      "text": "Pisces · Feb 19 – Mar 20\n\nWhat the stars gave Pisces: a heart that is empathic and a mind that is guided by intuition.\n\nPause here for a moment.\n\n✨🌟💜",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:pisces",
-      "product": null,
-      "community": null,
-      "thread_id": "18167593576496560",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T22:02:04+00:00",
       "text": "Earth\n\nHow does Earth live in you? Grounding, body, abundance.\n\nLet this one stay with you tonight.\n\n⭐✨💫",
@@ -4762,6 +4751,18 @@
       "community": "astrology",
       "thread_id": "18122363444094858",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T13:02:05+00:00",
+      "text": "XXI · The World\n\nThe World reminds you that wholeness is allowed.\n\n⭐✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_world",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18123793861989064",
+      "reply_id": "18102952367410098"
     }
   ],
   "ghosts": [

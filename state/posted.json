@@ -1,16 +1,6 @@
 {
-  "counter": 480,
+  "counter": 481,
   "posts": [
-    {
-      "date": "2026-11-29T14:32:11+00:00",
-      "text": "🌟 Two-minute sign swap.\n\n1. Pick a zodiac sign that isn't yours, ideally one you find a bit hard to understand.\n2. Write one quality it's known for. Say, Virgo's care, or Aries' quick start.\n3. Write one small place today where you could borrow that quality for ten minutes.\n\nYou're not changing who you are. You're trying on another way to move. 💜",
-      "pillar": "astrology",
-      "format": "micro_practice",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18137474785755974",
-      "reply_id": "17992989375089434"
-    },
     {
       "date": "2026-11-29T15:02:11+00:00",
       "text": "Cancer\n\nCancer: the crab, keeper of the Beehive star cluster.\n\n🔮✨",
@@ -4771,6 +4761,18 @@
       "community": "astrology",
       "thread_id": "17961510303339730",
       "reply_id": "18139468420765000"
+    },
+    {
+      "date": "2026-12-16T18:02:15+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\n✨ Repeat after me, Aries: “I trust the fire that gets me started.”\n\nPause here for a moment.\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17921517336264845",
+      "reply_id": null
     }
   ],
   "ghosts": [

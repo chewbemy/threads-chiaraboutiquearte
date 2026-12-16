@@ -1,17 +1,6 @@
 {
-  "counter": 468,
+  "counter": 469,
   "posts": [
-    {
-      "date": "2026-11-28T20:02:16+00:00",
-      "text": "XV · The Devil\n\n⭐ The Devil reminds you that shadow is allowed.",
-      "pillar": "visual:tarot",
-      "format": "video",
-      "subject": "tarot:the_devil",
-      "product": "money",
-      "community": null,
-      "thread_id": "18140630911727586",
-      "reply_id": "18113419457244783"
-    },
     {
       "date": "2026-11-28T20:31:51+00:00",
       "text": "IX · The Hermit\n\nKeywords: solitude, reflection, inner light.\n\nLet this one stay with you tonight. 💜 💫",
@@ -4760,6 +4749,18 @@
       "community": "astrology",
       "thread_id": "18143463487643930",
       "reply_id": "17994770037084521"
+    },
+    {
+      "date": "2026-12-16T12:02:25+00:00",
+      "text": "Corona Borealis\n\nSome stars have been telling the same story for millennia. Corona Borealis: the crown of Ariadne, a small half circle of stars.\n\nBreathe in, read it twice. ✨ 💜",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:corona_borealis",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18018541046762583",
+      "reply_id": null
     }
   ],
   "ghosts": [

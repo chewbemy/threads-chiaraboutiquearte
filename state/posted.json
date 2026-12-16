@@ -1,17 +1,6 @@
 {
-  "counter": 475,
+  "counter": 476,
   "posts": [
-    {
-      "date": "2026-11-29T12:02:14+00:00",
-      "text": "Ursa Major\n\nLook up tonight and find Ursa Major, the great bear that has guided travellers home for thousands of years.\n\nKeep this one close. 🔮 💜",
-      "pillar": "visual:constellation",
-      "format": "video",
-      "subject": "const:ursa_major",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18119065634132757",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T12:31:54+00:00",
       "text": "Venus\n\nAffirmation for Venus energy: “I honour my love.” ⭐ 🔮",
@@ -4765,6 +4754,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "17870700891677677",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T15:32:08+00:00",
+      "text": "Aquarius\n\nAncient sailors read Aquarius like a map: the water bearer pouring a river of stars.\n\nYour daily dose of stardust.\n\n💫🌟\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18663222823024502",
       "reply_id": null
     }
   ],

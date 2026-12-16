@@ -1,17 +1,6 @@
 {
-  "counter": 484,
+  "counter": 485,
   "posts": [
-    {
-      "date": "2026-11-29T16:32:19+00:00",
-      "text": "Virgo · Aug 23 – Sep 22\n\nVirgo season is a reminder to be quietly wise, even for a day.\n\nPause here for a moment.\n\n🌟✨",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:virgo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18134460064768949",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T17:02:18+00:00",
       "text": "III · The Empress\n\nJournal prompt: where in your life are you ready for abundance?\n\nHold onto this energy today. 🌟 ⭐",
@@ -4775,6 +4764,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18652238161035022",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T20:02:27+00:00",
+      "text": "Cygnus\n\nSome stars have been telling the same story for millennia. Cygnus: the swan flying along the Milky Way with open wings.\n\nA little magic for your feed.\n\n💜🌟",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:cygnus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18108881465560586",
       "reply_id": null
     }
   ],

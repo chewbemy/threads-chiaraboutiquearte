@@ -1,17 +1,6 @@
 {
-  "counter": 483,
+  "counter": 484,
   "posts": [
-    {
-      "date": "2026-11-29T16:02:12+00:00",
-      "text": "Lyra\n\nAncient sailors read Lyra like a map: the lyre of Orpheus, whose music could soften stone.\n\nBreathe in, read it twice. 🔮",
-      "pillar": "visual:constellation",
-      "format": "video",
-      "subject": "const:lyra",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17930551440431482",
-      "reply_id": "18112166015362867"
-    },
     {
       "date": "2026-11-29T16:32:19+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\nVirgo season is a reminder to be quietly wise, even for a day.\n\nPause here for a moment.\n\n🌟✨",
@@ -4775,6 +4764,18 @@
       "community": "astrology",
       "thread_id": "18456945493134020",
       "reply_id": "18100127156160272"
+    },
+    {
+      "date": "2026-12-16T19:31:43+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nThe Leo way of loving: brave of heart, warm, all in.\n\nSend it to someone who needs the reminder. ⭐ ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18652238161035022",
+      "reply_id": null
     }
   ],
   "ghosts": [

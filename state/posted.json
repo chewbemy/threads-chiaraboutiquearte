@@ -1,17 +1,6 @@
 {
-  "counter": 482,
+  "counter": 483,
   "posts": [
-    {
-      "date": "2026-11-29T15:31:55+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\n💜 Journal prompt for Cancer energy: Who makes you feel at home, and when did you last tell them?\n\nHold onto this energy today. 🔮 💫",
-      "pillar": "visual:sign",
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18239352820319707",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T16:02:12+00:00",
       "text": "Lyra\n\nAncient sailors read Lyra like a map: the lyre of Orpheus, whose music could soften stone.\n\nBreathe in, read it twice. 🔮",
@@ -4774,6 +4763,18 @@
       "community": "astrology",
       "thread_id": "18122183359792237",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T19:02:05+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nBorn between Feb 19 – Mar 20? Then you know: empathic first, dreamy always.\n\nRead it, then close your eyes for three breaths.\n\n⭐🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18456945493134020",
+      "reply_id": "18100127156160272"
     }
   ],
   "ghosts": [

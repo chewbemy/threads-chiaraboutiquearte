@@ -1,18 +1,6 @@
 {
-  "counter": 491,
+  "counter": 492,
   "posts": [
-    {
-      "date": "2026-11-29T20:03:17+00:00",
-      "text": "Perseus\n\nPerseus: the hero who came back from the impossible.\n\nHold onto this energy today. 🌟",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:perseus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18088709480323915",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T20:32:06+00:00",
       "text": "Orion\n\n💜 Make a wish on Orion, the great hunter of winter skies, three bright stars at his belt.\n\nRead it, then close your eyes for three breaths. 💫",
@@ -4777,6 +4765,18 @@
       "community": "astrology",
       "thread_id": "17903507481512193",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T23:31:43+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nThe Cancer way of loving: protective, tender, all in.\n\nWritten in the stars, delivered to you. 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17930196606442892",
+      "reply_id": "18659727961049430"
     }
   ],
   "ghosts": [

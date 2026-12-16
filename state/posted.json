@@ -1,18 +1,6 @@
 {
-  "counter": 490,
+  "counter": 491,
   "posts": [
-    {
-      "date": "2026-11-29T19:32:12+00:00",
-      "text": "VI · The Lovers\n\nSit with The Lovers for a minute. What does union mean for you right now?\n\nBreathe in, read it twice.\n\n🌟💫",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_lovers",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "18092704781274267",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T20:03:17+00:00",
       "text": "Perseus\n\nPerseus: the hero who came back from the impossible.\n\nHold onto this energy today. 🌟",
@@ -4776,6 +4764,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18054052259818123",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T23:01:58+00:00",
+      "text": "Libra · Sep 23 – Oct 22\n\nDear Libra, your air nature is not too much. It is exactly enough.\n\n🌟💫✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:libra",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17903507481512193",
       "reply_id": null
     }
   ],

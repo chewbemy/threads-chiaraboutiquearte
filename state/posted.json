@@ -1,18 +1,6 @@
 {
-  "counter": 488,
+  "counter": 489,
   "posts": [
-    {
-      "date": "2026-11-29T18:32:21+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\n💜 Libra affirmation: “I choose peace that does not cost me my voice.”\n\nA little magic for your feed. ✨ 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18406342498201332",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T19:02:25+00:00",
       "text": "Virgo\n\nAncient sailors read Virgo like a map: the maiden holding Spica, the ear of wheat.\n\nWritten in the stars, delivered to you.\n\n🔮",
@@ -4777,6 +4765,18 @@
       "community": "astrology",
       "thread_id": "18385246435301313",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T22:02:06+00:00",
+      "text": "XI · Justice\n\n💫 Sit with Justice for a minute. What does truth mean for you right now?\n\nKeep this one close. 🔮",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:justice",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18117038288236586",
+      "reply_id": "17971774344197792"
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 489,
+  "counter": 490,
   "posts": [
-    {
-      "date": "2026-11-29T19:02:25+00:00",
-      "text": "Virgo\n\nAncient sailors read Virgo like a map: the maiden holding Spica, the ear of wheat.\n\nWritten in the stars, delivered to you.\n\n🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:virgo",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17999301459113302",
-      "reply_id": "18137045935748621"
-    },
     {
       "date": "2026-11-29T19:32:12+00:00",
       "text": "VI · The Lovers\n\nSit with The Lovers for a minute. What does union mean for you right now?\n\nBreathe in, read it twice.\n\n🌟💫",
@@ -4777,6 +4765,18 @@
       "community": "tarot",
       "thread_id": "18117038288236586",
       "reply_id": "17971774344197792"
+    },
+    {
+      "date": "2026-12-16T22:32:10+00:00",
+      "text": "Capricornus\n\nSome stars have been telling the same story for millennia. Capricornus: the sea-goat, half mountain climber, half creature of the deep.\n\nYour daily dose of stardust. ✨ 💜 💫\n\nMore art like this in my little shop, the link is in my bio",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:capricornus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18054052259818123",
+      "reply_id": null
     }
   ],
   "ghosts": [

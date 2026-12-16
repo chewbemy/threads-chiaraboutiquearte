@@ -1,17 +1,6 @@
 {
-  "counter": 481,
+  "counter": 482,
   "posts": [
-    {
-      "date": "2026-11-29T15:02:11+00:00",
-      "text": "Cancer\n\nCancer: the crab, keeper of the Beehive star cluster.\n\n🔮✨",
-      "pillar": "visual:constellation",
-      "format": "video",
-      "subject": "const:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17929869684199540",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T15:31:55+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\n💜 Journal prompt for Cancer energy: Who makes you feel at home, and when did you last tell them?\n\nHold onto this energy today. 🔮 💫",
@@ -4772,6 +4761,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17921517336264845",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T18:31:51+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nThe Capricorn way of loving: built to last, patient, all in.\n\nSave this for the day you need it.\n\n💫✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18122183359792237",
       "reply_id": null
     }
   ],

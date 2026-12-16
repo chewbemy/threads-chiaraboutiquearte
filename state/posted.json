@@ -1,17 +1,6 @@
 {
-  "counter": 477,
+  "counter": 478,
   "posts": [
-    {
-      "date": "2026-11-29T13:02:57+00:00",
-      "text": "Cygnus\n\nSome stars have been telling the same story for millennia. Cygnus: the swan flying along the Milky Way with open wings.\n\nRead it, then close your eyes for three breaths.\n\n💫",
-      "pillar": "visual:constellation",
-      "format": "video",
-      "subject": "const:cygnus",
-      "product": "journal2027",
-      "community": "astrology",
-      "thread_id": "18607831768071347",
-      "reply_id": "18117599687127286"
-    },
     {
       "date": "2026-11-29T13:31:53+00:00",
       "text": "Gemini · May 21 – Jun 20\n\n✨ A soft note for Gemini: Which idea have you not been able to stop thinking about?\n\nWritten in the stars, delivered to you.",
@@ -4768,6 +4757,18 @@
       "community": "astrology",
       "thread_id": "17877029142647724",
       "reply_id": "18172278568483114"
+    },
+    {
+      "date": "2026-12-16T16:31:59+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius affirmation: “Every horizon I chase brings me closer to myself.”\n\nLet this one stay with you tonight.\n\n✨🔮⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17988019997905314",
+      "reply_id": null
     }
   ],
   "ghosts": [

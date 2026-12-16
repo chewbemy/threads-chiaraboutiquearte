@@ -1,18 +1,6 @@
 {
-  "counter": 485,
+  "counter": 486,
   "posts": [
-    {
-      "date": "2026-11-29T17:02:18+00:00",
-      "text": "III · The Empress\n\nJournal prompt: where in your life are you ready for abundance?\n\nHold onto this energy today. 🌟 ⭐",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_empress",
-      "product": null,
-      "community": "mindfulness",
-      "thread_id": "18085325852374956",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T17:31:57+00:00",
       "text": "XIV · Temperance\n\nPull this card and breathe. Balance, moderation, flow.\n\nSend it to someone who needs the reminder. 💫 🔮 ✨",
@@ -4777,6 +4765,18 @@
       "community": "astrology",
       "thread_id": "18108881465560586",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T20:31:53+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nThe Virgo way of loving: precise, thoughtful, all in.\n\nKeep this one close. 💜 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18123644981000159",
+      "reply_id": "18184368598443899"
     }
   ],
   "ghosts": [

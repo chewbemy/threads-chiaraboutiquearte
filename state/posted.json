@@ -1,17 +1,6 @@
 {
-  "counter": 474,
+  "counter": 475,
   "posts": [
-    {
-      "date": "2026-11-28T23:32:03+00:00",
-      "text": "The Moon\n\nJournal prompt: where is The Moon asking for your emotion? 💜",
-      "pillar": "visual:planet",
-      "format": "video",
-      "subject": "planet:moon",
-      "product": "journal2027",
-      "community": null,
-      "thread_id": "18024803810948678",
-      "reply_id": "18050284655828578"
-    },
     {
       "date": "2026-11-29T12:02:14+00:00",
       "text": "Ursa Major\n\nLook up tonight and find Ursa Major, the great bear that has guided travellers home for thousands of years.\n\nKeep this one close. 🔮 💜",
@@ -4765,6 +4754,18 @@
       "community": "astrology",
       "thread_id": "17921293596551815",
       "reply_id": "18112602662569378"
+    },
+    {
+      "date": "2026-12-16T15:02:11+00:00",
+      "text": "X · Wheel Of Fortune\n\n🌟 Wheel Of Fortune reminds you that change is allowed.\n\nYour daily dose of stardust. 🔮 ⭐\n\nLike my art? My shop is one tap away, in my bio",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:wheel_of_fortune",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17870700891677677",
+      "reply_id": null
     }
   ],
   "ghosts": [

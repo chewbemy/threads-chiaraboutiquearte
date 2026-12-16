@@ -1,17 +1,6 @@
 {
-  "counter": 472,
+  "counter": 473,
   "posts": [
-    {
-      "date": "2026-11-28T22:32:08+00:00",
-      "text": "Andromeda\n\nMake a wish on Andromeda, the princess chained to the rocks, and the galaxy that bears her name.\n\nKeep this one close. 🌟",
-      "pillar": "visual:constellation",
-      "format": "video",
-      "subject": "const:andromeda",
-      "product": null,
-      "community": null,
-      "thread_id": "18172062139509668",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T23:02:13+00:00",
       "text": "Full Moon\n\nThe Full Moon is not asking you to rush. It asks for gratitude.\n\n🔮💜🌟",
@@ -4763,6 +4752,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18109060451010693",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T14:02:12+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nJournal prompt for Aquarius energy: Which part of you did you stop hiding this year?\n\nA little magic for your feed. ✨ 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18352474129253663",
       "reply_id": null
     }
   ],

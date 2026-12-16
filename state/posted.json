@@ -1,18 +1,6 @@
 {
-  "counter": 487,
+  "counter": 488,
   "posts": [
-    {
-      "date": "2026-11-29T18:02:09+00:00",
-      "text": "Draco\n\n💫 Make a wish on Draco, the dragon coiled around the pole, guardian of the golden apples.\n\nSend it to someone who needs the reminder. 🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:draco",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18021511967989929",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T18:32:21+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\n💜 Libra affirmation: “I choose peace that does not cost me my voice.”\n\nA little magic for your feed. ✨ 🌟",
@@ -4776,6 +4764,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18105336254429171",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T21:31:50+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nAquarius in three words: original, independent, ahead of their time.\n\n💜✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18385246435301313",
       "reply_id": null
     }
   ],

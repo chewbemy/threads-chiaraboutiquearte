@@ -1,18 +1,6 @@
 {
-  "counter": 496,
+  "counter": 497,
   "posts": [
-    {
-      "date": "2026-11-29T22:32:09+00:00",
-      "text": "Scorpius\n\nLook up tonight and find Scorpius, the scorpion with red Antares beating at its heart.\n\nBreathe in, read it twice.\n\n🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:scorpius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18114029183370237",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T23:02:20+00:00",
       "text": "XXI · The World\n\nYour sign to stop waiting: The World, the card of completion.\n\nSave this for the day you need it.\n\n💜🌟💫",
@@ -4776,6 +4764,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18403684621203907",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T14:02:04+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius energy: optimistic, always seeking meaning and adventurous.\n\nRead it, then close your eyes for three breaths. 💫 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18071568824801174",
       "reply_id": null
     }
   ],

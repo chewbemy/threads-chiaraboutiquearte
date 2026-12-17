@@ -1,18 +1,6 @@
 {
-  "counter": 512,
+  "counter": 513,
   "posts": [
-    {
-      "date": "2026-11-30T18:32:21+00:00",
-      "text": "Corona Borealis\n\n💫 Look up tonight and find Corona Borealis, the crown of Ariadne, a small half circle of stars.\n\nWritten in the stars, delivered to you.",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:corona_borealis",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18108893114364678",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T19:02:21+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\n🌟 Libra in three words: fair, romantic, graceful.",
@@ -4780,6 +4768,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "18146749228614638",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T22:02:30+00:00",
+      "text": "Waning Crescent\n\nUnder the Waning Crescent, give your energy to rest.\n\nYour daily dose of stardust. 🌟",
+      "pillar": "visual:moon",
+      "test": true,
+      "format": "video",
+      "subject": "moon:waning_crescent",
+      "product": null,
+      "community": "mindfulness",
+      "thread_id": "18048169514841830",
       "reply_id": null
     }
   ],

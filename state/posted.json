@@ -1,18 +1,6 @@
 {
-  "counter": 511,
+  "counter": 512,
   "posts": [
-    {
-      "date": "2026-11-30T18:02:36+00:00",
-      "text": "Taurus · Apr 20 – May 20\n\nTo every Taurus: you are sensual and steady. Never let anyone dim that.\n\nSend it to someone who needs the reminder.\n\n✨💜",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:taurus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18458946688131843",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T18:32:21+00:00",
       "text": "Corona Borealis\n\n💫 Look up tonight and find Corona Borealis, the crown of Ariadne, a small half circle of stars.\n\nWritten in the stars, delivered to you.",
@@ -4780,6 +4768,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17998504850848723",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T21:31:45+00:00",
+      "text": "III · The Empress\n\nWhen The Empress appears, it rarely whispers. It speaks of abundance and creativity.\n\nScreenshot it, set it as your wallpaper. 🔮 ✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_empress",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18146749228614638",
       "reply_id": null
     }
   ],

@@ -1,18 +1,6 @@
 {
-  "counter": 501,
+  "counter": 502,
   "posts": [
-    {
-      "date": "2026-11-30T13:02:16+00:00",
-      "text": "Aquarius\n\nAquarius: the water bearer pouring a river of stars.\n\nSave this for the day you need it. 💫 🌟",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:aquarius",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18354259249284251",
-      "reply_id": "18009329093794609"
-    },
     {
       "date": "2026-11-30T13:32:12+00:00",
       "text": "Mars\n\nMars rules drive, desire, courage.\n\nRead it, then close your eyes for three breaths.\n\n✨💫",
@@ -4776,6 +4764,18 @@
       "product": null,
       "community": "assumption",
       "thread_id": "18120074867122322",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T16:32:27+00:00",
+      "text": "Ursa Minor\n\nLook up tonight and find Ursa Minor, the little bear holding Polaris, the star that does not move.\n\nLet this one stay with you tonight. ⭐ 💜",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:ursa_minor",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18118058321580158",
       "reply_id": null
     }
   ],

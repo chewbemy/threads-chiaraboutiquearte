@@ -1,18 +1,6 @@
 {
-  "counter": 509,
+  "counter": 510,
   "posts": [
-    {
-      "date": "2026-11-30T17:02:32+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\nWhat the stars gave Sagittarius: a heart that is always seeking meaning and a mind that is adventurous.\n\nSend it to someone who needs the reminder.\n\n🌟🔮✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17954269089056287",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T17:32:08+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\n💫 A earth sign ruled by Mercury. Precise, devoted, thoughtful. ⭐",
@@ -4781,6 +4769,18 @@
       "community": "tarot",
       "thread_id": "18111145526355207",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T20:31:49+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nThe Taurus way of loving: steady, loyal, all in.\n\nBreathe in, read it twice.\n\n⭐💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18039897947670430",
+      "reply_id": "17883656103651546"
     }
   ],
   "ghosts": [

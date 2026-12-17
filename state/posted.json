@@ -1,18 +1,6 @@
 {
-  "counter": 513,
+  "counter": 514,
   "posts": [
-    {
-      "date": "2026-11-30T19:02:21+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\n🌟 Libra in three words: fair, romantic, graceful.",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18019370069966388",
-      "reply_id": "18112744841244765"
-    },
     {
       "date": "2026-11-30T19:32:15+00:00",
       "text": "Aries\n\nSome stars have been telling the same story for millennia. Aries: the ram with the golden fleece, first of the old zodiac.\n\nLet this one stay with you tonight. ⭐ 🔮",
@@ -4780,6 +4768,18 @@
       "product": null,
       "community": "mindfulness",
       "thread_id": "18048169514841830",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T22:32:24+00:00",
+      "text": "Cygnus\n\n💜 Cygnus: the swan flying along the Milky Way with open wings. ⭐\n\nIf you like my art, you'll find the rest of it through the link in my bio 💜",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:cygnus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17979039210179664",
       "reply_id": null
     }
   ],

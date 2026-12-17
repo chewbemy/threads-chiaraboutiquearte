@@ -1,18 +1,6 @@
 {
-  "counter": 500,
+  "counter": 501,
   "posts": [
-    {
-      "date": "2026-11-30T12:32:18+00:00",
-      "text": "Cygnus\n\nMake a wish on Cygnus, the swan flying along the Milky Way with open wings.\n\n✨⭐",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:cygnus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18063353462802248",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T13:02:16+00:00",
       "text": "Aquarius\n\nAquarius: the water bearer pouring a river of stars.\n\nSave this for the day you need it. 💫 🌟",
@@ -4776,6 +4764,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18182526865452976",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T16:02:39+00:00",
+      "text": "Waxing Crescent\n\nSmall Waxing Crescent ritual: light a candle and write one line about hope.\n\n⭐🔮💜\n\nIf this one speaks to you, the whole collection is linked in my bio",
+      "pillar": "visual:moon",
+      "test": true,
+      "format": "video",
+      "subject": "moon:waxing_crescent",
+      "product": null,
+      "community": "assumption",
+      "thread_id": "18120074867122322",
       "reply_id": null
     }
   ],

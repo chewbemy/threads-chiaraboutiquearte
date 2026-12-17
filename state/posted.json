@@ -1,18 +1,6 @@
 {
-  "counter": 510,
+  "counter": 511,
   "posts": [
-    {
-      "date": "2026-11-30T17:32:08+00:00",
-      "text": "Virgo · Aug 23 – Sep 22\n\n💫 A earth sign ruled by Mercury. Precise, devoted, thoughtful. ⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:virgo",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17965515890998334",
-      "reply_id": "18150293785601074"
-    },
     {
       "date": "2026-11-30T18:02:36+00:00",
       "text": "Taurus · Apr 20 – May 20\n\nTo every Taurus: you are sensual and steady. Never let anyone dim that.\n\nSend it to someone who needs the reminder.\n\n✨💜",
@@ -4781,6 +4769,18 @@
       "community": "astrology",
       "thread_id": "18039897947670430",
       "reply_id": "17883656103651546"
+    },
+    {
+      "date": "2026-12-17T21:02:40+00:00",
+      "text": "Gemini\n\nLook up tonight and find Gemini, the twins Castor and Pollux, side by side in the winter sky.\n\nA little magic for your feed.\n\n🔮💫✨",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17998504850848723",
+      "reply_id": null
     }
   ],
   "ghosts": [

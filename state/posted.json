@@ -1,16 +1,6 @@
 {
-  "counter": 504,
+  "counter": 505,
   "posts": [
-    {
-      "date": "2026-11-30T14:31:58+00:00",
-      "text": "✨ The four elements can work as a mirror for how you handle a hard day.\n\nJournal prompt: When you're under pressure, do you flare like fire, flood like water, scatter like air, or go still like earth? Write about the last time, and what that part of you was trying to protect. 🔮",
-      "pillar": "astrology",
-      "format": "prompt",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18135631579882564",
-      "reply_id": "18101006684441403"
-    },
     {
       "date": "2026-11-30T15:02:28+00:00",
       "text": "Andromeda\n\nSome stars have been telling the same story for millennia. Andromeda: the princess chained to the rocks, and the galaxy that bears her name.\n\nScreenshot it, set it as your wallpaper.\n\n🌟✨🔮",
@@ -4777,6 +4767,18 @@
       "community": "astrology",
       "thread_id": "17921852451496008",
       "reply_id": "18353372668281951"
+    },
+    {
+      "date": "2026-12-17T18:02:09+00:00",
+      "text": "XX · Judgement\n\n💜 If this card found you today, read it as a sign of rebirth.\n\nSave this for the day you need it. 🔮\n\nLove this style? There's more of my plum and gold art in my bio ✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:judgement",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17963352960017834",
+      "reply_id": null
     }
   ],
   "ghosts": [

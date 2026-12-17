@@ -1,18 +1,6 @@
 {
-  "counter": 492,
+  "counter": 493,
   "posts": [
-    {
-      "date": "2026-11-29T20:32:06+00:00",
-      "text": "Orion\n\n💜 Make a wish on Orion, the great hunter of winter skies, three bright stars at his belt.\n\nRead it, then close your eyes for three breaths. 💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:orion",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17931000357440253",
-      "reply_id": "17980355615935406"
-    },
     {
       "date": "2026-11-29T21:02:26+00:00",
       "text": "Leo · Jul 23 – Aug 22\n\n🌟 Dear Leo, your fire nature is not too much. It is exactly enough. ✨",
@@ -4777,6 +4765,18 @@
       "community": "astrology",
       "thread_id": "17930196606442892",
       "reply_id": "18659727961049430"
+    },
+    {
+      "date": "2026-12-17T12:01:59+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nBorn between May 21 – Jun 20? Then you know: curious first, quick always. 🔮 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17991569087887812",
+      "reply_id": null
     }
   ],
   "ghosts": [

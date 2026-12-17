@@ -1,18 +1,6 @@
 {
-  "counter": 499,
+  "counter": 500,
   "posts": [
-    {
-      "date": "2026-11-30T12:02:28+00:00",
-      "text": "Pisces · Feb 19 – Mar 20\n\nPisces in three words: creative, dreamy, empathic.\n\nScreenshot it, set it as your wallpaper.\n\n✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:pisces",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18104229833537474",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T12:32:18+00:00",
       "text": "Cygnus\n\nMake a wish on Cygnus, the swan flying along the Milky Way with open wings.\n\n✨⭐",
@@ -4776,6 +4764,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18101062028123963",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T15:32:33+00:00",
+      "text": "Andromeda\n\nSome stars have been telling the same story for millennia. Andromeda: the princess chained to the rocks, and the galaxy that bears her name.\n\nKeep this one close.\n\n⭐🌟",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:andromeda",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18182526865452976",
       "reply_id": null
     }
   ],

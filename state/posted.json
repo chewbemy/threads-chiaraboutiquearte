@@ -1,18 +1,6 @@
 {
-  "counter": 493,
+  "counter": 494,
   "posts": [
-    {
-      "date": "2026-11-29T21:02:26+00:00",
-      "text": "Leo · Jul 23 – Aug 22\n\n🌟 Dear Leo, your fire nature is not too much. It is exactly enough. ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18356923831266793",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T21:32:08+00:00",
       "text": "Pegasus\n\nAncient sailors read Pegasus like a map: the winged horse, its great square marking autumn nights.\n\n💜✨",
@@ -4776,6 +4764,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17991569087887812",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T12:32:24+00:00",
+      "text": "Perseus\n\nPerseus: the hero who came back from the impossible. 🔮 ✨",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:perseus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18105525482435582",
       "reply_id": null
     }
   ],

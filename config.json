@@ -447,7 +447,7 @@
     ]
   },
   "geometry": {
-    "enabled": false,
+    "enabled": true,
     "start_date": "2026-12-18",
     "per_day": [
       2,
@@ -460,12 +460,10 @@
       9,
       10
     ],
-    "note": "Sacred geometry videos (visuals kind 'geometry'): daily quota from start_date, +1 per day up to 10; they replace regular posts (the 30-minute trigger allows ~34 posts/day). Rotated over Spiritual Threads (282k members, twice), Witch Threads (112k) and the Sacred Geometry tag, without shop links. These communities stay off for the other posts.",
+    "note": "Sacred geometry videos (visuals kind 'geometry'): from 18 Dec 2026, 2 the first day, +1 per day up to 10; they replace regular posts (the 30-minute trigger allows ~34 posts/day). Alternated between Spiritual Threads and Witch Threads, without shop links. These communities stay off for the other posts.",
     "communities": [
       "spiritual",
-      "witch",
-      "sacred_geometry",
-      "spiritual"
+      "witch"
     ]
   }
 }

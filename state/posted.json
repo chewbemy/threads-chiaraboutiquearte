@@ -1,18 +1,6 @@
 {
-  "counter": 503,
+  "counter": 504,
   "posts": [
-    {
-      "date": "2026-11-30T14:02:25+00:00",
-      "text": "Aries · Mar 21 – Apr 19\n\nJournal prompt for Aries energy: What would you start today if you knew you couldn't fail? 🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aries",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18127941064936666",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T14:31:58+00:00",
       "text": "✨ The four elements can work as a mirror for how you handle a hard day.\n\nJournal prompt: When you're under pressure, do you flare like fire, flood like water, scatter like air, or go still like earth? Write about the last time, and what that part of you was trying to protect. 🔮",
@@ -4777,6 +4765,18 @@
       "community": "astrology",
       "thread_id": "17927664351445291",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T17:31:58+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nWhat the stars gave Sagittarius: a heart that is optimistic and a mind that is always seeking meaning.\n\nHold onto this energy today. 🔮 🌟 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17921852451496008",
+      "reply_id": "18353372668281951"
     }
   ],
   "ghosts": [

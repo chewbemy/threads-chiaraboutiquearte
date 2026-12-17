@@ -1,18 +1,6 @@
 {
-  "counter": 505,
+  "counter": 506,
   "posts": [
-    {
-      "date": "2026-11-30T15:02:28+00:00",
-      "text": "Andromeda\n\nSome stars have been telling the same story for millennia. Andromeda: the princess chained to the rocks, and the galaxy that bears her name.\n\nScreenshot it, set it as your wallpaper.\n\n🌟✨🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:andromeda",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18182852980446818",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T15:32:23+00:00",
       "text": "Libra\n\n✨ Tonight's star story is Libra, the scales, the only sign of the zodiac that is an object. 🌟",
@@ -4778,6 +4766,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "17963352960017834",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T18:32:01+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\n💜 To every Capricorn: you are grounded and ambitious. Never let anyone dim that.\n\nScreenshot it, set it as your wallpaper. 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18093825275286491",
       "reply_id": null
     }
   ],

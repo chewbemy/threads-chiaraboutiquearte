@@ -209,6 +209,23 @@
       "pillars": [
         "tarot"
       ]
+    },
+    {
+      "id": "spiritual",
+      "topic_tag": "Spiritual Threads",
+      "pillars": [
+        "geometry",
+        "intuition"
+      ],
+      "active": false
+    },
+    {
+      "id": "sacred_geometry",
+      "topic_tag": "Sacred Geometry",
+      "pillars": [
+        "geometry"
+      ],
+      "active": false
     }
   ],
   "pillars": [
@@ -443,8 +460,12 @@
       9,
       10
     ],
-    "community": "witch",
-    "fallback_community": "astrology",
-    "note": "Sacred geometry videos (visuals kind 'geometry'): daily quota from start_date, +1 per day up to 10; they replace regular posts (the 30-minute trigger allows ~34 posts/day). Posted in Witch Threads, without shop links. Turn enabled on after the samples are approved."
+    "note": "Sacred geometry videos (visuals kind 'geometry'): daily quota from start_date, +1 per day up to 10; they replace regular posts (the 30-minute trigger allows ~34 posts/day). Rotated over Spiritual Threads (282k members, twice), Witch Threads (112k) and the Sacred Geometry tag, without shop links. These communities stay off for the other posts.",
+    "communities": [
+      "spiritual",
+      "witch",
+      "sacred_geometry",
+      "spiritual"
+    ]
   }
 }

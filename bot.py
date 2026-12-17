@@ -616,8 +616,10 @@ def run_visual(state, now):
         subject = pick_subject(history, today=now.date(), avoid_last=vis.get("geometry_avoid_last", 6), rng=rng,
                                kinds=["geometry"])
         gcfg = CONFIG.get("geometry") or {}
-        allc = {c["id"]: c for c in CONFIG.get("communities", [])}   # geometry may use a community kept off for the rest
-        community = allc.get(gcfg.get("community")) or allc.get(gcfg.get("fallback_community"))
+        allc = {c["id"]: c for c in CONFIG.get("communities", [])}   # geometry may use communities kept off for the rest
+        rota = [cid for cid in gcfg.get("communities", []) if cid in allc]
+        n_geo = sum(1 for p in recent if str(p.get("subject", "")).startswith("geometry:"))
+        community = allc[rota[n_geo % len(rota)]] if rota else None
     elif testing:
         focus_kinds = set(vis.get("kinds") or [])
         test_kinds = [k for k in ("tarot", "moon", "planet", "element") if k not in focus_kinds]

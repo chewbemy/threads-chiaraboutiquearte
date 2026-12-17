@@ -571,6 +571,28 @@ class _LibraryDone(Exception):
         self.thread_id = thread_id
 
 
+def geometry_due(state, now):
+    """Sacred geometry posts (config "geometry"): a daily quota that grows day by day
+    (per_day list, counted from start_date) and replaces regular posts, spread evenly."""
+    g = CONFIG.get("geometry") or {}
+    if not g.get("enabled") or not g.get("start_date"):
+        return False
+    day = (now.date() - dt.date.fromisoformat(g["start_date"])).days
+    steps = g.get("per_day") or []
+    if day < 0 or not steps:
+        return False
+    quota = steps[min(day, len(steps) - 1)]
+    today = now.date().isoformat()
+    todays = [p for p in state["posts"] if p.get("date", "")[:10] == today]
+    done = sum(1 for p in todays if str(p.get("subject", "")).startswith("geometry:"))
+    if done >= quota:
+        return False
+    # spread: one geometry post every (cap / quota) posts
+    cap = max(1, daily_cap(state, now))
+    every = max(1, cap // max(1, quota))
+    return len(todays) % every == every - 1 or len(todays) >= cap - (quota - done)
+
+
 def run_visual(state, now):
     from visuals import captions, render
     from visuals.pick import pick_subject
@@ -588,7 +610,15 @@ def run_visual(state, now):
     # other communities, without links, to keep learning what else works.
     share = focus().get("share", 1.0) if focus() else 1.0
     testing = bool(focus()) and rng.random() >= share
-    if testing:
+    geo = geometry_due(state, now)
+    if geo:
+        testing = False
+        subject = pick_subject(history, today=now.date(), avoid_last=vis.get("geometry_avoid_last", 6), rng=rng,
+                               kinds=["geometry"])
+        gcfg = CONFIG.get("geometry") or {}
+        allc = {c["id"]: c for c in CONFIG.get("communities", [])}   # geometry may use a community kept off for the rest
+        community = allc.get(gcfg.get("community")) or allc.get(gcfg.get("fallback_community"))
+    elif testing:
         focus_kinds = set(vis.get("kinds") or [])
         test_kinds = [k for k in ("tarot", "moon", "planet", "element") if k not in focus_kinds]
         # half of the tests are Major Arcana (tarot deck on Etsy, Tarot Threads community)
@@ -617,7 +647,7 @@ def run_visual(state, now):
 
     product = None
     link_every = CONFIG.get("link_every", 0)
-    products = [] if testing else focus_products()
+    products = [] if (testing or geo) else focus_products()
     if testing and subject["kind"] == "tarot":
         products = [p for p in CONFIG.get("products", []) if p.get("active", True) and "tarot" in p.get("pillars", [])]
     if links_allowed(state, now) and products and link_every and counter % link_every == 0:

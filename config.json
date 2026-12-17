@@ -198,7 +198,8 @@
       "topic_tag": "Witch Threads",
       "pillars": [
         "moon",
-        "intuition"
+        "intuition",
+        "geometry"
       ],
       "active": false
     },
@@ -427,5 +428,23 @@
       "If this one speaks to you, the whole collection is linked in my bio 💫",
       "Like my art? My shop is one tap away, in my bio ⭐"
     ]
+  },
+  "geometry": {
+    "enabled": false,
+    "start_date": "2026-12-18",
+    "per_day": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "community": "witch",
+    "fallback_community": "astrology",
+    "note": "Sacred geometry videos (visuals kind 'geometry'): daily quota from start_date, +1 per day up to 10; they replace regular posts (the 30-minute trigger allows ~34 posts/day). Posted in Witch Threads, without shop links. Turn enabled on after the samples are approved."
   }
 }

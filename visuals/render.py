@@ -465,6 +465,8 @@ class Scene:
 
     # --- constellation (signs: in the band under the medallion; constellations: inside it)
     def _constellation(self):
+        if self.s["kind"] == "geometry":
+            return self._geometry()
         key = self.s.get("constellation")
         if not key:
             return None
@@ -488,6 +490,19 @@ class Scene:
             pts.append((bx + (ux + 0.5) * bw, by + (uy + 0.5) * bh, sz))
         order = list(edges)
         return {"pts": pts, "edges": order, "ra": ra, "dec": dec}
+
+    # --- sacred geometry: traced like a constellation, circles as short segments
+    def _geometry(self):
+        pts0, edges = catalog.geometry_shape(self.s["geometry"])
+        bw = bh = self.med_r * 1.78
+        bx, by = self.cx - bw / 2, self.cy - bh / 2
+        rot = math.radians(self.rng.choice([0, 0, 0, 180])) if self.s["geometry"] in ("golden_spiral",) else 0.0
+        pts = []
+        for x, y, sz in pts0:
+            ux, uy = x - 0.5, y - 0.5
+            ux, uy = ux * math.cos(rot) - uy * math.sin(rot), ux * math.sin(rot) + uy * math.cos(rot)
+            pts.append((bx + (ux + 0.5) * bw, by + (uy + 0.5) * bh, sz))
+        return {"pts": pts, "edges": list(edges), "geometry": True}
 
     def _text_layer(self):
         s = self.s
@@ -590,12 +605,16 @@ class Scene:
                 gd.line([(xa, ya), (xe, ye)], fill=self.gold + (int(120 * fade),), width=6)
             greek = "αβγδεζηθικ"
             small = _font(SANS, 16)
+            geo = self.const.get("geometry")
             for j, (x, y, sz) in enumerate(pts):
+                if sz == 0:
+                    continue
                 tw = 0.6 + 0.4 * math.sin(2 * math.pi * (p * 2 + j * 0.13))
                 rr = 3 + sz * 1.6
                 sd.ellipse([x - rr, y - rr, x + rr, y + rr], fill=GOLD_HI + (int(230 * tw + 25),))
                 gd.ellipse([x - rr * 3, y - rr * 3, x + rr * 3, y + rr * 3], fill=self.gold + (int(90 * tw),))
-                sd.text((x + rr + 5, y - rr - 14), greek[j % len(greek)], font=small, fill=LAVENDER + (150,))
+                if not geo:
+                    sd.text((x + rr + 5, y - rr - 14), greek[j % len(greek)], font=small, fill=LAVENDER + (150,))
 
         # golden meteor shower: each meteor crosses once per loop, invisible outside its slot
         ux, uy = self.met_dir

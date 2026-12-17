@@ -155,6 +155,7 @@ def all_subjects(zodiac_constellations=False):
     for pid, name, glyph, meaning in PLANETS:
         out.append({"key": "planet:" + pid, "kind": "planet", "name": name.upper(), "glyph": glyph,
                     "subtitle": meaning.split(",")[0].strip().upper(), "meaning": meaning, "community": "astrology"})
+    out += geometry_subjects()
     return out
 
 
@@ -169,3 +170,208 @@ def sign_in_season(today=None):
         elif md >= start or md <= end:
             return "sign:" + sid
     return None
+
+
+# ---------------------------------------------------------------- sacred geometry
+# Drawn like the constellations: lines and circles traced step by step inside the
+# medallion. Shapes are built here in a 0..1 box (x right, y down); circles become
+# short polyline segments. Points with size 0 are path points, not glowing nodes.
+import math as _m
+
+_SEG = 56  # segments per full circle
+
+
+def _circle(cx, cy, r, pts, edges, a0=0.0, a1=2 * _m.pi, seg=_SEG):
+    n = max(6, int(seg * abs(a1 - a0) / (2 * _m.pi)))
+    base = len(pts)
+    for k in range(n + 1):
+        a = a0 + (a1 - a0) * k / n
+        pts.append((cx + r * _m.cos(a), cy + r * _m.sin(a), 0))
+    for k in range(n):
+        edges.append((base + k, base + k + 1))
+
+
+def _node(x, y, size, pts):
+    pts.append((x, y, size))
+    return len(pts) - 1
+
+
+def _poly(n, r, rot, cx=0.5, cy=0.5):
+    return [(cx + r * _m.cos(rot + 2 * _m.pi * k / n), cy + r * _m.sin(rot + 2 * _m.pi * k / n)) for k in range(n)]
+
+
+def _seed_of_life():
+    pts, edges = [], []
+    r = 0.15
+    centers = [(0.5, 0.5)] + _poly(6, r, -_m.pi / 2)
+    for x, y in centers:
+        _circle(x, y, r, pts, edges)
+    _circle(0.5, 0.5, 2 * r, pts, edges)
+    for x, y in centers:
+        _node(x, y, 2, pts)
+    return pts, edges
+
+
+def _flower_of_life():
+    pts, edges = [], []
+    r = 0.105
+    centers = [(0.5, 0.5)] + _poly(6, r, -_m.pi / 2)
+    ring2 = _poly(6, 2 * r, -_m.pi / 2) + _poly(6, r * 3 ** 0.5, -_m.pi / 2 + _m.pi / 6)
+    for x, y in centers + ring2:
+        _circle(x, y, r, pts, edges, seg=40)
+    _circle(0.5, 0.5, 3 * r, pts, edges)
+    _circle(0.5, 0.5, 3 * r + 0.02, pts, edges)
+    _node(0.5, 0.5, 3, pts)
+    return pts, edges
+
+
+def _fruit_centers(d):
+    return [(0.5, 0.5)] + _poly(6, d, -_m.pi / 2) + _poly(6, 2 * d, -_m.pi / 2)
+
+
+def _metatrons_cube():
+    pts, edges = [], []
+    d = 0.2
+    centers = _fruit_centers(d)
+    for x, y in centers:
+        _circle(x, y, d / 2, pts, edges, seg=32)
+    ids = [_node(x, y, 2, pts) for x, y in centers]
+    for i in range(len(ids)):
+        for j in range(i + 1, len(ids)):
+            edges.append((ids[i], ids[j]))
+    return pts, edges
+
+
+def _fruit_of_life():
+    pts, edges = [], []
+    d = 0.2
+    for x, y in _fruit_centers(d):
+        _circle(x, y, d / 2, pts, edges, seg=40)
+        _node(x, y, 1, pts)
+    _circle(0.5, 0.5, 2 * d + d / 2 + 0.02, pts, edges)
+    return pts, edges
+
+
+def _hexagram():
+    pts, edges = [], []
+    r = 0.36
+    _circle(0.5, 0.5, r + 0.04, pts, edges)
+    for rot in (-_m.pi / 2, _m.pi / 2):
+        ids = [_node(x, y, 2, pts) for x, y in _poly(3, r, rot)]
+        edges += [(ids[0], ids[1]), (ids[1], ids[2]), (ids[2], ids[0])]
+    _circle(0.5, 0.5, r / 2, pts, edges)
+    return pts, edges
+
+
+def _pentagram():
+    pts, edges = [], []
+    r = 0.38
+    _circle(0.5, 0.5, r + 0.03, pts, edges)
+    ids = [_node(x, y, 2, pts) for x, y in _poly(5, r, -_m.pi / 2)]
+    for k in range(5):
+        edges.append((ids[k], ids[(k + 2) % 5]))
+    inner = [_node(x, y, 1, pts) for x, y in _poly(5, r * 0.382, _m.pi / 2)]
+    for k in range(5):
+        edges.append((inner[k], inner[(k + 1) % 5]))
+    return pts, edges
+
+
+def _vesica_piscis():
+    pts, edges = [], []
+    r = 0.26
+    a, b = (0.5 - r / 2, 0.5), (0.5 + r / 2, 0.5)
+    _circle(a[0], a[1], r, pts, edges)
+    _circle(b[0], b[1], r, pts, edges)
+    h = r * 3 ** 0.5 / 2
+    top, bot = _node(0.5, 0.5 - h, 2, pts), _node(0.5, 0.5 + h, 2, pts)
+    ca, cb = _node(a[0], a[1], 2, pts), _node(b[0], b[1], 2, pts)
+    edges += [(top, bot), (ca, cb), (top, ca), (top, cb), (bot, ca), (bot, cb)]
+    return pts, edges
+
+
+def _tree_of_life():
+    # the ten sefirot of the Kabbalah and their 22 paths (Hermetic arrangement)
+    pts, edges = [], []
+    coords = [(0, 0), (1, 1), (-1, 1), (1, 2.6), (-1, 2.6), (0, 3.4), (1, 4.6), (-1, 4.6), (0, 5.4), (0, 6.8)]
+    sx, sy = 0.23, 0.118
+    ids = []
+    for x, y in coords:
+        cx, cy = 0.5 + x * sx, 0.1 + y * sy
+        _circle(cx, cy, 0.05, pts, edges, seg=28)
+        ids.append(_node(cx, cy, 2, pts))
+    paths = [(0, 1), (0, 2), (0, 5), (1, 2), (1, 3), (1, 5), (2, 4), (2, 5), (3, 4), (3, 5), (3, 6),
+             (4, 5), (4, 7), (5, 6), (5, 7), (5, 8), (6, 7), (6, 8), (6, 9), (7, 8), (7, 9), (8, 9)]
+    edges += [(ids[a], ids[b]) for a, b in paths]
+    return pts, edges
+
+
+def _merkaba():
+    pts, edges = [], []
+    r = 0.38
+    up = [_node(x, y, 2, pts) for x, y in _poly(3, r, -_m.pi / 2)]
+    dn = [_node(x, y, 2, pts) for x, y in _poly(3, r, _m.pi / 2)]
+    c = _node(0.5, 0.5, 3, pts)
+    for tri in (up, dn):
+        edges += [(tri[0], tri[1]), (tri[1], tri[2]), (tri[2], tri[0])]
+        edges += [(c, t) for t in tri]
+    hexa = [_node(x, y, 1, pts) for x, y in _poly(6, r / 3 ** 0.5, -_m.pi / 2 + _m.pi / 6)]
+    edges += [(hexa[k], hexa[(k + 1) % 6]) for k in range(6)]
+    _circle(0.5, 0.5, r + 0.04, pts, edges)
+    return pts, edges
+
+
+def _golden_spiral():
+    # golden rectangles and the quarter-circle arcs inside them
+    pts, edges = [], []
+    phi = (1 + 5 ** 0.5) / 2
+    w = 0.86
+    x0, y0, x1, y1 = 0.07, 0.5 - w / phi / 2, 0.93, 0.5 + w / phi / 2
+    def rect(a, b, c, d):
+        i = [_node(a, b, 0, pts), _node(c, b, 0, pts), _node(c, d, 0, pts), _node(a, d, 0, pts)]
+        edges.extend([(i[0], i[1]), (i[1], i[2]), (i[2], i[3]), (i[3], i[0])])
+    rect(x0, y0, x1, y1)
+    for k in range(9):
+        side = min(x1 - x0, y1 - y0)
+        d = k % 4
+        if d == 0:    # square on the left
+            sq = (x0, y0, x0 + side, y1); cx, cy, a0 = x0 + side, y1, _m.pi; x0 += side
+        elif d == 1:  # square on top
+            sq = (x0, y0, x1, y0 + side); cx, cy, a0 = x0, y0 + side, -_m.pi / 2; y0 += side
+        elif d == 2:  # square on the right
+            sq = (x1 - side, y0, x1, y1); cx, cy, a0 = x1 - side, y0, 0.0; x1 -= side
+        else:         # square at the bottom
+            sq = (x0, y1 - side, x1, y1); cx, cy, a0 = x1, y1 - side, _m.pi / 2; y1 -= side
+        rect(*sq)
+        _circle(cx, cy, side, pts, edges, a0, a0 + _m.pi / 2, seg=64)
+    _node(x0 + (x1 - x0) / 2, y0 + (y1 - y0) / 2, 3, pts)
+    return pts, edges
+
+
+# id, name, builder, subtitle, meaning (keywords for captions)
+SACRED_GEOMETRY = [
+    ("seed_of_life", "Seed of Life", _seed_of_life, "THE SEVEN DAYS OF CREATION", "creation, beginnings, blessing"),
+    ("flower_of_life", "Flower of Life", _flower_of_life, "EVERYTHING IS CONNECTED", "unity, connection, life force"),
+    ("fruit_of_life", "Fruit of Life", _fruit_of_life, "THIRTEEN CIRCLES OF HARMONY", "harmony, abundance, wholeness"),
+    ("metatrons_cube", "Metatron's Cube", _metatrons_cube, "THE MAP OF ALL FORMS", "balance, protection, sacred order"),
+    ("tree_of_life", "Tree of Life", _tree_of_life, "TEN SEFIROT · TWENTY-TWO PATHS", "ascension, wisdom, the inner path"),
+    ("hexagram", "Hexagram", _hexagram, "AS ABOVE, SO BELOW", "union, balance, heaven and earth"),
+    ("pentagram", "Pentagram", _pentagram, "SPIRIT OVER THE FOUR ELEMENTS", "protection, the elements, the self"),
+    ("vesica_piscis", "Vesica Piscis", _vesica_piscis, "WHERE TWO WORLDS MEET", "birth, union, the sacred threshold"),
+    ("merkaba", "Merkaba", _merkaba, "THE CHARIOT OF LIGHT", "light, ascension, divine vehicle"),
+    ("golden_spiral", "Golden Spiral", _golden_spiral, "THE DIVINE PROPORTION · 1.618", "growth, beauty, natural order"),
+]
+
+
+def geometry_subjects():
+    out = []
+    for gid, name, _b, subtitle, meaning in SACRED_GEOMETRY:
+        out.append({"key": "geometry:" + gid, "kind": "geometry", "name": name.upper(), "title": name, "geometry": gid,
+                    "subtitle": subtitle, "meaning": meaning, "community": "witch"})
+    return out
+
+
+def geometry_shape(gid):
+    for g, _n, builder, *_rest in SACRED_GEOMETRY:
+        if g == gid:
+            return builder()
+    raise KeyError(gid)

@@ -128,6 +128,18 @@ MORE = {
 for _k, _v in MORE.items():
     TEMPLATES[_k].extend(_v)
 
+# sacred geometry: {name} is the shape, {sub} its line, keywords from the meaning
+TEMPLATES["geometry"] = [
+    "{name}. {Sub}. A shape of {k0}, {k1} and {k2}.",
+    "Sacred geometry: the {name}, a symbol of {k0} and {k1}.",
+    "Breathe in, follow the lines. The {name} is a meditation on {k0}.",
+    "{Sub}: the {name}, in gold and plum.",
+    "Save this {name} for the days you need {k0}.",
+    "Trace the {name} with your eyes and let your mind go quiet. {K0}, {k1}, {k2}.",
+    "Journal prompt with the {name}: where in your life are you seeking {k0}?",
+    "What do you see in the {name}: {k0}, {k1} or {k2}?",
+]
+
 CLOSERS = [
     "", "", "", "",
     "Save this for the day you need it.",
@@ -165,19 +177,26 @@ def first_line(s):
         return f"{s['numeral']} · {s['name'].title()}"
     if s["kind"] == "planet":
         return s["name"].title()
+    if s.get("title"):
+        return s["title"]
     return s["name"].title()
 
 
 def body(s, rng):
     kind = s["kind"]
     tpl = rng.choice(TEMPLATES[kind])
-    v = {"name": s["name"].title() if kind != "sign" else s["name"]}
+    v = {"name": s.get("title") or (s["name"].title() if kind != "sign" else s["name"])}
     if kind == "sign":
         traits, affirm, prompt = SIGN_DATA[s["key"].split(":")[1]]
         t = traits[:]
         rng.shuffle(t)
         v.update(dates=s["subtitle"].title(), t0=t[0], t1=t[1], t2=t[2], t3=t[3], T1=t[1].capitalize(), element=s["element"].lower(),
                  ruler=s["ruler"], affirm=affirm, prompt=prompt)
+    elif kind == "geometry":
+        k = _kw(s["meaning"])
+        sub = s["subtitle"].split("·")[0].strip().capitalize()
+        v.update(k0=k[0], k1=k[1], k2=k[2], K0=k[0].capitalize(), Sub=sub)
+        return tpl.format(**v)
     elif kind == "constellation":
         v["line"] = CONSTELLATION_LINES.get(s["constellation"], "a pattern of stars older than every story")
     else:

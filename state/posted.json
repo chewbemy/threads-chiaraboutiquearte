@@ -1,18 +1,6 @@
 {
-  "counter": 506,
+  "counter": 507,
   "posts": [
-    {
-      "date": "2026-11-30T15:32:23+00:00",
-      "text": "Libra\n\n✨ Tonight's star story is Libra, the scales, the only sign of the zodiac that is an object. 🌟",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18133581016874705",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T16:02:22+00:00",
       "text": "🔮 Many of us use our sign to explain ourselves. \"I'm just like that, I'm a Taurus.\"\n\nTry using it to ask instead. Pick one trait your sign is known for. Write: when did it help me recently, and when did it get in my way?\n\nA sign is a mirror, not a verdict. ✨",
@@ -4779,6 +4767,18 @@
       "community": "astrology",
       "thread_id": "18093825275286491",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T19:02:06+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nCancer in three words: tender, protective, intuitive.\n\nHold onto this energy today. 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18147280810617700",
+      "reply_id": "18026110523730167"
     }
   ],
   "ghosts": [

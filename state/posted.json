@@ -1,16 +1,6 @@
 {
-  "counter": 507,
+  "counter": 508,
   "posts": [
-    {
-      "date": "2026-11-30T16:02:22+00:00",
-      "text": "🔮 Many of us use our sign to explain ourselves. \"I'm just like that, I'm a Taurus.\"\n\nTry using it to ask instead. Pick one trait your sign is known for. Write: when did it help me recently, and when did it get in my way?\n\nA sign is a mirror, not a verdict. ✨",
-      "pillar": "astrology",
-      "format": "reframe",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18142964212713522",
-      "reply_id": "18352433392254969"
-    },
     {
       "date": "2026-11-30T16:32:04+00:00",
       "text": "Capricorn · Dec 22 – Jan 19\n\n✨ Repeat after me, Capricorn: “I build slowly, and what I build stays.”\n\nPause here for a moment. 💜 🌟",
@@ -4779,6 +4769,18 @@
       "community": "astrology",
       "thread_id": "18147280810617700",
       "reply_id": "18026110523730167"
+    },
+    {
+      "date": "2026-12-17T19:32:12+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\n💫 Repeat after me, Aquarius: “My difference is exactly what the world needs.”\n\nBreathe in, read it twice. 💜 ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18083296535743337",
+      "reply_id": null
     }
   ],
   "ghosts": [

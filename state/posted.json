@@ -1,18 +1,6 @@
 {
-  "counter": 497,
+  "counter": 498,
   "posts": [
-    {
-      "date": "2026-11-29T23:02:20+00:00",
-      "text": "XXI · The World\n\nYour sign to stop waiting: The World, the card of completion.\n\nSave this for the day you need it.\n\n💜🌟💫",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_world",
-      "product": null,
-      "community": "mindfulness",
-      "thread_id": "18124877203932457",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T23:32:04+00:00",
       "text": "Leo\n\nSome stars have been telling the same story for millennia. Leo: the lion, his mane traced by a sickle of stars. 🌟 🔮 💜",
@@ -4777,6 +4765,18 @@
       "community": "astrology",
       "thread_id": "18071568824801174",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T14:33:05+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nJournal prompt for Pisces energy: What did your last dream try to tell you?\n\nWritten in the stars, delivered to you. 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18121823270023805",
+      "reply_id": "18664329742025414"
     }
   ],
   "ghosts": [
@@ -4899,6 +4899,11 @@
       "date": "2026-12-16T14:31:49+00:00",
       "text": "What's a compliment you still keep with you? Not the biggest one. The one that stuck. ✨ One line is fine. 💜",
       "thread_id": "18102585314671384"
+    },
+    {
+      "date": "2026-12-17T14:32:29+00:00",
+      "text": "What's something you do at the end of a day to close it gently? A page, a stretch, a whispered thank you. One line is plenty. 🌟",
+      "thread_id": "18113638370187184"
     }
   ],
   "started": "2026-11-23"

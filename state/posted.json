@@ -1,18 +1,6 @@
 {
-  "counter": 525,
+  "counter": 526,
   "posts": [
-    {
-      "date": "2026-12-01T13:02:38+00:00",
-      "text": "Sagittarius\n\n💫 Sagittarius: the archer aiming at the heart of the Milky Way. ✨ 🌟",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:sagittarius",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18440286682150605",
-      "reply_id": "17922515160522185"
-    },
     {
       "date": "2026-12-01T13:32:01+00:00",
       "text": "Cygnus\n\nSome stars have been telling the same story for millennia. Cygnus: the swan flying along the Milky Way with open wings.\n\nRead it, then close your eyes for three breaths. 💫 🌟 🔮",
@@ -4780,6 +4768,18 @@
       "community": "astrology",
       "thread_id": "18019264635003710",
       "reply_id": "18098456384179264"
+    },
+    {
+      "date": "2026-12-18T16:31:58+00:00",
+      "text": "I · The Magician\n\nToday's card carries three gifts: willpower, manifestation and skill.\n\nWritten in the stars, delivered to you. ✨ 💫 🔮",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_magician",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18141588736731531",
+      "reply_id": null
     }
   ],
   "ghosts": [

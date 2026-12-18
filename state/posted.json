@@ -1,16 +1,6 @@
 {
-  "counter": 528,
+  "counter": 529,
   "posts": [
-    {
-      "date": "2026-12-01T14:32:22+00:00",
-      "text": "On the bus today I felt flat and started to scold myself. Then I remembered my notes. For weeks I've written one word each evening for my energy. Looking back, flat days often follow full ones.\n\nAstrology taught me to look for cycles, not faults. Try it: one word a night. After two weeks, read them in a row. 💫",
-      "pillar": "astrology",
-      "format": "observation",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18133100884867367",
-      "reply_id": "18172462525484615"
-    },
     {
       "date": "2026-12-01T15:02:20+00:00",
       "text": "Ursa Major\n\nTonight's star story is Ursa Major, the great bear that has guided travellers home for thousands of years.\n\nBreathe in, read it twice.\n\n🌟✨🔮",
@@ -4780,6 +4770,18 @@
       "community": "tarot",
       "thread_id": "18096178607521912",
       "reply_id": "17911583742600296"
+    },
+    {
+      "date": "2026-12-18T18:02:28+00:00",
+      "text": "Virgo\n\nMake a wish on Virgo, the maiden holding Spica, the ear of wheat.\n\nWritten in the stars, delivered to you.\n\n⭐🌟💫\n\nLike my art? My shop is one tap away, in my bio",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18151142215584849",
+      "reply_id": null
     }
   ],
   "ghosts": [

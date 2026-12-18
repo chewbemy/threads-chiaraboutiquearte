@@ -465,5 +465,98 @@
       "spiritual",
       "witch"
     ]
+  },
+  "shop_posts": {
+    "enabled": true,
+    "start_date": "2026-12-18",
+    "per_day": [
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5
+    ],
+    "communities": [
+      "sacred_geometry",
+      "spiritual",
+      "witch"
+    ],
+    "note": "Dec 2026: photo posts of the real pendant necklaces (velvet photos used on Etsy), each with a first reply that links its Etsy listing and CHIARA20. They replace regular posts, spread over the day. Image files in media/shop/.",
+    "hooks": [
+      "Made this one into a real necklace {e}",
+      "Plum and gold, now something you can wear {e}",
+      "My sacred geometry, now a pendant {e}",
+      "This symbol, as a necklace {e}",
+      "A little talisman in plum and gold {e}"
+    ],
+    "reply_intros": [
+      "It's a real pendant, gold plated or sterling silver, made to order. You can find it here:",
+      "Here it is, gold or sterling silver, made to order:",
+      "If this one calls you, it's here as a necklace:"
+    ],
+    "items": [
+      {
+        "id": "flower_of_life",
+        "name": "Flower of Life",
+        "image": "media/shop/flower_of_life.jpg",
+        "url": "https://www.etsy.com/listing/4642901757",
+        "lines": [
+          "The Flower of Life: overlapping circles that keep repeating, the old pattern of everything being connected.",
+          "Nineteen circles, one pattern. The Flower of Life has been drawn on temple walls for thousands of years."
+        ]
+      },
+      {
+        "id": "metatrons_cube",
+        "name": "Metatron's Cube",
+        "image": "media/shop/metatrons_cube.jpg",
+        "url": "https://www.etsy.com/listing/4642901671",
+        "lines": [
+          "Metatron's Cube holds every Platonic solid inside a single figure. Order hiding in plain sight.",
+          "Thirteen circles and the lines between them: Metatron's Cube, the map of all five sacred solids."
+        ]
+      },
+      {
+        "id": "seed_of_life",
+        "name": "Seed of Life",
+        "image": "media/shop/seed_of_life.jpg",
+        "url": "https://www.etsy.com/listing/4642901551",
+        "lines": [
+          "The Seed of Life: seven circles, the first step of the Flower of Life. A symbol of beginnings.",
+          "Seven circles, one centre. The Seed of Life is where the whole pattern begins."
+        ]
+      },
+      {
+        "id": "tree_of_life",
+        "name": "Tree of Life",
+        "image": "media/shop/tree_of_life.jpg",
+        "url": "https://www.etsy.com/listing/4642901473",
+        "lines": [
+          "The Kabbalah Tree of Life: ten spheres and the paths between them, from the roots to the crown.",
+          "Ten sefirot, twenty-two paths. The Tree of Life has been a map of the inner journey for centuries."
+        ]
+      },
+      {
+        "id": "merkaba",
+        "name": "Merkaba",
+        "image": "media/shop/merkaba.jpg",
+        "url": "https://www.etsy.com/listing/4642901373",
+        "lines": [
+          "The Merkaba: two tetrahedra turning through each other, a star of light and balance.",
+          "Two triangles in three dimensions, one rising and one descending. That is the Merkaba."
+        ]
+      },
+      {
+        "id": "seal_of_solomon",
+        "name": "Seal of Solomon",
+        "image": "media/shop/seal_of_solomon.jpg",
+        "url": "https://www.etsy.com/listing/4642901281",
+        "lines": [
+          "The hexagram, the Seal of Solomon: as above, so below, drawn in a single star.",
+          "Two triangles woven into one star. The Seal of Solomon is one of the oldest protective symbols."
+        ]
+      }
+    ]
   }
 }

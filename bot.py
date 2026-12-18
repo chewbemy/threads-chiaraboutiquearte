@@ -752,6 +752,110 @@ def run_visual(state, now):
     return 0
 
 
+# ---------------------------------------------------------------- shop photo posts
+def shop_due(state, now):
+    """Photo posts of the real pendants (config "shop_posts"): daily quota growing from
+    start_date, each with a first reply linking its Etsy listing. Spread over the day."""
+    g = CONFIG.get("shop_posts") or {}
+    if not g.get("enabled") or not g.get("start_date") or not g.get("items"):
+        return False
+    day = (now.date() - dt.date.fromisoformat(g["start_date"])).days
+    steps = g.get("per_day") or []
+    if day < 0 or not steps:
+        return False
+    quota = steps[min(day, len(steps) - 1)]
+    today = now.date().isoformat()
+    todays = [p for p in state["posts"] if p.get("date", "")[:10] == today]
+    done = sum(1 for p in todays if str(p.get("subject", "")).startswith("shop:"))
+    if done >= quota:
+        return False
+    cap = max(1, daily_cap(state, now))
+    every = max(2, cap // max(1, quota))
+    return len(todays) % every == every // 2 or len(todays) >= cap - (quota - done)
+
+
+def publish_image(image_url, text, topic_tag=None, wait_max=120):
+    params = {"media_type": "IMAGE", "image_url": image_url, "text": text}
+    if topic_tag:
+        params["topic_tag"] = topic_tag
+    container = threads_post(f"{THREADS_USER}/threads", params)
+    token = os.environ["THREADS_ACCESS_TOKEN"]
+    waited = 0
+    while waited < wait_max:
+        time.sleep(5)
+        waited += 5
+        st = requests.get(f"{THREADS_HOST}/{container}",
+                          params={"fields": "status,error_message", "access_token": token}, timeout=30).json()
+        status = st.get("status")
+        if status == "FINISHED":
+            return threads_post(f"{THREADS_USER}/threads_publish", {"creation_id": container})
+        if status in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Threads could not process the image: {st}")
+    raise RuntimeError("Threads did not finish processing the image in time")
+
+
+def run_shop(state, now):
+    g = CONFIG["shop_posts"]
+    rng = random.Random()
+    recent = state["posts"]
+    shop_hist = [p.get("subject") for p in recent if str(p.get("subject", "")).startswith("shop:")]
+    last = shop_hist[-(len(g["items"]) - 1):] if len(g["items"]) > 1 else []
+    pool = [i for i in g["items"] if "shop:" + i["id"] not in last] or g["items"]
+    item = rng.choice(pool)
+    allc = {c["id"]: c for c in CONFIG.get("communities", [])}
+    rota = [cid for cid in g.get("communities", []) if cid in allc]
+    community = allc[rota[len(shop_hist) % len(rota)]] if rota else None
+    palette = CONFIG["emoji"]["palette"]
+    recent_texts = [p["text"] for p in recent[-CONFIG.get("memory_posts", 25):]]
+    best, best_score = None, 2.0
+    for _ in range(10):
+        hook = rng.choice(g["hooks"]).format(e=rng.choice(palette))
+        cand = f"{hook}\n\n{rng.choice(item['lines'])}"
+        score = max((difflib.SequenceMatcher(None, cand.lower(), t.lower()).ratio() for t in recent_texts), default=0)
+        if score < best_score:
+            best, best_score = cand, score
+        if score <= 0.6:
+            break
+    caption = best
+    intro = rng.choice(g["reply_intros"])
+    product = {"id": "shop_" + item["id"], "url": item["url"]}
+    reply = build_reply(intro, product)
+    counter = state["counter"] + 1
+    log(f"Post #{counter} | SHOP PHOTO {item['id']} | "
+        f"{'community: ' + community['topic_tag'] if community else 'profile post'}")
+    log("\n--- CAPTION ---\n" + caption + "\n--- FIRST REPLY ---\n" + reply)
+    if DRY_RUN:
+        log("\nDRY_RUN=1: nothing published, state not saved.")
+        return 0
+    try:
+        sha = git("log", "-1", "--format=%H", "--", item["image"])
+        url = media_url(item["image"], sha)
+        wait_for_url(url)
+        thread_id = publish_image(url, caption, topic_tag=community["topic_tag"] if community else None)
+    except Exception as exc:
+        raise VisualFallback(str(exc)) from exc
+    log(f"\nPublished shop photo post {thread_id}")
+    entry = {
+        "date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "text": caption, "pillar": "shop", "test": False, "format": "image",
+        "subject": "shop:" + item["id"], "product": product["id"],
+        "community": community["id"] if community else None,
+        "thread_id": thread_id, "reply_id": None,
+    }
+    state["counter"] = counter
+    state.setdefault("started", entry["date"][:10])
+    state["posts"].append(entry)
+    save_state(state)
+    try:
+        entry["reply_id"] = publish(reply, reply_to=thread_id)
+        log(f"Published reply {entry['reply_id']}")
+        save_state(state)
+    except RuntimeError as exc:
+        log(f"Post is live but the reply failed: {exc}")
+        return 1
+    return 0
+
+
 # ---------------------------------------------------------------- main
 def main():
     state = load_state()
@@ -767,6 +871,12 @@ def main():
             run_ghost(state)
         except RuntimeError as exc:  # the regular post must go out anyway
             log(f"Ghost post failed: {exc}")
+
+    if shop_due(state, now):
+        try:
+            return run_shop(state, now)
+        except VisualFallback as exc:
+            log(f"Shop photo post not possible this time ({exc}); regular post instead.")
 
     if (CONFIG.get("visual") or {}).get("enabled"):
         try:

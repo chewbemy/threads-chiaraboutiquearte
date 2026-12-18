@@ -804,12 +804,15 @@ def run_shop(state, now):
     item = rng.choice(pool)
     allc = {c["id"]: c for c in CONFIG.get("communities", [])}
     rota = [cid for cid in g.get("communities", []) if cid in allc]
+    if item.get("communities"):
+        rota = [cid for cid in item["communities"] if cid in allc] or rota
     community = allc[rota[len(shop_hist) % len(rota)]] if rota else None
+    hooks = item.get("hooks") or g["hooks"]
     palette = CONFIG["emoji"]["palette"]
     recent_texts = [p["text"] for p in recent[-CONFIG.get("memory_posts", 25):]]
     best, best_score = None, 2.0
     for _ in range(10):
-        hook = rng.choice(g["hooks"]).format(e=rng.choice(palette))
+        hook = rng.choice(hooks).format(e=rng.choice(palette))
         cand = f"{hook}\n\n{rng.choice(item['lines'])}"
         score = max((difflib.SequenceMatcher(None, cand.lower(), t.lower()).ratio() for t in recent_texts), default=0)
         if score < best_score:

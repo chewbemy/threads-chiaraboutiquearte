@@ -483,7 +483,7 @@
       "spiritual",
       "witch"
     ],
-    "note": "Dec 2026: photo posts of the real pendant necklaces (velvet photos used on Etsy), each with a first reply that links its Etsy listing and CHIARA20. They replace regular posts, spread over the day. Image files in media/shop/.",
+    "note": "Dec 2026: photo posts of the real pendant necklaces (velvet photos used on Etsy), each with a first reply that links its Etsy listing and CHIARA20. They replace regular posts, spread over the day. Image files in media/shop/. Items may set their own hooks and communities (zodiac pendants go to Astrology Threads).",
     "hooks": [
       "Made this one into a real necklace {e}",
       "Plum and gold, now something you can wear {e}",
@@ -555,6 +555,246 @@
         "lines": [
           "The hexagram, the Seal of Solomon: as above, so below, drawn in a single star.",
           "Two triangles woven into one star. The Seal of Solomon is one of the oldest protective symbols."
+        ]
+      },
+      {
+        "id": "zodiac_aries",
+        "name": "Aries Zodiac Necklace",
+        "image": "media/shop/zodiac_aries.jpg",
+        "url": "https://www.etsy.com/listing/4643238076",
+        "lines": [
+          "Aries, Mar 21 - Apr 19: the ram, the first fire of the zodiac. Starts everything, fears nothing.",
+          "For the Aries who never waits for permission. The ram, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_taurus",
+        "name": "Taurus Zodiac Necklace",
+        "image": "media/shop/zodiac_taurus.jpg",
+        "url": "https://www.etsy.com/listing/4643238894",
+        "lines": [
+          "Taurus, Apr 20 - May 20: the bull, earth and Venus. Slow, loyal, and impossible to move once decided.",
+          "For the Taurus who loves beautiful, lasting things. The bull, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_gemini",
+        "name": "Gemini Zodiac Necklace",
+        "image": "media/shop/zodiac_gemini.jpg",
+        "url": "https://www.etsy.com/listing/4643250549",
+        "lines": [
+          "Gemini, May 21 - Jun 20: the twins, air and Mercury. Two minds, endless curiosity.",
+          "For the Gemini who always has one more question. The twins, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_cancer",
+        "name": "Cancer Zodiac Necklace",
+        "image": "media/shop/zodiac_cancer.jpg",
+        "url": "https://www.etsy.com/listing/4643251485",
+        "lines": [
+          "Cancer, Jun 21 - Jul 22: the crab, water and the Moon. Soft inside, a shell made of loyalty.",
+          "For the Cancer who turns any place into home. The crab, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_leo",
+        "name": "Leo Zodiac Necklace",
+        "image": "media/shop/zodiac_leo.jpg",
+        "url": "https://www.etsy.com/listing/4643252447",
+        "lines": [
+          "Leo, Jul 23 - Aug 22: the lion, fire and the Sun. Warm, proud, born to shine.",
+          "For the Leo who lights up every room. The lion, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_virgo",
+        "name": "Virgo Zodiac Necklace",
+        "image": "media/shop/zodiac_virgo.jpg",
+        "url": "https://www.etsy.com/listing/4643242514",
+        "lines": [
+          "Virgo, Aug 23 - Sep 22: the maiden, earth and Mercury. Quiet care in every detail.",
+          "For the Virgo who notices what everyone else misses. The maiden, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_libra",
+        "name": "Libra Zodiac Necklace",
+        "image": "media/shop/zodiac_libra.jpg",
+        "url": "https://www.etsy.com/listing/4643254251",
+        "lines": [
+          "Libra, Sep 23 - Oct 22: the scales, air and Venus. Always looking for balance and beauty.",
+          "For the Libra who brings harmony wherever she goes. The scales, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_scorpio",
+        "name": "Scorpio Zodiac Necklace",
+        "image": "media/shop/zodiac_scorpio.jpg",
+        "url": "https://www.etsy.com/listing/4643244586",
+        "lines": [
+          "Scorpio, Oct 23 - Nov 21: the scorpion, water, Mars and Pluto. Deep, magnetic, transformative.",
+          "For the Scorpio who feels everything and shows only a little. The scorpion, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_sagittarius",
+        "name": "Sagittarius Zodiac Necklace",
+        "image": "media/shop/zodiac_sagittarius.jpg",
+        "url": "https://www.etsy.com/listing/4643255751",
+        "lines": [
+          "Sagittarius, Nov 22 - Dec 21: the archer, fire and Jupiter. Arrows always aimed at the horizon.",
+          "For the Sagittarius who is already planning the next adventure. The archer, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_capricorn",
+        "name": "Capricorn Zodiac Necklace",
+        "image": "media/shop/zodiac_capricorn.jpg",
+        "url": "https://www.etsy.com/listing/4643256615",
+        "lines": [
+          "Capricorn, Dec 22 - Jan 19: the sea goat, earth and Saturn. Climbs slowly, always reaches the top.",
+          "For the Capricorn who builds her dreams one step at a time. The sea goat, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_aquarius",
+        "name": "Aquarius Zodiac Necklace",
+        "image": "media/shop/zodiac_aquarius.jpg",
+        "url": "https://www.etsy.com/listing/4643246906",
+        "lines": [
+          "Aquarius, Jan 20 - Feb 18: the water bearer, air, Saturn and Uranus. Original, free, a little ahead of time.",
+          "For the Aquarius who was never meant to fit in. The water bearer, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
+        ]
+      },
+      {
+        "id": "zodiac_pisces",
+        "name": "Pisces Zodiac Necklace",
+        "image": "media/shop/zodiac_pisces.jpg",
+        "url": "https://www.etsy.com/listing/4643247658",
+        "lines": [
+          "Pisces, Feb 19 - Mar 20: the two fish, water and Neptune. Dreamy, intuitive, made of moonlight.",
+          "For the Pisces who lives half in this world and half in a dream. The fish, engraved in gold."
+        ],
+        "hooks": [
+          "Your sign, as a real necklace {e}",
+          "Plum and gold zodiac, now something you can wear {e}",
+          "My zodiac art, now a pendant {e}",
+          "Which sign are you? {e}",
+          "A little star sign talisman in plum and gold {e}"
+        ],
+        "communities": [
+          "astrology"
         ]
       }
     ]

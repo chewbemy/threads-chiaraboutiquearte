@@ -1,18 +1,6 @@
 {
-  "counter": 524,
+  "counter": 525,
   "posts": [
-    {
-      "date": "2026-12-01T12:33:19+00:00",
-      "text": "Leo\n\nAncient sailors read Leo like a map: the lion, his mane traced by a sickle of stars.\n\nRead it, then close your eyes for three breaths. 🔮 🌟 ✨",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17924604756459586",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T13:02:38+00:00",
       "text": "Sagittarius\n\n💫 Sagittarius: the archer aiming at the heart of the Milky Way. ✨ 🌟",
@@ -4780,6 +4768,18 @@
       "community": "astrology",
       "thread_id": "18127047536068843",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T16:03:02+00:00",
+      "text": "Plum and gold zodiac, now something you can wear ⭐\n\nFor the Capricorn who builds her dreams one step at a time. The sea goat, engraved in gold.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_capricorn",
+      "product": "shop_zodiac_capricorn",
+      "community": "astrology",
+      "thread_id": "18019264635003710",
+      "reply_id": "18098456384179264"
     }
   ],
   "ghosts": [

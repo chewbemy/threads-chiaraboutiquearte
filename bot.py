@@ -859,6 +859,76 @@ def run_shop(state, now):
     return 0
 
 
+# ---------------------------------------------------------------- daily horoscope (text only)
+SIGN_DATES = [("Aries","Mar 21 – Apr 19"),("Taurus","Apr 20 – May 20"),("Gemini","May 21 – Jun 20"),
+    ("Cancer","Jun 21 – Jul 22"),("Leo","Jul 23 – Aug 22"),("Virgo","Aug 23 – Sep 22"),
+    ("Libra","Sep 23 – Oct 22"),("Scorpio","Oct 23 – Nov 21"),("Sagittarius","Nov 22 – Dec 21"),
+    ("Capricorn","Dec 22 – Jan 19"),("Aquarius","Jan 20 – Feb 18"),("Pisces","Feb 19 – Mar 20")]
+
+
+def run_horoscope(state, now):
+    """Text-only 'today's horoscope for <sign>' post in Astrology Threads (config "horoscope")."""
+    from visuals import captions
+    recent = state["posts"]
+    counter = state["counter"] + 1
+    done = [p.get("subject") for p in recent[-12:] if str(p.get("subject", "")).startswith("horoscope:")]
+    signs = [s for s in SIGN_DATES if "horoscope:" + s[0].lower() not in done] or SIGN_DATES
+    sign, dates = random.choice(signs)
+    communities = {c["id"]: c for c in CONFIG.get("communities", []) if c.get("active", True)}
+    community = communities.get((focus() or {}).get("community", "astrology"))
+    palette = " ".join(CONFIG["emoji"]["palette"])
+    day = now.strftime("%A, %B %-d")
+    system = ("You write short daily horoscopes for Threads as Chiara: warm, simple, concrete, never fearful, "
+              "never medical, financial or legal advice. English for an international audience. Reply with ONLY JSON.")
+    user = (f"Write today's horoscope for {sign} ({dates}). Today is {day}.\n"
+            f"Start exactly with: '{sign} · today' on the first line, then a blank line, then 2-3 short sentences: "
+            "one about energy or mood, one small practical suggestion for today, optionally one about love or work. "
+            "End with a short question or invitation that makes people reply. "
+            f"Use 2 or 3 emoji only from this set: {palette}. Max 380 characters, no hashtags, no links.\n"
+            'JSON: {"post": "..."}')
+    recent_texts = [p["text"] for p in recent[-CONFIG.get("memory_posts", 25):]]
+    post, problem = None, None
+    for attempt in range(3):
+        prompt = user if not problem else f"{user}\n\nPrevious attempt rejected: {problem}. Fix it."
+        try:
+            post = (parse_json(call_claude(system, prompt)).get("post") or "").strip()
+        except (ValueError, json.JSONDecodeError) as exc:
+            problem = f"invalid JSON ({exc})"
+            continue
+        problem = check_text(post, recent_texts, CONFIG["max_post_chars"], min_emoji=CONFIG["emoji"]["min"])
+        if not problem:
+            break
+    if problem:
+        raise VisualFallback(f"horoscope text rejected: {problem}")
+    product = None
+    link_every = CONFIG.get("link_every", 0)
+    products = focus_products()
+    if links_allowed(state, now) and products and link_every and counter % link_every == 0:
+        product = pick_rotating(products, [p for p in recent if p.get("product")], "product")
+    reply = build_reply(captions.make_reply_intro(CONFIG["emoji"]["palette"], random.Random()), product) if product else ""
+    log(f"Post #{counter} | HOROSCOPE {sign} | community: {community['topic_tag'] if community else '-'}")
+    log("\n--- POST ---\n" + post)
+    if DRY_RUN:
+        log("\nDRY_RUN=1: nothing published, state not saved.")
+        return 0
+    thread_id = publish(post, topic_tag=community["topic_tag"] if community else None)
+    entry = {"date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "text": post,
+             "pillar": "horoscope", "test": False, "format": "text", "subject": "horoscope:" + sign.lower(),
+             "product": product["id"] if product else None, "community": community["id"] if community else None,
+             "thread_id": thread_id, "reply_id": None}
+    state["counter"] = counter
+    state["posts"].append(entry)
+    save_state(state)
+    if reply:
+        try:
+            entry["reply_id"] = publish(reply, reply_to=thread_id)
+            save_state(state)
+        except RuntimeError as exc:
+            log(f"Post is live but the reply failed: {exc}")
+            return 1
+    return 0
+
+
 # ---------------------------------------------------------------- main
 def main():
     state = load_state()
@@ -880,6 +950,13 @@ def main():
             return run_shop(state, now)
         except VisualFallback as exc:
             log(f"Shop photo post not possible this time ({exc}); regular post instead.")
+
+    hz = CONFIG.get("horoscope") or {}
+    if hz.get("enabled") and random.random() < hz.get("share", 0.3) and not geometry_due(state, now):
+        try:
+            return run_horoscope(state, now)
+        except (VisualFallback, RuntimeError) as exc:
+            log(f"Horoscope post not possible this time ({exc}); video instead.")
 
     if (CONFIG.get("visual") or {}).get("enabled"):
         try:

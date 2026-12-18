@@ -1,18 +1,6 @@
 {
-  "counter": 536,
+  "counter": 537,
   "posts": [
-    {
-      "date": "2026-12-01T18:32:14+00:00",
-      "text": "Capricorn · Dec 22 – Jan 19\n\n💫 The Capricorn way of loving: patient, ambitious, all in.\n\nRead it, then close your eyes for three breaths. ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:capricorn",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18036788594886222",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T19:02:21+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\nBorn between Aug 23 – Sep 22? Then you know: precise first, quietly wise always. ⭐ 💫 🔮",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "17896176642457891",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T22:32:17+00:00",
+      "text": "Scorpius\n\n💫 Tonight's star story is Scorpius, the scorpion with red Antares beating at its heart.\n\nScreenshot it, set it as your wallpaper. ⭐",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:scorpius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18125750218989418",
+      "reply_id": "18139139068670352"
     }
   ],
   "ghosts": [

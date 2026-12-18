@@ -1,18 +1,6 @@
 {
-  "counter": 530,
+  "counter": 531,
   "posts": [
-    {
-      "date": "2026-12-01T15:32:24+00:00",
-      "text": "First Quarter\n\nThe First Quarter is not asking you to rush. It asks for action.\n\n🔮💜",
-      "pillar": "visual:moon",
-      "test": true,
-      "format": "video",
-      "subject": "moon:first_quarter",
-      "product": null,
-      "community": "meditation",
-      "thread_id": "18049492178832172",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T16:02:21+00:00",
       "text": "Gemini · May 21 – Jun 20\n\n✨ Journal prompt for Gemini energy: Which idea have you not been able to stop thinking about?\n\nHold onto this energy today. ⭐",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "17959774758357740",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T19:02:17+00:00",
+      "text": "Gemini · today\n\nYour mind is buzzing with ideas this Friday, and that spark is a gift. ✨ Pick one small thing you've been putting off and finish it before the weekend starts. A kind message to someone you miss could brighten both your evenings. 💜\n\nWhat's one thing you're looking forward to this weekend?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:gemini",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18137996926744456",
+      "reply_id": "17925113478242550"
     }
   ],
   "ghosts": [

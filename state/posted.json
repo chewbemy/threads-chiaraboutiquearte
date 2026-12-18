@@ -1,18 +1,6 @@
 {
-  "counter": 534,
+  "counter": 535,
   "posts": [
-    {
-      "date": "2026-12-01T17:32:03+00:00",
-      "text": "Andromeda\n\n💜 Make a wish on Andromeda, the princess chained to the rocks, and the galaxy that bears her name.\n\nSave this for the day you need it.",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:andromeda",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18351562792251161",
-      "reply_id": "17983150118916825"
-    },
     {
       "date": "2026-12-01T18:02:28+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\n⭐ Sagittarius energy: free, optimistic and always seeking meaning. 💫",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "18034301417863838",
       "reply_id": "18150676846605818"
+    },
+    {
+      "date": "2026-12-18T21:31:53+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\n🔮 If you are a Pisces, this one is yours. Save it for your season. 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17963455371267934",
+      "reply_id": null
     }
   ],
   "ghosts": [

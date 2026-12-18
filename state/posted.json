@@ -1,18 +1,6 @@
 {
-  "counter": 533,
+  "counter": 534,
   "posts": [
-    {
-      "date": "2026-12-01T17:03:09+00:00",
-      "text": "Leo · Jul 23 – Aug 22\n\n🌟 A fire sign ruled by Sun. Warm, brave of heart, radiant.",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18178451017492508",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T17:32:03+00:00",
       "text": "Andromeda\n\n💜 Make a wish on Andromeda, the princess chained to the rocks, and the galaxy that bears her name.\n\nSave this for the day you need it.",
@@ -4782,6 +4770,18 @@
       "community": "tarot",
       "thread_id": "17999966136105155",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T21:01:49+00:00",
+      "text": "Taurus · today\n\nYour steady energy feels extra grounded today, and people may lean on your calm without saying so. ✨ Try wrapping up one small task before the weekend starts, even just clearing your desk or inbox. A kind message to someone you care about could brighten the evening. 💜\n\nWhat's one cozy thing you're looking forward to this weekend?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18034301417863838",
+      "reply_id": "18150676846605818"
     }
   ],
   "ghosts": [

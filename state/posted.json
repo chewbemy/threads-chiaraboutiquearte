@@ -1,18 +1,6 @@
 {
-  "counter": 532,
+  "counter": 533,
   "posts": [
-    {
-      "date": "2026-12-01T16:32:08+00:00",
-      "text": "0 · The Fool\n\nKeywords: new beginnings, trust, leap of faith.\n\n💫✨🌟",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_fool",
-      "product": null,
-      "community": "manifestation",
-      "thread_id": "18118345289336310",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T17:03:09+00:00",
       "text": "Leo · Jul 23 – Aug 22\n\n🌟 A fire sign ruled by Sun. Warm, brave of heart, radiant.",
@@ -4781,6 +4769,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "18113446469160717",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T20:32:02+00:00",
+      "text": "XXI · The World\n\nYour sign to stop waiting: The World, the card of completion. 💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_world",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17999966136105155",
       "reply_id": null
     }
   ],

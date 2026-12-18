@@ -1,18 +1,6 @@
 {
-  "counter": 529,
+  "counter": 530,
   "posts": [
-    {
-      "date": "2026-12-01T15:02:20+00:00",
-      "text": "Ursa Major\n\nTonight's star story is Ursa Major, the great bear that has guided travellers home for thousands of years.\n\nBreathe in, read it twice.\n\n🌟✨🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:ursa_major",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18444998821183633",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T15:32:24+00:00",
       "text": "First Quarter\n\nThe First Quarter is not asking you to rush. It asks for action.\n\n🔮💜",
@@ -4781,6 +4769,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18151142215584849",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T18:31:34+00:00",
+      "text": "Sagittarius · today\n\nYour energy is bright and restless today, and it wants somewhere to go. ✨ Take a 10-minute walk without your phone, and let one idea you've been circling finally land. A small, honest message to someone you care about could warm up your whole evening. 💜\n\nWhat's one thing you're excited to start before the year ends?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17959774758357740",
       "reply_id": null
     }
   ],

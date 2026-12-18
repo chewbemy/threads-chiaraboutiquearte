@@ -1,18 +1,6 @@
 {
-  "counter": 523,
+  "counter": 524,
   "posts": [
-    {
-      "date": "2026-12-01T12:02:26+00:00",
-      "text": "Taurus\n\nLook up tonight and find Taurus, the bull who carries the Pleiades on his shoulder.\n\n💜💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:taurus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17973121328964866",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T12:33:19+00:00",
       "text": "Leo\n\nAncient sailors read Leo like a map: the lion, his mane traced by a sickle of stars.\n\nRead it, then close your eyes for three breaths. 🔮 🌟 ✨",
@@ -4779,6 +4767,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18108317051529321",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T15:31:57+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nA fire sign ruled by Jupiter. Adventurous, optimistic, always seeking meaning.\n\nScreenshot it, set it as your wallpaper.\n\n✨⭐🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18127047536068843",
       "reply_id": null
     }
   ],

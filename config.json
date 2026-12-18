@@ -431,8 +431,8 @@
       "astrology"
     ],
     "product": "zodiac_pack",
-    "note": "18 Dec 2026: 100% zodiac (no tarot/moon tests): signs in Astrology Threads, link replies one post in three to the zodiac pack. Old value share 0.75.",
-    "share": 1.0
+    "note": "18 Dec 2026: ~95% zodiac (signs + daily horoscopes) in Astrology Threads; ~5% tests, mostly tarot (tarot_test_share 0.8 → ~4% of posts).",
+    "share": 0.95
   },
   "bio_cta": {
     "enabled": true,
@@ -451,16 +451,17 @@
     "start_date": "2026-12-18",
     "per_day": [
       2,
-      3,
       4,
       5,
       6,
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ],
-    "note": "Sacred geometry videos (visuals kind 'geometry'): from 18 Dec 2026, 2 the first day, +1 per day up to 10; they replace regular posts (the 30-minute trigger allows ~34 posts/day). Alternated between Spiritual Threads and Witch Threads, without shop links. These communities stay off for the other posts.",
+    "note": "Sacred geometry videos (visuals kind 'geometry'): from 18 Dec 2026, 2 the first day, +1 per day up to 10; they replace regular posts (the 30-minute trigger allows ~34 posts/day). Alternated between Spiritual Threads and Witch Threads, without shop links. These communities stay off for the other posts. 18 Dec: ramp raised (2, 4, 5 … up to 12/day).",
     "communities": [
       "spiritual",
       "witch"

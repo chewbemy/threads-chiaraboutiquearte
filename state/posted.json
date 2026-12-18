@@ -1,18 +1,6 @@
 {
-  "counter": 527,
+  "counter": 528,
   "posts": [
-    {
-      "date": "2026-12-01T14:02:17+00:00",
-      "text": "VIII · Strength\n\nToday's card carries three gifts: courage, patience and soft power.\n\nLet this one stay with you tonight.\n\n✨🌟🔮",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:strength",
-      "product": null,
-      "community": "mindfulness",
-      "thread_id": "17969335052983903",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T14:32:22+00:00",
       "text": "On the bus today I felt flat and started to scold myself. Then I remembered my notes. For weeks I've written one word each evening for my energy. Looking back, flat days often follow full ones.\n\nAstrology taught me to look for cycles, not faults. Try it: one word a night. After two weeks, read them in a row. 💫",
@@ -4780,6 +4768,18 @@
       "community": "astrology",
       "thread_id": "18206793553386704",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T17:32:17+00:00",
+      "text": "IX · The Hermit\n\n🔮 Affirmation from The Hermit: “I welcome solitude into my life.”\n\nKeep this one close. 💜",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_hermit",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18096178607521912",
+      "reply_id": "17911583742600296"
     }
   ],
   "ghosts": [

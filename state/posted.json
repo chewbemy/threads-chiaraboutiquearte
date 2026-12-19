@@ -1,18 +1,6 @@
 {
-  "counter": 543,
+  "counter": 544,
   "posts": [
-    {
-      "date": "2026-12-01T22:02:19+00:00",
-      "text": "Lyra\n\nMake a wish on Lyra, the lyre of Orpheus, whose music could soften stone.\n\nRead it, then close your eyes for three breaths. 🌟 💜",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:lyra",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17979496332159983",
-      "reply_id": "17912303571326989"
-    },
     {
       "date": "2026-12-01T22:32:03+00:00",
       "text": "Air\n\nEvery chart holds some Air. Where is yours?\n\nBreathe in, read it twice. ✨ 💜 🔮",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "18154194778489037",
       "reply_id": "18133854493640002"
+    },
+    {
+      "date": "2026-12-19T14:02:04+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\n🔮 Virgo energy: quietly wise, precise and devoted.\n\nWritten in the stars, delivered to you.",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18197284435409576",
+      "reply_id": null
     }
   ],
   "ghosts": [

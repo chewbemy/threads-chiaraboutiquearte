@@ -1,18 +1,6 @@
 {
-  "counter": 559,
+  "counter": 560,
   "posts": [
-    {
-      "date": "2026-12-02T18:01:59+00:00",
-      "text": "XIV · Temperance\n\nSit with Temperance for a minute. What does balance mean for you right now?\n\nSave this for the day you need it. 💜 💫 ✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:temperance",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18123354301962443",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T18:31:56+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\n⭐ A air sign ruled by Venus. Romantic, fair, graceful.\n\nScreenshot it, set it as your wallpaper. ✨",
@@ -4785,6 +4773,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18109919576344053",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T22:02:00+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nA soft note for Aries: What would you start today if you knew you couldn't fail?\n\nRead it, then close your eyes for three breaths.\n\n🌟💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18143122783788281",
       "reply_id": null
     }
   ],

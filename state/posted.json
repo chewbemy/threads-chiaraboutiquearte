@@ -1,18 +1,6 @@
 {
-  "counter": 553,
+  "counter": 554,
   "posts": [
-    {
-      "date": "2026-12-02T15:02:36+00:00",
-      "text": "Pisces\n\n✨ Ancient sailors read Pisces like a map: the two fishes tied together by a golden cord.\n\nWritten in the stars, delivered to you. 🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:pisces",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18129018079897461",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T15:32:11+00:00",
       "text": "Capricornus\n\nAncient sailors read Capricornus like a map: the sea-goat, half mountain climber, half creature of the deep.\n\nRead it, then close your eyes for three breaths.\n\n🌟",
@@ -4785,6 +4773,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17960081253035445",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T19:02:09+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nPisces energy: dreamy, empathic and guided by intuition.\n\nLet this one stay with you tonight.\n\n⭐💫\n\nIf this one speaks to you, the whole collection is linked in my bio 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17972907735216158",
       "reply_id": null
     }
   ],

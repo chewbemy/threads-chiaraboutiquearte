@@ -1,18 +1,6 @@
 {
-  "counter": 546,
+  "counter": 547,
   "posts": [
-    {
-      "date": "2026-12-01T23:32:14+00:00",
-      "text": "Orion\n\nAncient sailors read Orion like a map: the great hunter of winter skies, three bright stars at his belt.\n\n🌟",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:orion",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18123371114000515",
-      "reply_id": "17984025072128921"
-    },
     {
       "date": "2026-12-02T12:02:05+00:00",
       "text": "IV · The Emperor\n\n🔮 If this card found you today, read it as a sign of structure. 💫 ✨",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "18137162254755232",
       "reply_id": "18087322745556101"
+    },
+    {
+      "date": "2026-12-19T15:32:18+00:00",
+      "text": "Golden Spiral\n\n💫 What do you see in the Golden Spiral: growth, beauty or natural order?\n\nA little magic for your feed. ⭐\n\nMore art like this in my little shop, the link is in my bio 🔮",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:golden_spiral",
+      "product": null,
+      "community": "witch",
+      "thread_id": "17999800508841081",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 541,
+  "counter": 542,
   "posts": [
-    {
-      "date": "2026-12-01T21:02:31+00:00",
-      "text": "Corona Borealis\n\nSome stars have been telling the same story for millennia. Corona Borealis: the crown of Ariadne, a small half circle of stars.\n\nSend it to someone who needs the reminder. 💫 ✨",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:corona_borealis",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17890750611690311",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T21:32:07+00:00",
       "text": "Pisces · Feb 19 – Mar 20\n\nPisces affirmation: “My dreams are messages worth listening to.” ⭐ 🌟",
@@ -4781,6 +4769,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18138448642773849",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T13:02:22+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\n💜 Leo energy: generous, warm and radiant.\n\nA little magic for your feed. 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18106234349420195",
       "reply_id": null
     }
   ],

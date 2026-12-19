@@ -1,18 +1,6 @@
 {
-  "counter": 561,
+  "counter": 562,
   "posts": [
-    {
-      "date": "2026-12-02T19:02:03+00:00",
-      "text": "XX · Judgement\n\nJournal prompt: where in your life are you ready for rebirth?\n\n⭐💫✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:judgement",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "17948893722369607",
-      "reply_id": "18158175583543950"
-    },
     {
       "date": "2026-12-02T19:31:50+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\n✨ If you are a Virgo, this one is yours. Save it for your season.\n\nHold onto this energy today. 🌟",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18121172411168578",
       "reply_id": "17953860411358176"
+    },
+    {
+      "date": "2026-12-19T23:02:06+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nVirgo in three words: thoughtful, devoted, precise. 💜\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17948479398368105",
+      "reply_id": null
     }
   ],
   "ghosts": [

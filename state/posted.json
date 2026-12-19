@@ -1,18 +1,6 @@
 {
-  "counter": 544,
+  "counter": 545,
   "posts": [
-    {
-      "date": "2026-12-01T22:32:03+00:00",
-      "text": "Air\n\nEvery chart holds some Air. Where is yours?\n\nBreathe in, read it twice. ✨ 💜 🔮",
-      "pillar": "visual:element",
-      "test": true,
-      "format": "video",
-      "subject": "element:air",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18113146856292189",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T23:02:32+00:00",
       "text": "Perseus\n\nPerseus: the hero who came back from the impossible.\n\nSend it to someone who needs the reminder.\n\n✨🌟",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "18197284435409576",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T14:32:08+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nRepeat after me, Gemini: “My curiosity is a compass, not a distraction.” 🌟 ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18082447601442405",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4914,6 +4914,11 @@
       "date": "2026-12-18T14:31:44+00:00",
       "text": "What's the last dream you woke up still thinking about? ✨ No need to make it make sense. A few words is plenty.",
       "thread_id": "17945111628405254"
+    },
+    {
+      "date": "2026-12-19T14:31:32+00:00",
+      "text": "What's one thing you're curious about in yourself lately? A habit, a mood, a new little want. Just a few words. 🔮",
+      "thread_id": "18124837462951369"
     }
   ],
   "started": "2026-11-23"

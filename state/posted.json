@@ -1,18 +1,6 @@
 {
-  "counter": 555,
+  "counter": 556,
   "posts": [
-    {
-      "date": "2026-12-02T16:02:09+00:00",
-      "text": "Aries · Mar 21 – Apr 19\n\n⭐ What the stars gave Aries: a heart that is first to begin and a mind that is bold.\n\nKeep this one close.",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aries",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17907632469655662",
-      "reply_id": "17983772718151132"
-    },
     {
       "date": "2026-12-02T16:33:21+00:00",
       "text": "Aquarius\n\nAncient sailors read Aquarius like a map: the water bearer pouring a river of stars. ✨",
@@ -4785,6 +4773,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "18007567727801672",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T20:02:38+00:00",
+      "text": "Ursa Minor\n\n💜 Make a wish on Ursa Minor, the little bear holding Polaris, the star that does not move. ⭐\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:ursa_minor",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18122682034794647",
       "reply_id": null
     }
   ],

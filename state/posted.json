@@ -1,18 +1,6 @@
 {
-  "counter": 547,
+  "counter": 548,
   "posts": [
-    {
-      "date": "2026-12-02T12:02:05+00:00",
-      "text": "IV · The Emperor\n\n🔮 If this card found you today, read it as a sign of structure. 💫 ✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_emperor",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18036414992913170",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T12:32:30+00:00",
       "text": "Ursa Minor\n\n💫 Some stars have been telling the same story for millennia. Ursa Minor: the little bear holding Polaris, the star that does not move.\n\nYour daily dose of stardust. 💜",
@@ -4782,6 +4770,18 @@
       "community": "witch",
       "thread_id": "17999800508841081",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T16:01:39+00:00",
+      "text": "My zodiac art, now a pendant 💫\n\nSagittarius, Nov 22 - Dec 21: the archer, fire and Jupiter. Arrows always aimed at the horizon.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_sagittarius",
+      "product": "shop_zodiac_sagittarius",
+      "community": "astrology",
+      "thread_id": "18225434815351506",
+      "reply_id": "18089134601577568"
     }
   ],
   "ghosts": [

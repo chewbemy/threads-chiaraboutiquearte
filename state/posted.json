@@ -1,18 +1,6 @@
 {
-  "counter": 560,
+  "counter": 561,
   "posts": [
-    {
-      "date": "2026-12-02T18:31:56+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\n⭐ A air sign ruled by Venus. Romantic, fair, graceful.\n\nScreenshot it, set it as your wallpaper. ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18111045887322150",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T19:02:03+00:00",
       "text": "XX · Judgement\n\nJournal prompt: where in your life are you ready for rebirth?\n\n⭐💫✨",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18143122783788281",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T22:31:54+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nPisces affirmation: “My dreams are messages worth listening to.”\n\nSave this for the day you need it. ⭐ 🔮 ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18121172411168578",
+      "reply_id": "17953860411358176"
     }
   ],
   "ghosts": [

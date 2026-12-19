@@ -1,18 +1,6 @@
 {
-  "counter": 548,
+  "counter": 549,
   "posts": [
-    {
-      "date": "2026-12-02T12:32:30+00:00",
-      "text": "Ursa Minor\n\n💫 Some stars have been telling the same story for millennia. Ursa Minor: the little bear holding Polaris, the star that does not move.\n\nYour daily dose of stardust. 💜",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:ursa_minor",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18147397543522232",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T13:02:25+00:00",
       "text": "Draco\n\n💫 Ancient sailors read Draco like a map: the dragon coiled around the pole, guardian of the golden apples.\n\nHold onto this energy today. 🌟 🔮",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "18225434815351506",
       "reply_id": "18089134601577568"
+    },
+    {
+      "date": "2026-12-19T16:32:22+00:00",
+      "text": "Draco\n\n💫 Draco: the dragon coiled around the pole, guardian of the golden apples.\n\nWritten in the stars, delivered to you. 🌟",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:draco",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18007834323034606",
+      "reply_id": "18152349604529145"
     }
   ],
   "ghosts": [

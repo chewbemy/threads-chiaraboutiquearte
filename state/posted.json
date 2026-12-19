@@ -1,18 +1,6 @@
 {
-  "counter": 542,
+  "counter": 543,
   "posts": [
-    {
-      "date": "2026-12-01T21:32:07+00:00",
-      "text": "Pisces · Feb 19 – Mar 20\n\nPisces affirmation: “My dreams are messages worth listening to.” ⭐ 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:pisces",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18227021335337097",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T22:02:19+00:00",
       "text": "Lyra\n\nMake a wish on Lyra, the lyre of Orpheus, whose music could soften stone.\n\nRead it, then close your eyes for three breaths. 🌟 💜",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "18106234349420195",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T13:31:39+00:00",
+      "text": "Pisces · today\n\nYour mood feels soft and dreamy this Saturday, so let it set the pace. 🔮 Try a slow hour with music and tea, and jot down one idea that pops up. If someone you care about crosses your mind, send them a quick hello. 💜\n\nWhat's your favorite way to unwind on a weekend?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18154194778489037",
+      "reply_id": "18133854493640002"
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 557,
+  "counter": 558,
   "posts": [
-    {
-      "date": "2026-12-02T17:03:00+00:00",
-      "text": "Cygnus\n\nCygnus: the swan flying along the Milky Way with open wings. ✨ 🔮 🌟",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:cygnus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18155438989503915",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T17:31:51+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\n💫 Sagittarius affirmation: “Every horizon I chase brings me closer to myself.”\n\nWritten in the stars, delivered to you. ✨ ⭐",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18086407646741419",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T21:02:03+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nThe Sagittarius way of loving: optimistic, adventurous, all in.\n\nYour daily dose of stardust.\n\n💜✨⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18035035505873978",
+      "reply_id": "17874283161662346"
     }
   ],
   "ghosts": [

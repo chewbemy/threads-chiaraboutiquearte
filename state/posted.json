@@ -1,18 +1,6 @@
 {
-  "counter": 556,
+  "counter": 557,
   "posts": [
-    {
-      "date": "2026-12-02T16:33:21+00:00",
-      "text": "Aquarius\n\nAncient sailors read Aquarius like a map: the water bearer pouring a river of stars. ✨",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:aquarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18127933471713132",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T17:03:00+00:00",
       "text": "Cygnus\n\nCygnus: the swan flying along the Milky Way with open wings. ✨ 🔮 🌟",
@@ -4785,6 +4773,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18122682034794647",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T20:31:56+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nBorn between Jan 20 – Feb 18? Then you know: visionary first, independent always.\n\nBreathe in, read it twice.\n\n💫💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18086407646741419",
       "reply_id": null
     }
   ],

@@ -1,16 +1,6 @@
 {
-  "counter": 551,
+  "counter": 552,
   "posts": [
-    {
-      "date": "2026-12-02T14:02:34+00:00",
-      "text": "Myth: your sign tells you who you are.\n\nTruth: it works better as a question. Take one trait you were told fits your sign. Write down a moment this month when it felt true, and a moment when it didn't.\n\nThe second list is often where you learn the most. 🔮",
-      "pillar": "astrology",
-      "format": "myth",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18119410424588645",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T14:32:20+00:00",
       "text": "Try this tonight, before sleep. 🔮\n\nThink of the four elements as four ways your day could have felt. Fire: spark. Earth: steady. Air: space. Water: rest.\n\nWhich one did you run low on today? Write it down, then add one small way to give it to yourself tomorrow. A window open. A slow walk. A warm cup.\n\nYou are not fixing anything. Just listening. 💜",
@@ -4782,6 +4772,18 @@
       "community": "astrology",
       "thread_id": "17894610249688762",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T18:01:38+00:00",
+      "text": "Capricorn · today\n\nYour energy is steady and quietly strong today, even if the pace feels slower than usual. ✨ Pick one small thing you've been putting off and finish it before the afternoon, then let yourself rest without guilt. Someone close may appreciate a simple message from you. 💜\n\nWhat's one thing you're proud of this month?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:capricorn",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18091952711711691",
+      "reply_id": "18125172934974513"
     }
   ],
   "ghosts": [

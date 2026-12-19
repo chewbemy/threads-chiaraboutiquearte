@@ -1,18 +1,6 @@
 {
-  "counter": 539,
+  "counter": 540,
   "posts": [
-    {
-      "date": "2026-12-01T20:02:14+00:00",
-      "text": "Libra\n\nLibra: the scales, the only sign of the zodiac that is an object.\n\nScreenshot it, set it as your wallpaper. 🔮 🌟 💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17950467426362480",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T20:32:11+00:00",
       "text": "Aquarius · Jan 20 – Feb 18\n\nJournal prompt for Aquarius energy: Which part of you did you stop hiding this year?\n\nPause here for a moment. ⭐ 🌟",
@@ -4782,6 +4770,18 @@
       "community": "astrology",
       "thread_id": "18142983124728060",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T12:01:50+00:00",
+      "text": "Scorpio · today\n\nYour energy feels quiet but steady today, like a candle that doesn't need to flicker to be seen. ✨ Try tidying one small corner of your space, a desk or a bag, and notice how your mind settles with it. A warm message to someone you've been thinking about could mean more than you expect. 💜\n\nWhat's one small thing you're doing for yourself today?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:scorpio",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17960394273302291",
+      "reply_id": "18136884646750132"
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 575,
+  "counter": 576,
   "posts": [
-    {
-      "date": "2026-12-03T14:01:59+00:00",
-      "text": "V · The Hierophant\n\nCard of the moment: The Hierophant. Let it ask you about tradition.\n\nA little magic for your feed. 🌟 ✨ 💜",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_hierophant",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18228220342338904",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T14:32:10+00:00",
       "text": "Read the description of a sign that isn't yours. Notice which line makes you flinch, and which one makes you a little envious.\n\nNeither reaction is a verdict. Both just show what you value and what you guard.\n\nWhich line was it for you? ⭐",
@@ -4786,6 +4774,18 @@
       "community": "spiritual",
       "thread_id": "18115429853237093",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T18:02:07+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\n⭐ The Taurus way of loving: steady, sensual, all in.\n\nKeep this one close. 💫 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18512876785098529",
+      "reply_id": "18044202881653636"
     }
   ],
   "ghosts": [

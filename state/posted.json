@@ -1,18 +1,6 @@
 {
-  "counter": 569,
+  "counter": 570,
   "posts": [
-    {
-      "date": "2026-12-02T23:02:05+00:00",
-      "text": "III · The Empress\n\nAffirmation from The Empress: “I welcome abundance into my life.”\n\n💜💫✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_empress",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "17927955732449197",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T23:31:46+00:00",
       "text": "XI · Justice\n\n🌟 Your sign to stop waiting: Justice, the card of truth. 💜",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18109838594333055",
       "reply_id": "18129263020936104"
+    },
+    {
+      "date": "2026-12-20T15:02:22+00:00",
+      "text": "Gemini · today\n\nYour mind is buzzing with ideas and your words flow easily today ✨ A short walk or a call with a friend who makes you laugh will recharge you more than scrolling ever could 💜 In love, one small honest message lands better than a long explanation.\n\nWhat's the best conversation you've had this week? ⭐",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:gemini",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18088907516336477",
+      "reply_id": "18152546980560046"
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 564,
+  "counter": 565,
   "posts": [
-    {
-      "date": "2026-12-02T20:31:46+00:00",
-      "text": "VI · The Lovers\n\nYour sign to stop waiting: The Lovers, the card of union.\n\nPause here for a moment.\n\n✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_lovers",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18124639762916625",
-      "reply_id": "18117263807623356"
-    },
     {
       "date": "2026-12-02T21:02:36+00:00",
       "text": "Corona Borealis\n\n🌟 Look up tonight and find Corona Borealis, the crown of Ariadne, a small half circle of stars. ⭐ 💫",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "17939417046147674",
       "reply_id": "17918313030603918"
+    },
+    {
+      "date": "2026-12-20T12:31:56+00:00",
+      "text": "Virgo · today\n\nYour energy is calm and clear — perfect for slow, gentle progress. Choose one small thing to tidy up today, then enjoy the rest of Sunday without guilt. In love, a simple honest word goes further than a grand gesture. ✨\n\nWhat tiny win are you giving yourself today? 💜",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17971248957246626",
+      "reply_id": null
     }
   ],
   "ghosts": [

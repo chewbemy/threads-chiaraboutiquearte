@@ -1,18 +1,6 @@
 {
-  "counter": 586,
+  "counter": 587,
   "posts": [
-    {
-      "date": "2026-12-03T20:02:11+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\n🔮 A fire sign ruled by Jupiter. Free, optimistic, always seeking meaning.\n\nWritten in the stars, delivered to you. ⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18137448487671680",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T20:32:21+00:00",
       "text": "Leo\n\nTonight's star story is Leo, the lion, his mane traced by a sickle of stars.\n\nKeep this one close.\n\n⭐",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18194494468408498",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T23:32:29+00:00",
+      "text": "Hexagram\n\nAs above, so below: the Hexagram, in gold and plum. 💫 ⭐",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:hexagram",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18104190452680913",
       "reply_id": null
     }
   ],

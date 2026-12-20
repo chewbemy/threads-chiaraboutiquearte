@@ -1,18 +1,6 @@
 {
-  "counter": 574,
+  "counter": 575,
   "posts": [
-    {
-      "date": "2026-12-03T13:31:51+00:00",
-      "text": "XVII · The Star\n\nKeywords: hope, renewal, healing.\n\nPause here for a moment.\n\n🌟✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_star",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18122526136971578",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T14:01:59+00:00",
       "text": "V · The Hierophant\n\nCard of the moment: The Hierophant. Let it ask you about tradition.\n\nA little magic for your feed. 🌟 ✨ 💜",
@@ -4785,6 +4773,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18056000153608296",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T17:32:03+00:00",
+      "text": "Vesica Piscis\n\nVesica Piscis. Where two worlds meet. A shape of birth, union and the sacred threshold.\n\nWritten in the stars, delivered to you.\n\n🔮⭐💫",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:vesica_piscis",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18115429853237093",
       "reply_id": null
     }
   ],

@@ -1,18 +1,6 @@
 {
-  "counter": 573,
+  "counter": 574,
   "posts": [
-    {
-      "date": "2026-12-03T13:02:02+00:00",
-      "text": "XIX · The Sun\n\nWhen The Sun appears, it rarely whispers. It speaks of joy and vitality.\n\n💫",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_sun",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "17968817880211290",
-      "reply_id": "18195516478409078"
-    },
     {
       "date": "2026-12-03T13:31:51+00:00",
       "text": "XVII · The Star\n\nKeywords: hope, renewal, healing.\n\nPause here for a moment.\n\n🌟✨",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18121081454276248",
       "reply_id": "18175967854469623"
+    },
+    {
+      "date": "2026-12-20T17:02:40+00:00",
+      "text": "Aquarius\n\n🔮 Some stars have been telling the same story for millennia. Aquarius: the water bearer pouring a river of stars. ✨",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18056000153608296",
+      "reply_id": null
     }
   ],
   "ghosts": [

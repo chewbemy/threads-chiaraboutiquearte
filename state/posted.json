@@ -1,18 +1,6 @@
 {
-  "counter": 563,
+  "counter": 564,
   "posts": [
-    {
-      "date": "2026-12-02T20:02:26+00:00",
-      "text": "Gemini · May 21 – Jun 20\n\n✨ A air sign ruled by Mercury. Endlessly talkative, quick, curious. 🌟 🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:gemini",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18101674895690934",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T20:31:46+00:00",
       "text": "VI · The Lovers\n\nYour sign to stop waiting: The Lovers, the card of union.\n\nPause here for a moment.\n\n✨",
@@ -4786,6 +4774,18 @@
       "community": "witch",
       "thread_id": "18127658899961038",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T12:02:25+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nCancer energy: deeply caring, protective and intuitive.\n\nRead it, then close your eyes for three breaths.\n\n💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17939417046147674",
+      "reply_id": "17918313030603918"
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 579,
+  "counter": 580,
   "posts": [
-    {
-      "date": "2026-12-03T16:32:07+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\nTo every Sagittarius: you are always seeking meaning and free. Never let anyone dim that. ✨ 💜 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18257800201309521",
-      "reply_id": "18124499105070685"
-    },
     {
       "date": "2026-12-03T17:03:49+00:00",
       "text": "Taurus · Apr 20 – May 20\n\nJournal prompt for Taurus energy: What small comfort makes you feel truly safe?\n\n🔮🌟",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18446479069198744",
       "reply_id": "18132966413314895"
+    },
+    {
+      "date": "2026-12-20T20:02:13+00:00",
+      "text": "Libra · Sep 23 – Oct 22\n\n🌟 What the stars gave Libra: a heart that is a lover of beauty and a mind that is fair.\n\nSend it to someone who needs the reminder. 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:libra",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18122226437169016",
+      "reply_id": null
     }
   ],
   "ghosts": [

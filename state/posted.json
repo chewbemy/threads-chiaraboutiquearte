@@ -1,18 +1,6 @@
 {
-  "counter": 578,
+  "counter": 579,
   "posts": [
-    {
-      "date": "2026-12-03T16:02:33+00:00",
-      "text": "Cassiopeia\n\n⭐ Look up tonight and find Cassiopeia, the queen on her throne, a bright W above the northern sky.\n\nSend it to someone who needs the reminder. 🔮 💜",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:cassiopeia",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18655114585047666",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T16:32:07+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\nTo every Sagittarius: you are always seeking meaning and free. Never let anyone dim that. ✨ 💜 🌟",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "17956053309052644",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T19:31:34+00:00",
+      "text": "A little star sign talisman in plum and gold 💜\n\nFor the Aquarius who was never meant to fit in. The water bearer, engraved in gold.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_aquarius",
+      "product": "shop_zodiac_aquarius",
+      "community": "astrology",
+      "thread_id": "18446479069198744",
+      "reply_id": "18132966413314895"
     }
   ],
   "ghosts": [

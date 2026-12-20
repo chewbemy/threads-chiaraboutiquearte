@@ -1,18 +1,6 @@
 {
-  "counter": 566,
+  "counter": 567,
   "posts": [
-    {
-      "date": "2026-12-02T21:31:46+00:00",
-      "text": "Aquarius · Jan 20 – Feb 18\n\nRepeat after me, Aquarius: “My difference is exactly what the world needs.”\n\nSave this for the day you need it. ⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aquarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18151471126586164",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T22:02:07+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\nThe Cancer way of loving: intuitive, deeply caring, all in.\n\nPause here for a moment. 🌟",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18180854926492218",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T13:32:14+00:00",
+      "text": "Gemini\n\nLook up tonight and find Gemini, the twins Castor and Pollux, side by side in the winter sky.\n\nHold onto this energy today.\n\n⭐🔮",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:gemini",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18477097639184810",
+      "reply_id": "18136939408885361"
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 568,
+  "counter": 569,
   "posts": [
-    {
-      "date": "2026-12-02T22:31:48+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\nA soft note for Libra: Where in your life are you ready to restore balance? 🌟 💜 ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18080982935758245",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T23:02:05+00:00",
       "text": "III · The Empress\n\nAffirmation from The Empress: “I welcome abundance into my life.”\n\n💜💫✨",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "17981520354155830",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T14:32:15+00:00",
+      "text": "Your sign, as a real necklace 💫\n\nAries, Mar 21 - Apr 19: the ram, the first fire of the zodiac. Starts everything, fears nothing.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_aries",
+      "product": "shop_zodiac_aries",
+      "community": "astrology",
+      "thread_id": "18109838594333055",
+      "reply_id": "18129263020936104"
     }
   ],
   "ghosts": [
@@ -4923,6 +4923,11 @@
       "date": "2026-12-19T14:31:32+00:00",
       "text": "What's one thing you're curious about in yourself lately? A habit, a mood, a new little want. Just a few words. 🔮",
       "thread_id": "18124837462951369"
+    },
+    {
+      "date": "2026-12-20T14:31:59+00:00",
+      "text": "What's the last little wish you made — on a candle, a star, an eyelash? 🔮 Did it come true? One line is fine.",
+      "thread_id": "17907077814439863"
     }
   ],
   "started": "2026-11-23"

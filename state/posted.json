@@ -1,18 +1,6 @@
 {
-  "counter": 572,
+  "counter": 573,
   "posts": [
-    {
-      "date": "2026-12-03T12:32:00+00:00",
-      "text": "Pisces · Feb 19 – Mar 20\n\nPisces in three words: guided by intuition, dreamy, empathic.\n\n⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:pisces",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17997805722100117",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T13:02:02+00:00",
       "text": "XIX · The Sun\n\nWhen The Sun appears, it rarely whispers. It speaks of joy and vitality.\n\n💫",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18119371784034713",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T16:31:55+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius affirmation: “Every horizon I chase brings me closer to myself.”\n\n💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18121081454276248",
+      "reply_id": "18175967854469623"
     }
   ],
   "ghosts": [

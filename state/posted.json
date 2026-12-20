@@ -1,16 +1,6 @@
 {
-  "counter": 576,
+  "counter": 577,
   "posts": [
-    {
-      "date": "2026-12-03T14:32:10+00:00",
-      "text": "Read the description of a sign that isn't yours. Notice which line makes you flinch, and which one makes you a little envious.\n\nNeither reaction is a verdict. Both just show what you value and what you guard.\n\nWhich line was it for you? ⭐",
-      "pillar": "astrology",
-      "format": "question",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18082170284741965",
-      "reply_id": "18035405486714058"
-    },
     {
       "date": "2026-12-03T15:08:24+00:00",
       "text": "⭐ Two minutes, any cycle.\n\nPick one thing you are living through: a project, a habit, a friendship.\n\nName its stage: beginning, growing, peak or release.\n\nWrite one sentence on what this stage asks of you. Not what you want from it.\n\nAstrology has always used cycles as mirrors. You can borrow the idea without a chart. 💜",
@@ -4786,6 +4776,18 @@
       "community": "astrology",
       "thread_id": "18512876785098529",
       "reply_id": "18044202881653636"
+    },
+    {
+      "date": "2026-12-20T18:31:54+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\n💫 To every Aquarius: you are independent and ahead of their time. Never let anyone dim that. 💜 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17927147472463262",
+      "reply_id": null
     }
   ],
   "ghosts": [

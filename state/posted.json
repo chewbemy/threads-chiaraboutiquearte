@@ -1,18 +1,6 @@
 {
-  "counter": 584,
+  "counter": 585,
   "posts": [
-    {
-      "date": "2026-12-03T19:02:28+00:00",
-      "text": "Ursa Minor\n\nLook up tonight and find Ursa Minor, the little bear holding Polaris, the star that does not move.\n\nRead it, then close your eyes for three breaths. 💫 ✨ 🌟",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:ursa_minor",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18123400510785293",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T19:31:47+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\nDear Libra, your air nature is not too much. It is exactly enough.\n\nKeep this one close. ✨",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18135159253894072",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T22:31:51+00:00",
+      "text": "Leo · today\n\nYour warmth is glowing brighter than usual, and people are drawn to your light ✨ Say yes to one invitation today, or finally start that project you've been circling. In love, a small honest message opens a big door 💜\n\nWhat's the one thing you'll shine at today? ⭐",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:leo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17963494053018229",
+      "reply_id": "18024312239734252"
     }
   ],
   "ghosts": [

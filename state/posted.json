@@ -1,18 +1,6 @@
 {
-  "counter": 567,
+  "counter": 568,
   "posts": [
-    {
-      "date": "2026-12-02T22:02:07+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\nThe Cancer way of loving: intuitive, deeply caring, all in.\n\nPause here for a moment. 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18123739945966900",
-      "reply_id": "17981163591185827"
-    },
     {
       "date": "2026-12-02T22:31:48+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\nA soft note for Libra: Where in your life are you ready to restore balance? 🌟 💜 ✨",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18477097639184810",
       "reply_id": "18136939408885361"
+    },
+    {
+      "date": "2026-12-20T14:02:05+00:00",
+      "text": "Pisces · today\n\nYour mood is soft and dreamy this Sunday, so let it set the pace. 🔮 Take ten quiet minutes with tea or a favorite song before the day fills up. A kind message to someone you miss could brighten both your evenings. 💜\n\nWhat's one small thing that makes your Sunday feel like yours?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17981520354155830",
+      "reply_id": null
     }
   ],
   "ghosts": [

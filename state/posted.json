@@ -1,18 +1,6 @@
 {
-  "counter": 582,
+  "counter": 583,
   "posts": [
-    {
-      "date": "2026-12-03T18:02:09+00:00",
-      "text": "Aries · Mar 21 – Apr 19\n\nA fire sign ruled by Mars. Bold, fearless, direct.\n\nHold onto this energy today.\n\n⭐🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aries",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17914129449666522",
-      "reply_id": "17916900702560901"
-    },
     {
       "date": "2026-12-03T18:31:48+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\n🌟 Journal prompt for Virgo energy: What would change if you were as gentle with yourself as with others?\n\nPause here for a moment. 🔮 💫",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18192967639414158",
       "reply_id": "18118361714147527"
+    },
+    {
+      "date": "2026-12-20T21:32:27+00:00",
+      "text": "Virgo\n\n🔮 Ancient sailors read Virgo like a map: the maiden holding Spica, the ear of wheat. 💫 🌟",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17961509778278460",
+      "reply_id": null
     }
   ],
   "ghosts": [

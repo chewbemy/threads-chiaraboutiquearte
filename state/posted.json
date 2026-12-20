@@ -1,18 +1,6 @@
 {
-  "counter": 581,
+  "counter": 582,
   "posts": [
-    {
-      "date": "2026-12-03T17:32:15+00:00",
-      "text": "Waning Gibbous\n\nUnder the Waning Gibbous, give your energy to sharing.\n\nA little magic for your feed.\n\n✨⭐",
-      "pillar": "visual:moon",
-      "test": true,
-      "format": "video",
-      "subject": "moon:waning_gibbous",
-      "product": null,
-      "community": "assumption",
-      "thread_id": "18148261042594354",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T18:02:09+00:00",
       "text": "Aries · Mar 21 – Apr 19\n\nA fire sign ruled by Mars. Bold, fearless, direct.\n\nHold onto this energy today.\n\n⭐🌟",
@@ -4790,6 +4778,18 @@
       "community": "witch",
       "thread_id": "18133399612891155",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T21:02:19+00:00",
+      "text": "Sagittarius · today\n\nYour restless, curious energy is soft and sunny this Sunday, right at the end of your season. ✨ Try a short walk with no destination, and let your mind wander a little. Someone close may enjoy hearing about a plan you've been dreaming up. 💜\n\nWhat's one thing you're excited about for the year ahead?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18192967639414158",
+      "reply_id": "18118361714147527"
     }
   ],
   "ghosts": [

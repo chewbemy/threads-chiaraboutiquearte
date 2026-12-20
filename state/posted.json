@@ -1,18 +1,6 @@
 {
-  "counter": 565,
+  "counter": 566,
   "posts": [
-    {
-      "date": "2026-12-02T21:02:36+00:00",
-      "text": "Corona Borealis\n\n🌟 Look up tonight and find Corona Borealis, the crown of Ariadne, a small half circle of stars. ⭐ 💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:corona_borealis",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18128665066941177",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T21:31:46+00:00",
       "text": "Aquarius · Jan 20 – Feb 18\n\nRepeat after me, Aquarius: “My difference is exactly what the world needs.”\n\nSave this for the day you need it. ⭐",
@@ -4785,6 +4773,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17971248957246626",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T13:02:09+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nWhat the stars gave Sagittarius: a heart that is free and a mind that is optimistic.\n\nRead it, then close your eyes for three breaths.\n\n💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18180854926492218",
       "reply_id": null
     }
   ],

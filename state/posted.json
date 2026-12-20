@@ -1,18 +1,6 @@
 {
-  "counter": 570,
+  "counter": 571,
   "posts": [
-    {
-      "date": "2026-12-02T23:31:46+00:00",
-      "text": "XI · Justice\n\n🌟 Your sign to stop waiting: Justice, the card of truth. 💜",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:justice",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18121873240998045",
-      "reply_id": "18149326804515363"
-    },
     {
       "date": "2026-12-03T12:02:06+00:00",
       "text": "Leo · Jul 23 – Aug 22\n\nLeo in three words: radiant, brave of heart, warm.\n\nPause here for a moment. 💫 ⭐",
@@ -4786,6 +4774,18 @@
       "community": "astrology",
       "thread_id": "18088907516336477",
       "reply_id": "18152546980560046"
+    },
+    {
+      "date": "2026-12-20T15:32:06+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nTo every Aries: you are bold and first to begin. Never let anyone dim that.\n\nSend it to someone who needs the reminder. 🔮 🌟\n\nIf you like my art, you'll find the rest of it through the link in my bio 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17921767836264000",
+      "reply_id": null
     }
   ],
   "ghosts": [

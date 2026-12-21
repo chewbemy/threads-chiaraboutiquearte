@@ -1,18 +1,6 @@
 {
-  "counter": 599,
+  "counter": 600,
   "posts": [
-    {
-      "date": "2026-12-04T14:31:59+00:00",
-      "text": "Scorpio · Oct 23 – Nov 21\n\nRepeat after me, Scorpio: “I let go of what no longer deserves my energy.”\n\nWritten in the stars, delivered to you.\n\n💫🌟🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:scorpio",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18117977198034636",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T15:02:38+00:00",
       "text": "Capricornus\n\nMake a wish on Capricornus, the sea-goat, half mountain climber, half creature of the deep.\n\n✨",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18104502050691119",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T18:01:57+00:00",
+      "text": "Cancer · today\n\nYour mood feels softer and more reflective than usual, and that's a good thing. 💜 Pick one small corner of your home to tidy or make cozy, like a lamp, a blanket, a candle. If someone's been on your mind, a short hello could mean more than you expect. ✨\n\nWhat's one thing that makes your space feel like home?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:cancer",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17904881430610909",
+      "reply_id": "18125135452750909"
     }
   ],
   "ghosts": [

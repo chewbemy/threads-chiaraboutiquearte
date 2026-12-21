@@ -1,18 +1,6 @@
 {
-  "counter": 596,
+  "counter": 597,
   "posts": [
-    {
-      "date": "2026-12-04T13:02:02+00:00",
-      "text": "0 · The Fool\n\n✨ Keywords: new beginnings, trust, leap of faith.\n\nSave this for the day you need it. 🌟",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_fool",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18122716798778395",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T13:32:23+00:00",
       "text": "Virgo\n\nAncient sailors read Virgo like a map: the maiden holding Spica, the ear of wheat. ✨ 💜 💫",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18063478367804246",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T16:32:19+00:00",
+      "text": "Tree of Life\n\nTrace the Tree of Life with your eyes and let your mind go quiet. Ascension, wisdom, the inner path.\n\nBreathe in, read it twice. ⭐ 🔮\n\nIf this one speaks to you, the whole collection is linked in my bio 💫",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:tree_of_life",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "17906030136655006",
       "reply_id": null
     }
   ],

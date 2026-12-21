@@ -1,18 +1,6 @@
 {
-  "counter": 601,
+  "counter": 602,
   "posts": [
-    {
-      "date": "2026-12-04T15:31:51+00:00",
-      "text": "Leo · Jul 23 – Aug 22\n\nLeo affirmation: “I am allowed to take up space and shine.”\n\nHold onto this energy today. ✨ ⭐ 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18104578079415802",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T16:02:13+00:00",
       "text": "XVII · The Star\n\nPull this card and breathe. Hope, renewal, healing.\n\nSend it to someone who needs the reminder. 💜 🔮",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18149298058589384",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T19:02:41+00:00",
+      "text": "Seed of Life\n\nSave this Seed of Life for the days you need creation.\n\nA little magic for your feed. ⭐ 💜",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:seed_of_life",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18027016628959457",
       "reply_id": null
     }
   ],

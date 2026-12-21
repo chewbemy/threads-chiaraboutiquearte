@@ -859,6 +859,74 @@ def run_shop(state, now):
     return 0
 
 
+# ---------------------------------------------------------------- Moon Tarot Wheel videos
+def wheel_due(state, now):
+    """One spin-of-the-wheel video with a mini reading per slot (config "wheel": hours_utc),
+    replacing a regular post. per_day grows from start_date."""
+    g = CONFIG.get("wheel") or {}
+    if not g.get("enabled") or not g.get("start_date"):
+        return False
+    day = (now.date() - dt.date.fromisoformat(g["start_date"])).days
+    steps = g.get("per_day") or [1]
+    if day < 0:
+        return False
+    slots = sorted(g.get("hours_utc") or [19])[: steps[min(day, len(steps) - 1)]]
+    today = now.date().isoformat()
+    done = sum(1 for p in state["posts"] if p.get("date", "")[:10] == today
+               and str(p.get("subject", "")).startswith("wheel:"))
+    return done < sum(1 for h in slots if now.hour >= h)
+
+
+def run_wheel(state, now):
+    g = CONFIG["wheel"]
+    items = json.loads((ROOT / g["items_file"]).read_text(encoding="utf-8"))
+    hist = [p["subject"] for p in state["posts"] if str(p.get("subject", "")).startswith("wheel:")]
+    recent = set(hist[-(len(items) - 1):])
+    item = next((i for i in items if "wheel:" + i["id"] not in recent), items[0])
+    allc = {c["id"]: c for c in CONFIG.get("communities", [])}
+    rota = [cid for cid in g.get("communities", []) if cid in allc]
+    community = allc[rota[len(hist) % len(rota)]] if rota else None
+    hook = g["hooks"][len(hist) % len(g["hooks"])].format(card=item["card"], e=random.choice(CONFIG["emoji"]["palette"]))
+    caption = f"{hook}\n\n{item['text']}\n\n{item['ask']}"
+    # the shop link goes only under one post every link_every, never in the post itself
+    reply = ""
+    if len(hist) % g.get("link_every", 2) == g.get("link_every", 2) - 1:
+        reply = f"{random.choice(g['reply_intros'])}\n\n{g['url']}"
+    counter = state["counter"] + 1
+    log(f"Post #{counter} | WHEEL {item['id']} | "
+        f"{'community: ' + community['topic_tag'] if community else 'profile post'}")
+    log("\n--- CAPTION ---\n" + caption + ("\n--- FIRST REPLY ---\n" + reply if reply else ""))
+    if DRY_RUN:
+        log("\nDRY_RUN=1: nothing published, state not saved.")
+        return 0
+    try:
+        wait_for_url(item["video"])
+        thread_id = publish_video(item["video"], caption, topic_tag=community["topic_tag"] if community else None)
+    except Exception as exc:
+        raise VisualFallback(str(exc)) from exc
+    log(f"\nPublished wheel post {thread_id}")
+    entry = {
+        "date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "text": caption, "pillar": "tarot", "test": True, "format": "video",
+        "subject": "wheel:" + item["id"], "product": "moon_tarot_wheel" if reply else None,
+        "community": community["id"] if community else None,
+        "thread_id": thread_id, "reply_id": None,
+    }
+    state["counter"] = counter
+    state.setdefault("started", entry["date"][:10])
+    state["posts"].append(entry)
+    save_state(state)
+    if reply:
+        try:
+            entry["reply_id"] = publish(reply, reply_to=thread_id)
+            log(f"Published reply {entry['reply_id']}")
+            save_state(state)
+        except RuntimeError as exc:
+            log(f"Post is live but the reply failed: {exc}")
+            return 1
+    return 0
+
+
 # ---------------------------------------------------------------- daily horoscope (text only)
 SIGN_DATES = [("Aries","Mar 21 – Apr 19"),("Taurus","Apr 20 – May 20"),("Gemini","May 21 – Jun 20"),
     ("Cancer","Jun 21 – Jul 22"),("Leo","Jul 23 – Aug 22"),("Virgo","Aug 23 – Sep 22"),
@@ -944,6 +1012,12 @@ def main():
             run_ghost(state)
         except RuntimeError as exc:  # the regular post must go out anyway
             log(f"Ghost post failed: {exc}")
+
+    if wheel_due(state, now):
+        try:
+            return run_wheel(state, now)
+        except (VisualFallback, OSError, ValueError, KeyError) as exc:
+            log(f"Wheel post not possible this time ({exc}); regular post instead.")
 
     if shop_due(state, now):
         try:

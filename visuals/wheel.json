@@ -1,0 +1,156 @@
+[
+ {
+  "id": "star",
+  "card": "The Star",
+  "text": "After the storm, a clear night. Hope is finding its way back to you.",
+  "ask": "What am I quietly hoping for?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/moon-tarot-wheel-reel.mp4"
+ },
+ {
+  "id": "hermit",
+  "card": "The Hermit",
+  "text": "Step back from the noise. Your lamp shows the next few steps, and that is enough.",
+  "ask": "What would I hear if I turned everything else down?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-hermit.mp4"
+ },
+ {
+  "id": "temperance",
+  "card": "Temperance",
+  "text": "Mix slowly. The right blend is worth the wait.",
+  "ask": "Which two parts of my life need to be introduced to each other?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-temperance.mp4"
+ },
+ {
+  "id": "sun",
+  "card": "The Sun",
+  "text": "Step into the light. You don't have to earn a good day.",
+  "ask": "What made me feel like a child again lately?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-sun.mp4"
+ },
+ {
+  "id": "lovers",
+  "card": "The Lovers",
+  "text": "This is about alignment: choosing with your whole self.",
+  "ask": "What choice would let me feel whole instead of split?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-lovers.mp4"
+ },
+ {
+  "id": "strength",
+  "card": "Strength",
+  "text": "The gentlest hand in the room is often the strongest.",
+  "ask": "What part of me needs patience instead of discipline?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-strength.mp4"
+ },
+ {
+  "id": "magician",
+  "card": "The Magician",
+  "text": "Everything you need is already on the table. Choose, and begin.",
+  "ask": "Which resource am I overlooking because it feels ordinary?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-magician.mp4"
+ },
+ {
+  "id": "empress",
+  "card": "The Empress",
+  "text": "Things grow when they are cared for, not when they are rushed.",
+  "ask": "What in my life is asking to be tended, not fixed?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-empress.mp4"
+ },
+ {
+  "id": "wheel-of-fortune",
+  "card": "Wheel of Fortune",
+  "text": "The wheel is turning. What felt fixed is already in motion.",
+  "ask": "What has already started to change without my permission?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-wheel-of-fortune.mp4"
+ },
+ {
+  "id": "judgement",
+  "card": "Judgement",
+  "text": "Something is calling you by your real name. Answer it.",
+  "ask": "What would I do if I believed I had already been forgiven?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-judgement.mp4"
+ },
+ {
+  "id": "fool",
+  "card": "The Fool",
+  "text": "A door is open and you don't need the whole map to walk through it.",
+  "ask": "What would I try this week if I didn't need to be good at it?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-fool.mp4"
+ },
+ {
+  "id": "justice",
+  "card": "Justice",
+  "text": "Put it on the scales and look at what is really there.",
+  "ask": "What would I decide if I were perfectly honest about the facts?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-justice.mp4"
+ },
+ {
+  "id": "high-priestess",
+  "card": "The High Priestess",
+  "text": "You already know more than you have said out loud.",
+  "ask": "What do I know that I keep pretending not to know?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-high-priestess.mp4"
+ },
+ {
+  "id": "chariot",
+  "card": "The Chariot",
+  "text": "Hold the reins with both hands. Direction matters more than speed.",
+  "ask": "If I could only win one thing this month, what would it be?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-chariot.mp4"
+ },
+ {
+  "id": "hierophant",
+  "card": "The Hierophant",
+  "text": "Someone has walked this road before you. Borrow their lantern.",
+  "ask": "Whose advice still guides me, and do I still agree with it?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-hierophant.mp4"
+ },
+ {
+  "id": "hanged-man",
+  "card": "The Hanged Man",
+  "text": "Pause on purpose. Upside down, the same scene tells another story.",
+  "ask": "What do I see when I stop trying to solve it?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-hanged-man.mp4"
+ },
+ {
+  "id": "moon",
+  "card": "The Moon",
+  "text": "Not everything is clear tonight, and it doesn't have to be.",
+  "ask": "What looks frightening only because I can't see all of it?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-moon.mp4"
+ },
+ {
+  "id": "emperor",
+  "card": "The Emperor",
+  "text": "A clear boundary is a kindness to everyone, you included.",
+  "ask": "Where would one simple rule give me more freedom?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-emperor.mp4"
+ },
+ {
+  "id": "tower",
+  "card": "The Tower",
+  "text": "What falls was not holding you up. Now you can see the sky.",
+  "ask": "What truth arrived suddenly, and what did it free?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-tower.mp4"
+ },
+ {
+  "id": "devil",
+  "card": "The Devil",
+  "text": "Look closely at the chain. It is looser than it feels.",
+  "ask": "What do I say I can't leave, when I mean I don't want to yet?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-devil.mp4"
+ },
+ {
+  "id": "death",
+  "card": "Death",
+  "text": "A chapter is closing so that the next one has room to begin.",
+  "ask": "What am I keeping alive out of habit?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-death.mp4"
+ },
+ {
+  "id": "world",
+  "card": "The World",
+  "text": "The circle closes. Take a moment to notice how far you have come.",
+  "ask": "What have I completed that I never celebrated?",
+  "video": "https://chiara-media.chewbemy.workers.dev/r/wheel-world.mp4"
+ }
+]

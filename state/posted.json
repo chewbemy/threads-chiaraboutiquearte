@@ -1,18 +1,6 @@
 {
-  "counter": 588,
+  "counter": 589,
   "posts": [
-    {
-      "date": "2026-12-03T21:02:04+00:00",
-      "text": "Aquarius · Jan 20 – Feb 18\n\nJournal prompt for Aquarius energy: Which part of you did you stop hiding this year?\n\nA little magic for your feed. 💫 🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aquarius",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17982720804155275",
-      "reply_id": "17967970725239367"
-    },
     {
       "date": "2026-12-03T21:32:15+00:00",
       "text": "Aries · Mar 21 – Apr 19\n\nAries in three words: fearless, direct, bold.\n\nA little magic for your feed. 💜 🔮",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18121685381168925",
       "reply_id": "18133777453847940"
+    },
+    {
+      "date": "2026-12-21T12:31:34+00:00",
+      "text": "Taurus · today\n\nYour steady energy feels extra grounded this Monday, so trust your own pace. Pick one small task you've been putting off and finish it before lunch. In love or work, a calm, honest word will go further than a perfect one. ✨💜\n\nWhat's one thing you're proud of this week? 🔮",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18004639725106214",
+      "reply_id": null
     }
   ],
   "ghosts": [

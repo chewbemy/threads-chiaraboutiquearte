@@ -1,18 +1,6 @@
 {
-  "counter": 597,
+  "counter": 598,
   "posts": [
-    {
-      "date": "2026-12-04T13:32:23+00:00",
-      "text": "Virgo\n\nAncient sailors read Virgo like a map: the maiden holding Spica, the ear of wheat. ✨ 💜 💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:virgo",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18659957494012966",
-      "reply_id": "18097897037660626"
-    },
     {
       "date": "2026-12-04T14:02:11+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius season is a reminder to be free, even for a day.\n\nScreenshot it, set it as your wallpaper.\n\n✨",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "17906030136655006",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T17:02:33+00:00",
+      "text": "Air\n\nAir: thought, voice, freedom. The Air signs are Gemini · Libra · Aquarius.\n\nRead it, then close your eyes for three breaths. ✨ 💫 🌟",
+      "pillar": "visual:element",
+      "test": true,
+      "format": "video",
+      "subject": "element:air",
+      "product": null,
+      "community": "manifestation",
+      "thread_id": "18124586039091706",
       "reply_id": null
     }
   ],

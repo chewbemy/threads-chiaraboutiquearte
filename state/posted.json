@@ -1,18 +1,6 @@
 {
-  "counter": 605,
+  "counter": 606,
   "posts": [
-    {
-      "date": "2026-12-04T19:01:59+00:00",
-      "text": "IX · The Hermit\n\nIf this card found you today, read it as a sign of solitude.\n\nKeep this one close.\n\n💫",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_hermit",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18104125697394584",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T19:31:51+00:00",
       "text": "Scorpio · Oct 23 – Nov 21\n\nScorpio energy: intense, magnetic and unafraid of the deep.\n\nKeep this one close.\n\n💜",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18106234454553606",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T21:02:01+00:00",
+      "text": "Aquarius · today\n\nYour mind is buzzing with ideas this Monday, and it's a good day to follow the one that feels lightest. ✨ Write down three small things you want to finish before the year ends, then pick just one to do today. A short message to a friend could brighten both your evenings. 💜\n\nWhat's the one idea you can't stop thinking about?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:aquarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18126683941994683",
+      "reply_id": "18123435499974374"
     }
   ],
   "ghosts": [

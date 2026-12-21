@@ -1,18 +1,6 @@
 {
-  "counter": 587,
+  "counter": 588,
   "posts": [
-    {
-      "date": "2026-12-03T20:32:21+00:00",
-      "text": "Leo\n\nTonight's star story is Leo, the lion, his mane traced by a sickle of stars.\n\nKeep this one close.\n\n⭐",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18133552933622457",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T21:02:04+00:00",
       "text": "Aquarius · Jan 20 – Feb 18\n\nJournal prompt for Aquarius energy: Which part of you did you stop hiding this year?\n\nA little magic for your feed. 💫 🔮",
@@ -4790,6 +4778,18 @@
       "community": "spiritual",
       "thread_id": "18104190452680913",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T12:02:11+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nA fire sign ruled by Jupiter. Adventurous, free, always seeking meaning.\n\nSend it to someone who needs the reminder. ✨ 🔮 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18121685381168925",
+      "reply_id": "18133777453847940"
     }
   ],
   "ghosts": [

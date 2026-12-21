@@ -1,18 +1,6 @@
 {
-  "counter": 590,
+  "counter": 591,
   "posts": [
-    {
-      "date": "2026-12-03T22:02:38+00:00",
-      "text": "Corona Borealis\n\n💫 Some stars have been telling the same story for millennia. Corona Borealis: the crown of Ariadne, a small half circle of stars.\n\nA little magic for your feed. 🔮 ⭐",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:corona_borealis",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18130475128663917",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T22:31:59+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\n🌟 Virgo season is a reminder to be devoted, even for a day.\n\nLet this one stay with you tonight. 🔮",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18115437131221706",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T13:31:38+00:00",
+      "text": "Aquarius · today\n\nYour mind is buzzing with ideas this Monday, and it's a good day to trust the quirky ones. Pick one small thing to finish before noon, even just a message you've been putting off. 💫 A friend may surprise you with warm news tonight. ✨\n\nWhat's one idea you're excited about right now? 💜",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:aquarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17939239836142871",
+      "reply_id": "18159598429550280"
     }
   ],
   "ghosts": [

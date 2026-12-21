@@ -1,18 +1,6 @@
 {
-  "counter": 591,
+  "counter": 592,
   "posts": [
-    {
-      "date": "2026-12-03T22:31:59+00:00",
-      "text": "Virgo · Aug 23 – Sep 22\n\n🌟 Virgo season is a reminder to be devoted, even for a day.\n\nLet this one stay with you tonight. 🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:virgo",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18085689383538725",
-      "reply_id": "18158041180544058"
-    },
     {
       "date": "2026-12-03T23:02:01+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\n💫 Born between Sep 23 – Oct 22? Then you know: fair first, a lover of beauty always. ⭐",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "17939239836142871",
       "reply_id": "18159598429550280"
+    },
+    {
+      "date": "2026-12-21T14:02:55+00:00",
+      "text": "Metatron's Cube\n\nMetatron's Cube. The map of all forms. A shape of balance, protection and sacred order.\n\nLet this one stay with you tonight.\n\n🌟",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:metatrons_cube",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18139773595805445",
+      "reply_id": null
     }
   ],
   "ghosts": [

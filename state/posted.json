@@ -1,18 +1,6 @@
 {
-  "counter": 589,
+  "counter": 590,
   "posts": [
-    {
-      "date": "2026-12-03T21:32:15+00:00",
-      "text": "Aries · Mar 21 – Apr 19\n\nAries in three words: fearless, direct, bold.\n\nA little magic for your feed. 💜 🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aries",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17991719615881268",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T22:02:38+00:00",
       "text": "Corona Borealis\n\n💫 Some stars have been telling the same story for millennia. Corona Borealis: the crown of Ariadne, a small half circle of stars.\n\nA little magic for your feed. 🔮 ⭐",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18004639725106214",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T13:02:40+00:00",
+      "text": "Leo\n\n⭐ Look up tonight and find Leo, the lion, his mane traced by a sickle of stars.\n\nBreathe in, read it twice.\n\nIf this one speaks to you, the whole collection is linked in my bio 💫",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18115437131221706",
       "reply_id": null
     }
   ],

@@ -1,18 +1,6 @@
 {
-  "counter": 604,
+  "counter": 605,
   "posts": [
-    {
-      "date": "2026-12-04T18:02:01+00:00",
-      "text": "Pisces · Feb 19 – Mar 20\n\nJournal prompt for Pisces energy: What did your last dream try to tell you?\n\nBreathe in, read it twice. 💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:pisces",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17953488849357228",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T19:01:59+00:00",
       "text": "IX · The Hermit\n\nIf this card found you today, read it as a sign of solitude.\n\nKeep this one close.\n\n💫",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18113358494194256",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T20:32:03+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nBorn between May 21 – Jun 20? Then you know: endlessly talkative first, quick always.\n\nKeep this one close.\n\n💫⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18106234454553606",
       "reply_id": null
     }
   ],

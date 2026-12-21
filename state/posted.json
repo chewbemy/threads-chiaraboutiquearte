@@ -1,18 +1,6 @@
 {
-  "counter": 602,
+  "counter": 603,
   "posts": [
-    {
-      "date": "2026-12-04T16:02:13+00:00",
-      "text": "XVII · The Star\n\nPull this card and breathe. Hope, renewal, healing.\n\nSend it to someone who needs the reminder. 💜 🔮",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_star",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "17913068988321129",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T17:31:47+00:00",
       "text": "Gemini · May 21 – Jun 20\n\n💫 Journal prompt for Gemini energy: Which idea have you not been able to stop thinking about? 💜 🌟",
@@ -4790,6 +4778,18 @@
       "community": "witch",
       "thread_id": "18027016628959457",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T19:31:45+00:00",
+      "text": "Made this one into a real necklace 🔮\n\nSeven circles, one centre. The Seed of Life is where the whole pattern begins.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:seed_of_life",
+      "product": "shop_seed_of_life",
+      "community": "witch",
+      "thread_id": "17943275106123355",
+      "reply_id": "17949724005089074"
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 608,
+  "counter": 609,
   "posts": [
-    {
-      "date": "2026-12-04T21:01:57+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\nA water sign ruled by Moon. Protective, intuitive, deeply caring.\n\nKeep this one close.\n\n🌟💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18147724444590536",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T22:02:26+00:00",
       "text": "Aquarius\n\nAncient sailors read Aquarius like a map: the water bearer pouring a river of stars.\n\nSave this for the day you need it.\n\n✨",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18661051672058596",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T22:31:52+00:00",
+      "text": "Virgo · today\n\nYour mind feels sharp and a little busy this Monday, so give it one clear job instead of ten. ✨ Pick a single small task, like clearing your desk or answering that one message, and finish it before noon. A kind word at work could go further than you expect. 💜\n\nWhat's the one thing you're finishing today?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:virgo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18125586745961685",
+      "reply_id": "18225815788346675"
     }
   ],
   "ghosts": [

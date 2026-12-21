@@ -1,18 +1,6 @@
 {
-  "counter": 594,
+  "counter": 595,
   "posts": [
-    {
-      "date": "2026-12-04T12:01:58+00:00",
-      "text": "XIV · Temperance\n\nKeywords: balance, moderation, flow. ✨ 🔮 ⭐",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:temperance",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18128900504011960",
-      "reply_id": "17895441099453725"
-    },
     {
       "date": "2026-12-04T12:31:46+00:00",
       "text": "Taurus · Apr 20 – May 20\n\n💜 Taurus affirmation: “I am allowed to slow down and enjoy what I have built.”\n\nSend it to someone who needs the reminder. 🔮 ⭐",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "meditation",
       "thread_id": "17984097566924402",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T15:31:45+00:00",
+      "text": "Virgo · today\n\nYour mind feels sharp and a little busy today, so let that energy go toward one small thing you've been putting off. ✨ Clear a single drawer or answer one message, and notice how light it feels. At work, a quiet, steady approach will be noticed. 💜\n\nWhat's the one small thing you'll finish today?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18120307715204479",
       "reply_id": null
     }
   ],

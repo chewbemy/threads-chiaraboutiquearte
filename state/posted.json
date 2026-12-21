@@ -1,18 +1,6 @@
 {
-  "counter": 592,
+  "counter": 593,
   "posts": [
-    {
-      "date": "2026-12-03T23:02:01+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\n💫 Born between Sep 23 – Oct 22? Then you know: fair first, a lover of beauty always. ⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17915961519666609",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T23:31:44+00:00",
       "text": "Leo · Jul 23 – Aug 22\n\nTo every Leo: you are radiant and brave of heart. Never let anyone dim that.\n\nWritten in the stars, delivered to you.\n\n🌟✨⭐",
@@ -4790,6 +4778,18 @@
       "community": "witch",
       "thread_id": "18139773595805445",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T14:31:54+00:00",
+      "text": "My zodiac art, now a pendant 🌟\n\nFor the Taurus who loves beautiful, lasting things. The bull, engraved in gold.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_taurus",
+      "product": "shop_zodiac_taurus",
+      "community": "astrology",
+      "thread_id": "18199129633401016",
+      "reply_id": "18139601317670995"
     }
   ],
   "ghosts": [
@@ -4932,6 +4932,11 @@
       "date": "2026-12-20T14:31:59+00:00",
       "text": "What's the last little wish you made — on a candle, a star, an eyelash? 🔮 Did it come true? One line is fine.",
       "thread_id": "17907077814439863"
+    },
+    {
+      "date": "2026-12-21T14:31:40+00:00",
+      "text": "What's one thing you're proud of that nobody really knows about? A small private win is perfect. One line is plenty. 🌟",
+      "thread_id": "18102194534536557"
     }
   ],
   "started": "2026-11-23"

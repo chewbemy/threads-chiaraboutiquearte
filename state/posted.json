@@ -1,18 +1,6 @@
 {
-  "counter": 610,
+  "counter": 611,
   "posts": [
-    {
-      "date": "2026-12-04T22:32:59+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\n⭐ Repeat after me, Sagittarius: “Every horizon I chase brings me closer to myself.” ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17933108628439387",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T23:02:09+00:00",
       "text": "IV · The Emperor\n\nThe Emperor reminds you that stability is allowed.\n\nYour daily dose of stardust.\n\n💜💫",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18122682776329003",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T23:31:36+00:00",
+      "text": "Taurus · today\n\nYour steady energy feels extra grounded today, like a warm blanket on a cold Monday. ✨ Try finishing one small task you've been putting off, then reward yourself with something cozy. A kind word to someone close could go a long way. 💜\n\nWhat's your favorite cozy ritual this week?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18152058400582801",
       "reply_id": null
     }
   ],

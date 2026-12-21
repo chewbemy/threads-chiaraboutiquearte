@@ -1,18 +1,6 @@
 {
-  "counter": 600,
+  "counter": 601,
   "posts": [
-    {
-      "date": "2026-12-04T15:02:38+00:00",
-      "text": "Capricornus\n\nMake a wish on Capricornus, the sea-goat, half mountain climber, half creature of the deep.\n\n✨",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:capricornus",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18136442515682927",
-      "reply_id": "18103350137673942"
-    },
     {
       "date": "2026-12-04T15:31:51+00:00",
       "text": "Leo · Jul 23 – Aug 22\n\nLeo affirmation: “I am allowed to take up space and shine.”\n\nHold onto this energy today. ✨ ⭐ 🌟",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "17904881430610909",
       "reply_id": "18125135452750909"
+    },
+    {
+      "date": "2026-12-21T18:32:09+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nA soft note for Aries: What would you start today if you knew you couldn't fail?\n\nSave this for the day you need it. ✨\n\nIf this one speaks to you, the whole collection is linked in my bio 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18149298058589384",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 593,
+  "counter": 594,
   "posts": [
-    {
-      "date": "2026-12-03T23:31:44+00:00",
-      "text": "Leo · Jul 23 – Aug 22\n\nTo every Leo: you are radiant and brave of heart. Never let anyone dim that.\n\nWritten in the stars, delivered to you.\n\n🌟✨⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17999384286022239",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T12:01:58+00:00",
       "text": "XIV · Temperance\n\nKeywords: balance, moderation, flow. ✨ 🔮 ⭐",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18199129633401016",
       "reply_id": "18139601317670995"
+    },
+    {
+      "date": "2026-12-21T15:02:39+00:00",
+      "text": "Waning Crescent\n\n⭐ Let the Waning Crescent remind you that every phase has a purpose.\n\nIf you like my art, you'll find the rest of it through the link in my bio 💜",
+      "pillar": "visual:moon",
+      "test": true,
+      "format": "video",
+      "subject": "moon:waning_crescent",
+      "product": null,
+      "community": "meditation",
+      "thread_id": "17984097566924402",
+      "reply_id": null
     }
   ],
   "ghosts": [

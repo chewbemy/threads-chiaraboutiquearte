@@ -1,18 +1,6 @@
 {
-  "counter": 634,
+  "counter": 635,
   "posts": [
-    {
-      "date": "2026-12-06T13:01:47+00:00",
-      "text": "Leo · Jul 23 – Aug 22\n\nJournal prompt for Leo energy: When did you last let yourself be truly seen?\n\n💫💜🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17954839332056182",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T13:31:40+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\nThe Sagittarius way of loving: adventurous, free, all in.\n\nA little magic for your feed.\n\n⭐🔮✨",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18228677812341527",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T23:32:29+00:00",
+      "text": "Pentagram\n\nSpirit over the four elements: the Pentagram, in gold and plum.\n\nYour daily dose of stardust. 💜 💫",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:pentagram",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18142239079644465",
       "reply_id": null
     }
   ],

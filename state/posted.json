@@ -1,18 +1,6 @@
 {
-  "counter": 632,
+  "counter": 633,
   "posts": [
-    {
-      "date": "2026-12-06T12:02:17+00:00",
-      "text": "Aquarius\n\nTonight's star story is Aquarius, the water bearer pouring a river of stars. ⭐ 🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:aquarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17995100003860206",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T12:32:20+00:00",
       "text": "Draco\n\nLook up tonight and find Draco, the dragon coiled around the pole, guardian of the golden apples.\n\nBreathe in, read it twice.\n\n💫",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18461973757134859",
       "reply_id": "18112109762363827"
+    },
+    {
+      "date": "2026-12-22T22:32:00+00:00",
+      "text": "Taurus · today\n\nYour calm, steady energy is your gift today — no need to rush anything ✨ Pick one small comfort for this evening: a warm drink, soft music, a favorite show 💜 What's the little thing that always makes your day better? Tell me below ⭐",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18134185564847481",
+      "reply_id": "18166161769507881"
     }
   ],
   "ghosts": [

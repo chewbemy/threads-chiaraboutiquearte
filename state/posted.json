@@ -1,18 +1,6 @@
 {
-  "counter": 613,
+  "counter": 614,
   "posts": [
-    {
-      "date": "2026-12-05T12:31:47+00:00",
-      "text": "Aries · Mar 21 – Apr 19\n\n✨ What the stars gave Aries: a heart that is first to begin and a mind that is bold.\n\nBreathe in, read it twice. 💫 ⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aries",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17970760143239093",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T13:02:12+00:00",
       "text": "Libra\n\nLibra: the scales, the only sign of the zodiac that is an object.\n\nBreathe in, read it twice. 🌟 💜 🔮",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17972846178210621",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T13:02:17+00:00",
+      "text": "Libra · Sep 23 – Oct 22\n\nThe Libra way of loving: graceful, a lover of beauty, all in.\n\nWritten in the stars, delivered to you.\n\n🔮✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:libra",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17917854357487335",
       "reply_id": null
     }
   ],

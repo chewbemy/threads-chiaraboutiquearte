@@ -1,18 +1,6 @@
 {
-  "counter": 625,
+  "counter": 626,
   "posts": [
-    {
-      "date": "2026-12-05T19:31:35+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\nA soft note for Sagittarius: Where would you go tomorrow if nothing held you back?\n\nRead it, then close your eyes for three breaths. 💫 ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18083687420397664",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T20:32:04+00:00",
       "text": "Cassiopeia\n\nCassiopeia: the queen on her throne, a bright W above the northern sky.\n\nLet this one stay with you tonight.\n\n🔮🌟💫",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17920740951474461",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T19:02:20+00:00",
+      "text": "One spin, one card: The Star ✨\n\nAfter the storm, a clear night. Hope is finding its way back to you.\n\nWhat am I quietly hoping for?",
+      "pillar": "tarot",
+      "test": true,
+      "format": "video",
+      "subject": "wheel:star",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17884944189553083",
       "reply_id": null
     }
   ],

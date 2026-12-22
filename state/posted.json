@@ -1,18 +1,6 @@
 {
-  "counter": 620,
+  "counter": 621,
   "posts": [
-    {
-      "date": "2026-12-05T16:31:33+00:00",
-      "text": "XIV · Temperance\n\n🔮 Card of the moment: Temperance. Let it ask you about moderation. 💫 ✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:temperance",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18131359342893107",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T17:02:18+00:00",
       "text": "Perseus\n\nTonight's star story is Perseus, the hero who came back from the impossible.\n\nHold onto this energy today.\n\n🌟✨",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18082787552453634",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T16:32:05+00:00",
+      "text": "VI · The Lovers\n\nPull this card and breathe. Union, choice, alignment.\n\n💜✨",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_lovers",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18381444388246746",
+      "reply_id": "18035262884926998"
     }
   ],
   "ghosts": [

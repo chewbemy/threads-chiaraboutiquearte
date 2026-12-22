@@ -1,18 +1,6 @@
 {
-  "counter": 626,
+  "counter": 627,
   "posts": [
-    {
-      "date": "2026-12-05T20:32:04+00:00",
-      "text": "Cassiopeia\n\nCassiopeia: the queen on her throne, a bright W above the northern sky.\n\nLet this one stay with you tonight.\n\n🔮🌟💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:cassiopeia",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18078573710757792",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T21:01:51+00:00",
       "text": "Pisces · Feb 19 – Mar 20\n\nRepeat after me, Pisces: “My dreams are messages worth listening to.”\n\n💜🌟",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "tarot",
       "thread_id": "17884944189553083",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T19:32:24+00:00",
+      "text": "Pentagram\n\nWhat do you see in the Pentagram: protection, the elements or the self?\n\nLet this one stay with you tonight. 🌟 ⭐",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:pentagram",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18226587319347144",
       "reply_id": null
     }
   ],

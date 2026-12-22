@@ -1,16 +1,6 @@
 {
-  "counter": 617,
+  "counter": 618,
   "posts": [
-    {
-      "date": "2026-12-05T14:31:59+00:00",
-      "text": "Fire, earth, air and water can work as a mirror. No chart needed. ✨\n\nFire acts. Earth builds. Air thinks. Water feels.\n\nThink of the last hard day you had. Which one did you reach for first, and which one did you leave out? Write for five minutes. 🔮",
-      "pillar": "astrology",
-      "format": "prompt",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18133240189879157",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T15:02:10+00:00",
       "text": "Cygnus\n\nLook up tonight and find Cygnus, the swan flying along the Milky Way with open wings.\n\nLet this one stay with you tonight. 💫",
@@ -4790,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18189423025426519",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T15:01:49+00:00",
+      "text": "Pisces · today\n\nYour mood feels soft and dreamy today, so let it lead you gently. Pick one small thing, like tidying your desk or texting a friend you've been thinking about, and do it before noon. 💫 Someone close may appreciate a kind word from you. 💜\n\nWhat's one tiny thing you're looking forward to this week?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17905991214386365",
+      "reply_id": "18128689822730813"
     }
   ],
   "ghosts": [

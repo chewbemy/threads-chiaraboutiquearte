@@ -1,18 +1,6 @@
 {
-  "counter": 614,
+  "counter": 615,
   "posts": [
-    {
-      "date": "2026-12-05T13:02:12+00:00",
-      "text": "Libra\n\nLibra: the scales, the only sign of the zodiac that is an object.\n\nBreathe in, read it twice. 🌟 💜 🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18652268851061482",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T13:31:47+00:00",
       "text": "XXI · The World\n\nToday's card carries three gifts: completion, wholeness and fulfilment.\n\nRead it, then close your eyes for three breaths. 💫 💜",
@@ -4789,6 +4777,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17917854357487335",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T13:32:28+00:00",
+      "text": "Vesica Piscis\n\n💜 Journal prompt with the Vesica Piscis: where in your life are you seeking birth?\n\nKeep this one close. ✨ ⭐",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:vesica_piscis",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18141961027731541",
       "reply_id": null
     }
   ],

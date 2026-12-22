@@ -1,18 +1,6 @@
 {
-  "counter": 627,
+  "counter": 628,
   "posts": [
-    {
-      "date": "2026-12-05T21:01:51+00:00",
-      "text": "Pisces · Feb 19 – Mar 20\n\nRepeat after me, Pisces: “My dreams are messages worth listening to.”\n\n💜🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:pisces",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18078943517784076",
-      "reply_id": "17958546087038872"
-    },
     {
       "date": "2026-12-05T21:31:32+00:00",
       "text": "V · The Hierophant\n\n⭐ Today's card carries three gifts: wisdom, tradition and guidance.\n\nKeep this one close.",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "18226587319347144",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T20:02:17+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nTo every Sagittarius: you are optimistic and always seeking meaning. Never let anyone dim that.\n\nScreenshot it, set it as your wallpaper.\n\n⭐💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18136530617506944",
       "reply_id": null
     }
   ],

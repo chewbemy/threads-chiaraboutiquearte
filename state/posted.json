@@ -1,18 +1,6 @@
 {
-  "counter": 612,
+  "counter": 613,
   "posts": [
-    {
-      "date": "2026-12-05T12:01:56+00:00",
-      "text": "Gemini · May 21 – Jun 20\n\nA air sign ruled by Mercury. Curious, endlessly talkative, playful.\n\nWritten in the stars, delivered to you.\n\n✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:gemini",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17915734794581810",
-      "reply_id": "18204868804383270"
-    },
     {
       "date": "2026-12-05T12:31:47+00:00",
       "text": "Aries · Mar 21 – Apr 19\n\n✨ What the stars gave Aries: a heart that is first to begin and a mind that is bold.\n\nBreathe in, read it twice. 💫 ⭐",
@@ -4790,6 +4778,18 @@
       "community": "tarot",
       "thread_id": "18137314420691426",
       "reply_id": "18102372692538671"
+    },
+    {
+      "date": "2026-12-22T12:32:29+00:00",
+      "text": "Aquarius\n\nLook up tonight and find Aquarius, the water bearer pouring a river of stars.\n\nWritten in the stars, delivered to you. ⭐ 🔮",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17972846178210621",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 615,
+  "counter": 616,
   "posts": [
-    {
-      "date": "2026-12-05T13:31:47+00:00",
-      "text": "XXI · The World\n\nToday's card carries three gifts: completion, wholeness and fulfilment.\n\nRead it, then close your eyes for three breaths. 💫 💜",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_world",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18142830202631444",
-      "reply_id": "17923187934497060"
-    },
     {
       "date": "2026-12-05T14:01:54+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\nJournal prompt for Cancer energy: Who makes you feel at home, and when did you last tell them?\n\nWritten in the stars, delivered to you. 💜 🔮 💫",
@@ -4790,6 +4778,18 @@
       "community": "witch",
       "thread_id": "18141961027731541",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T14:02:30+00:00",
+      "text": "Plum and gold zodiac, now something you can wear 💜\n\nFor the Virgo who notices what everyone else misses. The maiden, engraved in gold.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_virgo",
+      "product": "shop_zodiac_virgo",
+      "community": "astrology",
+      "thread_id": "17899239561434745",
+      "reply_id": "18112532278952488"
     }
   ],
   "ghosts": [

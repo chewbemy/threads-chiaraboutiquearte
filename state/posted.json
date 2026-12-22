@@ -1,18 +1,6 @@
 {
-  "counter": 628,
+  "counter": 629,
   "posts": [
-    {
-      "date": "2026-12-05T21:31:32+00:00",
-      "text": "V · The Hierophant\n\n⭐ Today's card carries three gifts: wisdom, tradition and guidance.\n\nKeep this one close.",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_hierophant",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18350876929280336",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T22:31:59+00:00",
       "text": "Aries\n\n💜 Look up tonight and find Aries, the ram with the golden fleece, first of the old zodiac.\n\nSave this for the day you need it. ⭐ 💫",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18136530617506944",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T20:31:55+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\n💜 A water sign ruled by Moon. Intuitive, tender, protective.\n\nA little magic for your feed.",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18661173502014032",
       "reply_id": null
     }
   ],

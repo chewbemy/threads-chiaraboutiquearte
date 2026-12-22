@@ -1,18 +1,6 @@
 {
-  "counter": 631,
+  "counter": 632,
   "posts": [
-    {
-      "date": "2026-12-05T23:31:32+00:00",
-      "text": "III · The Empress\n\n💫 Journal prompt: where in your life are you ready for abundance? 💜",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_empress",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18087890606529402",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T12:02:17+00:00",
       "text": "Aquarius\n\nTonight's star story is Aquarius, the water bearer pouring a river of stars. ⭐ 🔮",
@@ -4792,6 +4780,18 @@
       "community": "witch",
       "thread_id": "18664647799020309",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T22:02:09+00:00",
+      "text": "A little star sign talisman in plum and gold 🔮\n\nLibra, Sep 23 - Oct 22: the scales, air and Venus. Always looking for balance and beauty.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_libra",
+      "product": "shop_zodiac_libra",
+      "community": "astrology",
+      "thread_id": "18461973757134859",
+      "reply_id": "18112109762363827"
     }
   ],
   "ghosts": [

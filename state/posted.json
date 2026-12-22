@@ -1,18 +1,6 @@
 {
-  "counter": 621,
+  "counter": 622,
   "posts": [
-    {
-      "date": "2026-12-05T17:02:18+00:00",
-      "text": "Perseus\n\nTonight's star story is Perseus, the hero who came back from the impossible.\n\nHold onto this energy today.\n\n🌟✨",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:perseus",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18250323430315059",
-      "reply_id": "18393429979229729"
-    },
     {
       "date": "2026-12-05T17:32:05+00:00",
       "text": "Sagittarius\n\nSome stars have been telling the same story for millennia. Sagittarius: the archer aiming at the heart of the Milky Way.\n\nSend it to someone who needs the reminder. 💜",
@@ -4792,6 +4780,18 @@
       "community": "tarot",
       "thread_id": "18381444388246746",
       "reply_id": "18035262884926998"
+    },
+    {
+      "date": "2026-12-22T17:02:05+00:00",
+      "text": "Scorpio · today\n\nYour energy feels quiet but steady today, like a candle that doesn't need to flicker to be seen. ✨ Try finishing one small task you've been putting off, even just a message you owe someone. A kind word at work or with someone you love will land softly. 💜\n\nWhat's one tiny thing you're glad you did today?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:scorpio",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18107412389425060",
+      "reply_id": null
     }
   ],
   "ghosts": [

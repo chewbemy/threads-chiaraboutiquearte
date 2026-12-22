@@ -1,18 +1,6 @@
 {
-  "counter": 618,
+  "counter": 619,
   "posts": [
-    {
-      "date": "2026-12-05T15:02:10+00:00",
-      "text": "Cygnus\n\nLook up tonight and find Cygnus, the swan flying along the Milky Way with open wings.\n\nLet this one stay with you tonight. 💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:cygnus",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18035205206884738",
-      "reply_id": "18645314608003538"
-    },
     {
       "date": "2026-12-05T15:31:38+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\nVirgo affirmation: “Done with care is better than done perfectly.”\n\nSend it to someone who needs the reminder.\n\n✨💫",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "17905991214386365",
       "reply_id": "18128689822730813"
+    },
+    {
+      "date": "2026-12-22T15:32:38+00:00",
+      "text": "Hexagram\n\n💜 Save this Hexagram for the days you need union.\n\nYour daily dose of stardust. ✨\n\nIf this one speaks to you, the whole collection is linked in my bio 💫",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:hexagram",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "17893915476474774",
+      "reply_id": null
     }
   ],
   "ghosts": [

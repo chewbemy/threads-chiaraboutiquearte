@@ -1,18 +1,6 @@
 {
-  "counter": 622,
+  "counter": 623,
   "posts": [
-    {
-      "date": "2026-12-05T17:32:05+00:00",
-      "text": "Sagittarius\n\nSome stars have been telling the same story for millennia. Sagittarius: the archer aiming at the heart of the Milky Way.\n\nSend it to someone who needs the reminder. 💜",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18135452432501566",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T18:31:43+00:00",
       "text": "I · The Magician\n\n✨ The Magician reminds you that manifestation is allowed.\n\nSave this for the day you need it. ⭐ 🔮",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18107412389425060",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T17:32:49+00:00",
+      "text": "Fruit of Life\n\nThirteen circles of harmony: the Fruit of Life, in gold and plum.\n\nLet this one stay with you tonight.\n\n🌟⭐",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:fruit_of_life",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18159498316539188",
       "reply_id": null
     }
   ],

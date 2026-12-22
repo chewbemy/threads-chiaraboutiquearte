@@ -1,18 +1,6 @@
 {
-  "counter": 623,
+  "counter": 624,
   "posts": [
-    {
-      "date": "2026-12-05T18:31:43+00:00",
-      "text": "I · The Magician\n\n✨ The Magician reminds you that manifestation is allowed.\n\nSave this for the day you need it. ⭐ 🔮",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_magician",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18421980343085308",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T19:01:43+00:00",
       "text": "XIII · Death\n\n🌟 When Death appears, it rarely whispers. It speaks of endings and release.\n\nWritten in the stars, delivered to you. ⭐",
@@ -4792,6 +4780,18 @@
       "community": "witch",
       "thread_id": "18159498316539188",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T18:02:04+00:00",
+      "text": "This symbol, as a necklace 💫\n\nThe hexagram, the Seal of Solomon: as above, so below, drawn in a single star.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:seal_of_solomon",
+      "product": "shop_seal_of_solomon",
+      "community": "spiritual",
+      "thread_id": "18124741189994407",
+      "reply_id": "17961210315291079"
     }
   ],
   "ghosts": [

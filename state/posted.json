@@ -1,18 +1,6 @@
 {
-  "counter": 611,
+  "counter": 612,
   "posts": [
-    {
-      "date": "2026-12-04T23:02:09+00:00",
-      "text": "IV · The Emperor\n\nThe Emperor reminds you that stability is allowed.\n\nYour daily dose of stardust.\n\n💜💫",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_emperor",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18502978717111692",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T12:01:56+00:00",
       "text": "Gemini · May 21 – Jun 20\n\nA air sign ruled by Mercury. Curious, endlessly talkative, playful.\n\nWritten in the stars, delivered to you.\n\n✨",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "18152058400582801",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T12:02:14+00:00",
+      "text": "XV · The Devil\n\nKeywords: attachment, shadow, liberation.\n\nSave this for the day you need it.\n\n💫",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:the_devil",
+      "product": "tarot_deck",
+      "community": "tarot",
+      "thread_id": "18137314420691426",
+      "reply_id": "18102372692538671"
     }
   ],
   "ghosts": [

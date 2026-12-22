@@ -1,18 +1,6 @@
 {
-  "counter": 616,
+  "counter": 617,
   "posts": [
-    {
-      "date": "2026-12-05T14:01:54+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\nJournal prompt for Cancer energy: Who makes you feel at home, and when did you last tell them?\n\nWritten in the stars, delivered to you. 💜 🔮 💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18653085487015952",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T14:31:59+00:00",
       "text": "Fire, earth, air and water can work as a mirror. No chart needed. ✨\n\nFire acts. Earth builds. Air thinks. Water feels.\n\nThink of the last hard day you had. Which one did you reach for first, and which one did you leave out? Write for five minutes. 🔮",
@@ -4790,6 +4778,18 @@
       "community": "astrology",
       "thread_id": "17899239561434745",
       "reply_id": "18112532278952488"
+    },
+    {
+      "date": "2026-12-22T14:32:18+00:00",
+      "text": "Gemini · today\n\nYour mind is buzzing with ideas this Tuesday, and that's a gift if you give it one clear direction. ✨ Pick a single task to finish before noon, then let yourself wander a little afterward. A kind message to someone you've been thinking about could brighten both your days. 💜\n\nWhat's one thing you're excited to wrap up before the year ends?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18189423025426519",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4937,6 +4937,11 @@
       "date": "2026-12-21T14:31:40+00:00",
       "text": "What's one thing you're proud of that nobody really knows about? A small private win is perfect. One line is plenty. 🌟",
       "thread_id": "18102194534536557"
+    },
+    {
+      "date": "2026-12-22T14:32:05+00:00",
+      "text": "What's something you used to be afraid of that now feels a little easier? Even a tiny shift counts. One line is plenty. 💫",
+      "thread_id": "18137178613690233"
     }
   ],
   "started": "2026-11-23"

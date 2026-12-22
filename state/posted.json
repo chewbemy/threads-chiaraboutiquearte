@@ -1,18 +1,6 @@
 {
-  "counter": 630,
+  "counter": 631,
   "posts": [
-    {
-      "date": "2026-12-05T23:01:50+00:00",
-      "text": "XVII · The Star\n\n💜 Affirmation from The Star: “I welcome hope into my life.”\n\nKeep this one close.",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_star",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18031866077864495",
-      "reply_id": "18139672735746234"
-    },
     {
       "date": "2026-12-05T23:31:32+00:00",
       "text": "III · The Empress\n\n💫 Journal prompt: where in your life are you ready for abundance? 💜",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "17957349657348169",
       "reply_id": "18130867723920466"
+    },
+    {
+      "date": "2026-12-22T21:32:34+00:00",
+      "text": "Fruit of Life\n\nWhat do you see in the Fruit of Life: harmony, abundance or wholeness?\n\nWritten in the stars, delivered to you. 💫 🔮 ✨",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:fruit_of_life",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18664647799020309",
+      "reply_id": null
     }
   ],
   "ghosts": [

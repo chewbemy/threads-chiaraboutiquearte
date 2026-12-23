@@ -1,18 +1,6 @@
 {
-  "counter": 643,
+  "counter": 644,
   "posts": [
-    {
-      "date": "2026-12-06T18:01:49+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\nBorn between Nov 22 – Dec 21? Then you know: always seeking meaning first, free always.\n\nA little magic for your feed. ⭐ 🌟 💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17917886784519263",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T18:31:35+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\n🔮 A earth sign ruled by Mercury. Thoughtful, devoted, precise. 🌟 ✨",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "18658203970014550",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T16:02:44+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nThe Aquarius way of loving: independent, visionary, all in.\n\nLet this one stay with you tonight.\n\n✨💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18160859470538243",
       "reply_id": null
     }
   ],

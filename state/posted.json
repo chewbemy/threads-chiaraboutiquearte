@@ -1,18 +1,6 @@
 {
-  "counter": 657,
+  "counter": 658,
   "posts": [
-    {
-      "date": "2026-12-07T14:02:01+00:00",
-      "text": "Capricorn · Dec 22 – Jan 19\n\nA earth sign ruled by Saturn. Ambitious, patient, grounded.\n\nKeep this one close. 🔮 💫 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:capricorn",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18123145435787921",
-      "reply_id": "18113024954294682"
-    },
     {
       "date": "2026-12-07T14:32:02+00:00",
       "text": "We read our sign to find what fits.\n\nTry the opposite. Find the one line that doesn't sound like you, and write about it for five minutes. Did you outgrow it? Or did you hide it?\n\nA mirror teaches more when it surprises you. 🔮💜",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18117788960271608",
       "reply_id": "18135541867861955"
+    },
+    {
+      "date": "2026-12-23T23:02:46+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nIf you are a Capricorn, this one is yours. Save it for your season.\n\nSave this for the day you need it.\n\n💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18116602154216973",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 653,
+  "counter": 654,
   "posts": [
-    {
-      "date": "2026-12-07T12:02:06+00:00",
-      "text": "VIII · Strength\n\nStrength reminds you that patience is allowed.\n\nWritten in the stars, delivered to you.\n\n🌟🔮",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:strength",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18121398070792573",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T12:31:46+00:00",
       "text": "XXI · The World\n\nPull this card and breathe. Completion, wholeness, fulfilment.\n\n⭐🌟",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "17918863353563297",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T21:02:36+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nTaurus in three words: patient, steady, loyal.\n\n⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18362788900216103",
+      "reply_id": "18125114726075637"
     }
   ],
   "ghosts": [

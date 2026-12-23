@@ -1,16 +1,6 @@
 {
-  "counter": 658,
+  "counter": 659,
   "posts": [
-    {
-      "date": "2026-12-07T14:32:02+00:00",
-      "text": "We read our sign to find what fits.\n\nTry the opposite. Find the one line that doesn't sound like you, and write about it for five minutes. Did you outgrow it? Or did you hide it?\n\nA mirror teaches more when it surprises you. 🔮💜",
-      "pillar": "astrology",
-      "format": "reframe",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18511057753100480",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T15:01:56+00:00",
       "text": "XV · The Devil\n\nToday's card carries three gifts: attachment, shadow and liberation.\n\nPause here for a moment.\n\n⭐",
@@ -4791,6 +4781,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18116602154216973",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T23:32:45+00:00",
+      "text": "Vesica Piscis\n\n✨ What do you see in the Vesica Piscis: birth, union or the sacred threshold? 💜 💫",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:vesica_piscis",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18107192057387543",
       "reply_id": null
     }
   ],

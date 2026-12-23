@@ -1,18 +1,6 @@
 {
-  "counter": 640,
+  "counter": 641,
   "posts": [
-    {
-      "date": "2026-12-06T16:02:12+00:00",
-      "text": "Ursa Minor\n\n💫 Look up tonight and find Ursa Minor, the little bear holding Polaris, the star that does not move.\n\nSend it to someone who needs the reminder. 💜 ⭐",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:ursa_minor",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18120318860113751",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T16:32:07+00:00",
       "text": "Corona Borealis\n\n💫 Tonight's star story is Corona Borealis, the crown of Ariadne, a small half circle of stars.\n\nWritten in the stars, delivered to you. 💜",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18186499651439409",
       "reply_id": "18114951368192122"
+    },
+    {
+      "date": "2026-12-23T14:32:30+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nCapricorn season is a reminder to be grounded, even for a day.\n\nScreenshot it, set it as your wallpaper.\n\n⭐💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18110921141365898",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4944,6 +4944,11 @@
       "date": "2026-12-22T14:32:05+00:00",
       "text": "What's something you used to be afraid of that now feels a little easier? Even a tiny shift counts. One line is plenty. 💫",
       "thread_id": "18137178613690233"
+    },
+    {
+      "date": "2026-12-23T14:31:53+00:00",
+      "text": "✨ What's a tiny thing that makes you feel lucky? A green light, a found coin, a seat by the window. One line is plenty. 💫",
+      "thread_id": "18125395390975408"
     }
   ],
   "started": "2026-11-23"

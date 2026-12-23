@@ -1,18 +1,6 @@
 {
-  "counter": 637,
+  "counter": 638,
   "posts": [
-    {
-      "date": "2026-12-06T14:31:48+00:00",
-      "text": "Capricorn · Dec 22 – Jan 19\n\n🔮 Capricorn season is a reminder to be patient, even for a day. ⭐ 💜",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:capricorn",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18116137598590597",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T15:01:54+00:00",
       "text": "Pisces · Feb 19 – Mar 20\n\nPisces in three words: empathic, dreamy, guided by intuition. 💜 💫 ✨",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18239102329329144",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T13:02:29+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nJournal prompt for Gemini energy: Which idea have you not been able to stop thinking about?\n\nYour daily dose of stardust.\n\n💫✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18133512949849868",
       "reply_id": null
     }
   ],

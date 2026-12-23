@@ -1,18 +1,6 @@
 {
-  "counter": 652,
+  "counter": 653,
   "posts": [
-    {
-      "date": "2026-12-06T23:32:07+00:00",
-      "text": "Cygnus\n\n💫 Some stars have been telling the same story for millennia. Cygnus: the swan flying along the Milky Way with open wings.\n\nKeep this one close.",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:cygnus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18136970035746289",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T12:02:06+00:00",
       "text": "VIII · Strength\n\nStrength reminds you that patience is allowed.\n\nWritten in the stars, delivered to you.\n\n🌟🔮",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17958622125339433",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T20:32:39+00:00",
+      "text": "Leo\n\nLeo: the lion, his mane traced by a sickle of stars.\n\nLet this one stay with you tonight. ✨\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17918863353563297",
       "reply_id": null
     }
   ],

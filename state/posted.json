@@ -1,18 +1,6 @@
 {
-  "counter": 648,
+  "counter": 649,
   "posts": [
-    {
-      "date": "2026-12-06T21:01:54+00:00",
-      "text": "Aquarius · Jan 20 – Feb 18\n\nAquarius in three words: independent, ahead of their time, visionary. ✨ 💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aquarius",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18082591130419936",
-      "reply_id": "18131908225860088"
-    },
     {
       "date": "2026-12-06T21:31:34+00:00",
       "text": "XVIII · The Moon\n\n💫 Sit with The Moon for a minute. What does dreams mean for you right now?\n\nPause here for a moment. 🌟",
@@ -4792,6 +4780,18 @@
       "community": "spiritual",
       "thread_id": "17903669919654896",
       "reply_id": "18084300689387770"
+    },
+    {
+      "date": "2026-12-23T18:32:12+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\n💜 To every Virgo: you are precise and quietly wise. Never let anyone dim that.\n\nSave this for the day you need it. 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18674094811022671",
+      "reply_id": null
     }
   ],
   "ghosts": [

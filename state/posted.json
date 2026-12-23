@@ -1,18 +1,6 @@
 {
-  "counter": 649,
+  "counter": 650,
   "posts": [
-    {
-      "date": "2026-12-06T21:31:34+00:00",
-      "text": "XVIII · The Moon\n\n💫 Sit with The Moon for a minute. What does dreams mean for you right now?\n\nPause here for a moment. 🌟",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_moon",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "17942181342124024",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T22:02:09+00:00",
       "text": "Pegasus\n\nSome stars have been telling the same story for millennia. Pegasus: the winged horse, its great square marking autumn nights.\n\nA little magic for your feed.\n\n🌟⭐",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18674094811022671",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T19:02:25+00:00",
+      "text": "The wheel stopped on The Hermit 🔮\n\nStep back from the noise. Your lamp shows the next few steps, and that is enough.\n\nWhat would I hear if I turned everything else down?",
+      "pillar": "tarot",
+      "test": true,
+      "format": "video",
+      "subject": "wheel:hermit",
+      "product": "moon_tarot_wheel",
+      "community": "spiritual",
+      "thread_id": "17996183109118733",
+      "reply_id": "18141891265632254"
     }
   ],
   "ghosts": [

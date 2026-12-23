@@ -1,18 +1,6 @@
 {
-  "counter": 650,
+  "counter": 651,
   "posts": [
-    {
-      "date": "2026-12-06T22:02:09+00:00",
-      "text": "Pegasus\n\nSome stars have been telling the same story for millennia. Pegasus: the winged horse, its great square marking autumn nights.\n\nA little magic for your feed.\n\n🌟⭐",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:pegasus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17979886569153459",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T22:33:26+00:00",
       "text": "Pisces\n\nPisces: the two fishes tied together by a golden cord.\n\nA little magic for your feed. 🌟 💜",
@@ -4792,6 +4780,18 @@
       "community": "spiritual",
       "thread_id": "17996183109118733",
       "reply_id": "18141891265632254"
+    },
+    {
+      "date": "2026-12-23T19:32:35+00:00",
+      "text": "Seed of Life\n\nSacred geometry: the Seed of Life, a symbol of creation and beginnings.\n\nPause here for a moment.\n\n💜✨",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:seed_of_life",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "17952590163380270",
+      "reply_id": null
     }
   ],
   "ghosts": [

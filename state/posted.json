@@ -1,18 +1,6 @@
 {
-  "counter": 635,
+  "counter": 636,
   "posts": [
-    {
-      "date": "2026-12-06T13:31:40+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\nThe Sagittarius way of loving: adventurous, free, all in.\n\nA little magic for your feed.\n\n⭐🔮✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18161226805577970",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T14:01:40+00:00",
       "text": "Taurus · Apr 20 – May 20\n\nTaurus in three words: sensual, steady, patient.\n\nLet this one stay with you tonight. 💫 ⭐",
@@ -4792,6 +4780,18 @@
       "community": "spiritual",
       "thread_id": "18142239079644465",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T12:01:58+00:00",
+      "text": "Gemini · today\n\nYour mind is buzzing with ideas this Wednesday, and that spark is a gift ✨ Pick just one small thing to finish before the holiday rush, like that message you keep meaning to send. A warm word to someone you care about could land beautifully today 💜\n\nWhat's one thing you're looking forward to this week?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:gemini",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18362167888249533",
+      "reply_id": "18480344542140540"
     }
   ],
   "ghosts": [

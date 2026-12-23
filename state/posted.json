@@ -1,18 +1,6 @@
 {
-  "counter": 646,
+  "counter": 647,
   "posts": [
-    {
-      "date": "2026-12-06T19:31:42+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\nDear Cancer, your water nature is not too much. It is exactly enough.\n\n✨🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18123552539068097",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T20:31:37+00:00",
       "text": "XII · The Hanged Man\n\nYour sign to stop waiting: The Hanged Man, the card of surrender.\n\nHold onto this energy today.\n\n💫🌟",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18007257203813916",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T17:32:43+00:00",
+      "text": "Golden Spiral\n\nBreathe in, follow the lines. The Golden Spiral is a meditation on growth.\n\nKeep this one close.\n\n💜✨",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:golden_spiral",
+      "product": null,
+      "community": "witch",
+      "thread_id": "17918923377591599",
       "reply_id": null
     }
   ],

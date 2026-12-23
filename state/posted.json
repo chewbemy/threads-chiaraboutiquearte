@@ -1,18 +1,6 @@
 {
-  "counter": 641,
+  "counter": 642,
   "posts": [
-    {
-      "date": "2026-12-06T16:32:07+00:00",
-      "text": "Corona Borealis\n\n💫 Tonight's star story is Corona Borealis, the crown of Ariadne, a small half circle of stars.\n\nWritten in the stars, delivered to you. 💜",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:corona_borealis",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18022670438973873",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T17:01:49+00:00",
       "text": "XVI · The Tower\n\nKeywords: sudden change, revelation, awakening.\n\n⭐💜",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18110921141365898",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T15:02:00+00:00",
+      "text": "Libra · today\n\nYour energy feels soft and steady today, like a candle that doesn't need to flicker to glow ✨ Tidy one small corner of your space, even just your desk or bag, and notice how your mind settles. A kind message to someone you've been thinking about could open a warm door 💜\n\nWho's getting your message first?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:libra",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18111879053641496",
+      "reply_id": "18142925269716454"
     }
   ],
   "ghosts": [

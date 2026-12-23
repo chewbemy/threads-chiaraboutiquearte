@@ -1,18 +1,6 @@
 {
-  "counter": 638,
+  "counter": 639,
   "posts": [
-    {
-      "date": "2026-12-06T15:01:54+00:00",
-      "text": "Pisces · Feb 19 – Mar 20\n\nPisces in three words: empathic, dreamy, guided by intuition. 💜 💫 ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:pisces",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18122931052966217",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T15:31:34+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\nLibra affirmation: “I choose peace that does not cost me my voice.”\n\nLet this one stay with you tonight.\n\n💫⭐",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18133512949849868",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T13:32:50+00:00",
+      "text": "Metatron's Cube\n\n💜 Save this Metatron's Cube for the days you need balance.\n\nRead it, then close your eyes for three breaths. 💫 ✨",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:metatrons_cube",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18000350538100810",
       "reply_id": null
     }
   ],

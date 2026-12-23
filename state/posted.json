@@ -1,18 +1,6 @@
 {
-  "counter": 645,
+  "counter": 646,
   "posts": [
-    {
-      "date": "2026-12-06T19:01:56+00:00",
-      "text": "XIX · The Sun\n\nKeywords: joy, success, vitality. 🌟",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_sun",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18399765868224476",
-      "reply_id": "18193445248410121"
-    },
     {
       "date": "2026-12-06T19:31:42+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\nDear Cancer, your water nature is not too much. It is exactly enough.\n\n✨🌟",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18123992803768102",
       "reply_id": "18120253547168534"
+    },
+    {
+      "date": "2026-12-23T17:02:49+00:00",
+      "text": "Scorpio · Oct 23 – Nov 21\n\nDear Scorpio, your water nature is not too much. It is exactly enough.\n\nWritten in the stars, delivered to you. ✨ 💜\n\nMore art like this in my little shop, the link is in my bio 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:scorpio",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18007257203813916",
+      "reply_id": null
     }
   ],
   "ghosts": [

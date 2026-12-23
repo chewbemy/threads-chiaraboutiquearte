@@ -1,18 +1,6 @@
 {
-  "counter": 642,
+  "counter": 643,
   "posts": [
-    {
-      "date": "2026-12-06T17:01:49+00:00",
-      "text": "XVI · The Tower\n\nKeywords: sudden change, revelation, awakening.\n\n⭐💜",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_tower",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18117732563150730",
-      "reply_id": "17898059253439962"
-    },
     {
       "date": "2026-12-06T18:01:49+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\nBorn between Nov 22 – Dec 21? Then you know: always seeking meaning first, free always.\n\nA little magic for your feed. ⭐ 🌟 💫",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18111879053641496",
       "reply_id": "18142925269716454"
+    },
+    {
+      "date": "2026-12-23T15:33:54+00:00",
+      "text": "Pentagram\n\n🔮 Trace the Pentagram with your eyes and let your mind go quiet. Protection, the elements, the self.",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:pentagram",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18658203970014550",
+      "reply_id": null
     }
   ],
   "ghosts": [

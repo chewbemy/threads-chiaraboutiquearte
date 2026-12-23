@@ -1,18 +1,6 @@
 {
-  "counter": 651,
+  "counter": 652,
   "posts": [
-    {
-      "date": "2026-12-06T22:33:26+00:00",
-      "text": "Pisces\n\nPisces: the two fishes tied together by a golden cord.\n\nA little magic for your feed. 🌟 💜",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:pisces",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17912176683330163",
-      "reply_id": "18127109980919019"
-    },
     {
       "date": "2026-12-06T23:32:07+00:00",
       "text": "Cygnus\n\n💫 Some stars have been telling the same story for millennia. Cygnus: the swan flying along the Milky Way with open wings.\n\nKeep this one close.",
@@ -4791,6 +4779,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "17952590163380270",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T20:02:57+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\n🔮 Dear Leo, your fire nature is not too much. It is exactly enough.\n\nHold onto this energy today. ✨\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17958622125339433",
       "reply_id": null
     }
   ],

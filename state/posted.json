@@ -1,18 +1,6 @@
 {
-  "counter": 655,
+  "counter": 656,
   "posts": [
-    {
-      "date": "2026-12-07T13:01:55+00:00",
-      "text": "II · The High Priestess\n\nIf this card found you today, read it as a sign of intuition. 💫 ⭐ 🌟",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_high_priestess",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18083376470725057",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T13:31:40+00:00",
       "text": "Scorpio · Oct 23 – Nov 21\n\nScorpio in three words: intense, unafraid of the deep, magnetic.\n\nHold onto this energy today. ✨ 🌟",
@@ -4792,6 +4780,18 @@
       "community": "witch",
       "thread_id": "18121423772030216",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T22:01:54+00:00",
+      "text": "Which sign are you? ⭐\n\nFor the Cancer who turns any place into home. The crab, engraved in gold.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_cancer",
+      "product": "shop_zodiac_cancer",
+      "community": "astrology",
+      "thread_id": "18118946411157592",
+      "reply_id": "18170744635495475"
     }
   ],
   "ghosts": [

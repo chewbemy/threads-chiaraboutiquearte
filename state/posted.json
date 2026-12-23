@@ -1,18 +1,6 @@
 {
-  "counter": 636,
+  "counter": 637,
   "posts": [
-    {
-      "date": "2026-12-06T14:01:40+00:00",
-      "text": "Taurus · Apr 20 – May 20\n\nTaurus in three words: sensual, steady, patient.\n\nLet this one stay with you tonight. 💫 ⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:taurus",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18351732868253012",
-      "reply_id": "17915520189663642"
-    },
     {
       "date": "2026-12-06T14:31:48+00:00",
       "text": "Capricorn · Dec 22 – Jan 19\n\n🔮 Capricorn season is a reminder to be patient, even for a day. ⭐ 💜",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18362167888249533",
       "reply_id": "18480344542140540"
+    },
+    {
+      "date": "2026-12-23T12:31:47+00:00",
+      "text": "Pisces · today\n\nYour mood feels soft and dreamy today, and that's a gift, not a distraction ✨ Pick one small thing to finish before the holiday rush, like a message you've been meaning to send or a drawer you've been avoiding. A kind word to someone you care about will land beautifully. 💜\n\nWhat's one small thing you're wrapping up today?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18239102329329144",
+      "reply_id": null
     }
   ],
   "ghosts": [

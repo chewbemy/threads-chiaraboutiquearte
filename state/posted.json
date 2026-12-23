@@ -1,18 +1,6 @@
 {
-  "counter": 644,
+  "counter": 645,
   "posts": [
-    {
-      "date": "2026-12-06T18:31:35+00:00",
-      "text": "Virgo · Aug 23 – Sep 22\n\n🔮 A earth sign ruled by Mercury. Thoughtful, devoted, precise. 🌟 ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:virgo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17950530360383555",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T19:01:56+00:00",
       "text": "XIX · The Sun\n\nKeywords: joy, success, vitality. 🌟",
@@ -4792,6 +4780,18 @@
       "community": "astrology",
       "thread_id": "18160859470538243",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T16:32:10+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nA soft note for Taurus: What small comfort makes you feel truly safe?\n\nSave this for the day you need it.\n\n✨🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18123992803768102",
+      "reply_id": "18120253547168534"
     }
   ],
   "ghosts": [

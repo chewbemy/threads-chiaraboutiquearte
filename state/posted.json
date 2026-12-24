@@ -1,18 +1,6 @@
 {
-  "counter": 681,
+  "counter": 682,
   "posts": [
-    {
-      "date": "2026-12-08T14:31:56+00:00",
-      "text": "VIII · Strength\n\nPull this card and breathe. Courage, patience, soft power.\n\nYour daily dose of stardust. 🔮 ⭐",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:strength",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18346626415258205",
-      "reply_id": "18121303622026387"
-    },
     {
       "date": "2026-12-08T15:01:56+00:00",
       "text": "Capricorn · Dec 22 – Jan 19\n\nCapricorn energy: ambitious, grounded and patient.\n\nYour daily dose of stardust.\n\n✨🌟",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18134011759874274",
       "reply_id": "17922170409508245"
+    },
+    {
+      "date": "2026-12-24T23:02:21+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nCapricorn in three words: ambitious, patient, built to last.\n\nScreenshot it, set it as your wallpaper. 🔮 💜 ⭐\n\nMore art like this in my little shop, the link is in my bio",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18113186585198320",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 671,
+  "counter": 672,
   "posts": [
-    {
-      "date": "2026-12-07T21:31:52+00:00",
-      "text": "XX · Judgement\n\n🔮 Pull this card and breathe. Rebirth, calling, reckoning.\n\nHold onto this energy today. 🌟",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:judgement",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "17918481522517129",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T22:02:18+00:00",
       "text": "Draco\n\n💜 Some stars have been telling the same story for millennia. Draco: the dragon coiled around the pole, guardian of the golden apples.\n\nSend it to someone who needs the reminder. ⭐",
@@ -4795,6 +4783,18 @@
       "community": "witch",
       "thread_id": "17959106445346419",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T18:02:31+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nAquarius season is a reminder to be original, even for a day.\n\nKeep this one close. ✨ ⭐ 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18090128012720417",
+      "reply_id": "17921195100489791"
     }
   ],
   "ghosts": [

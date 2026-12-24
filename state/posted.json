@@ -1,18 +1,6 @@
 {
-  "counter": 663,
+  "counter": 664,
   "posts": [
-    {
-      "date": "2026-12-07T17:31:43+00:00",
-      "text": "Leo · Jul 23 – Aug 22\n\n💜 To every Leo: you are generous and brave of heart. Never let anyone dim that.\n\nBreathe in, read it twice. 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:leo",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17918472504482509",
-      "reply_id": "18120775651820436"
-    },
     {
       "date": "2026-12-07T18:01:49+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\nThe Virgo way of loving: quietly wise, devoted, all in.\n\nRead it, then close your eyes for three breaths.\n\n✨💜🌟",
@@ -4796,6 +4784,18 @@
       "community": "sacred_geometry",
       "thread_id": "18112624250574627",
       "reply_id": "18395384470230274"
+    },
+    {
+      "date": "2026-12-24T14:01:56+00:00",
+      "text": "Sagittarius · today\n\nYour energy feels bright and a little restless today, like you're ready for the holiday to start. ✨ Take ten quiet minutes before the evening gets busy, with a warm drink and no phone. Someone close may appreciate a simple, honest thank-you from you. 💜\n\nWho are you thinking of tonight? 🌟",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17972931195217157",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 665,
+  "counter": 666,
   "posts": [
-    {
-      "date": "2026-12-07T18:31:38+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\nCancer in three words: tender, protective, intuitive.\n\nYour daily dose of stardust. ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18138002917798145",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T19:02:23+00:00",
       "text": "Taurus\n\nTonight's star story is Taurus, the bull who carries the Pleiades on his shoulder.\n\nLet this one stay with you tonight. 💫 💜",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18083162054740211",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T15:02:19+00:00",
+      "text": "Virgo · today\n\nIt's Christmas Eve, and your mind may be running through every little detail. ✨ Pick one thing that can stay imperfect today, and let it be good enough. Your warmth is what people will remember, not the tidy list. 💜\n\nWhat's one thing you're letting go of tonight?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:virgo",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18355428691250125",
+      "reply_id": "18150006598608504"
     }
   ],
   "ghosts": [

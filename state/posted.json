@@ -1,18 +1,6 @@
 {
-  "counter": 667,
+  "counter": 668,
   "posts": [
-    {
-      "date": "2026-12-07T19:34:10+00:00",
-      "text": "IX · The Hermit\n\nCard of the moment: The Hermit. Let it ask you about reflection.\n\nBreathe in, read it twice.\n\n🔮",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_hermit",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18004083192046238",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T20:01:53+00:00",
       "text": "Scorpio · Oct 23 – Nov 21\n\nIf you are a Scorpio, this one is yours. Save it for your season.\n\nSend it to someone who needs the reminder. 💜 ⭐",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17878714497602170",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T16:02:53+00:00",
+      "text": "Seed of Life\n\nJournal prompt with the Seed of Life: where in your life are you seeking creation?\n\nScreenshot it, set it as your wallpaper. ✨ 🔮",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:seed_of_life",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "17940567594422774",
       "reply_id": null
     }
   ],

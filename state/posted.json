@@ -1,18 +1,6 @@
 {
-  "counter": 672,
+  "counter": 673,
   "posts": [
-    {
-      "date": "2026-12-07T22:02:18+00:00",
-      "text": "Draco\n\n💜 Some stars have been telling the same story for millennia. Draco: the dragon coiled around the pole, guardian of the golden apples.\n\nSend it to someone who needs the reminder. ⭐",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:draco",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18646422955048212",
-      "reply_id": "17923336398531373"
-    },
     {
       "date": "2026-12-07T22:32:11+00:00",
       "text": "Ursa Major\n\nMake a wish on Ursa Major, the great bear that has guided travellers home for thousands of years. 💫 ⭐",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18090128012720417",
       "reply_id": "17921195100489791"
+    },
+    {
+      "date": "2026-12-24T18:32:32+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\n✨ Repeat after me, Gemini: “My curiosity is a compass, not a distraction.”\n\nRead it, then close your eyes for three breaths. 💫 ⭐\n\nIf this one speaks to you, the whole collection is linked in my bio",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17953157859070952",
+      "reply_id": null
     }
   ],
   "ghosts": [

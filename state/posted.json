@@ -1,18 +1,6 @@
 {
-  "counter": 666,
+  "counter": 667,
   "posts": [
-    {
-      "date": "2026-12-07T19:02:23+00:00",
-      "text": "Taurus\n\nTonight's star story is Taurus, the bull who carries the Pleiades on his shoulder.\n\nLet this one stay with you tonight. 💫 💜",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:taurus",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17925137982463689",
-      "reply_id": "18113557568220213"
-    },
     {
       "date": "2026-12-07T19:34:10+00:00",
       "text": "IX · The Hermit\n\nCard of the moment: The Hermit. Let it ask you about reflection.\n\nBreathe in, read it twice.\n\n🔮",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18355428691250125",
       "reply_id": "18150006598608504"
+    },
+    {
+      "date": "2026-12-24T15:32:44+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nBorn between Feb 19 – Mar 20? Then you know: guided by intuition first, dreamy always.\n\nBreathe in, read it twice. 💜\n\nIf you like my art, you'll find the rest of it through the link in my bio 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17878714497602170",
+      "reply_id": null
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 680,
+  "counter": 681,
   "posts": [
-    {
-      "date": "2026-12-08T14:01:55+00:00",
-      "text": "X · Wheel Of Fortune\n\nAffirmation from Wheel Of Fortune: “I welcome cycles into my life.”\n\nRead it, then close your eyes for three breaths.\n\n✨⭐",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:wheel_of_fortune",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "17970369680981453",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T14:31:56+00:00",
       "text": "VIII · Strength\n\nPull this card and breathe. Courage, patience, soft power.\n\nYour daily dose of stardust. 🔮 ⭐",
@@ -4795,6 +4783,18 @@
       "community": "witch",
       "thread_id": "17918980044484876",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T22:32:03+00:00",
+      "text": "My zodiac art, now a pendant 🔮\n\nLeo, Jul 23 - Aug 22: the lion, fire and the Sun. Warm, proud, born to shine.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_leo",
+      "product": "shop_zodiac_leo",
+      "community": "astrology",
+      "thread_id": "18134011759874274",
+      "reply_id": "17922170409508245"
     }
   ],
   "ghosts": [

@@ -1,18 +1,6 @@
 {
-  "counter": 669,
+  "counter": 670,
   "posts": [
-    {
-      "date": "2026-12-07T20:31:38+00:00",
-      "text": "III · The Empress\n\nWhen The Empress appears, it rarely whispers. It speaks of abundance and creativity.\n\nKeep this one close.\n\n⭐",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_empress",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18360765961168380",
-      "reply_id": "17974366779206576"
-    },
     {
       "date": "2026-12-07T21:02:28+00:00",
       "text": "Virgo\n\nTonight's star story is Virgo, the maiden holding Spica, the ear of wheat.\n\nPause here for a moment. 💜 💫 🔮",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18443379409148390",
       "reply_id": "18672701737055395"
+    },
+    {
+      "date": "2026-12-24T17:02:13+00:00",
+      "text": "Gemini · today\n\nYour mind is buzzing with Christmas Eve energy, and that curiosity is a gift. ✨ Pick one small thing to finish before tonight, like wrapping a present or sending a message you've been putting off. Someone close may love a few unhurried minutes of your full attention. 💜\n\nWhat's one thing that would make today feel complete for you?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18141913522638614",
+      "reply_id": null
     }
   ],
   "ghosts": [

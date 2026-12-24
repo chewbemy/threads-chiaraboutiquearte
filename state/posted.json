@@ -1,18 +1,6 @@
 {
-  "counter": 679,
+  "counter": 680,
   "posts": [
-    {
-      "date": "2026-12-08T13:31:44+00:00",
-      "text": "Aries · Mar 21 – Apr 19\n\nJournal prompt for Aries energy: What would you start today if you knew you couldn't fail?\n\nSend it to someone who needs the reminder.\n\n✨💜",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aries",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18418420567092232",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T14:01:55+00:00",
       "text": "X · Wheel Of Fortune\n\nAffirmation from Wheel Of Fortune: “I welcome cycles into my life.”\n\nRead it, then close your eyes for three breaths.\n\n✨⭐",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17945446197184184",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T22:02:37+00:00",
+      "text": "Tree of Life\n\nWhat do you see in the Tree of Life: ascension, wisdom or the inner path?\n\nSend it to someone who needs the reminder.\n\n🔮",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:tree_of_life",
+      "product": null,
+      "community": "witch",
+      "thread_id": "17918980044484876",
       "reply_id": null
     }
   ],

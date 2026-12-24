@@ -1,18 +1,6 @@
 {
-  "counter": 664,
+  "counter": 665,
   "posts": [
-    {
-      "date": "2026-12-07T18:01:49+00:00",
-      "text": "Virgo · Aug 23 – Sep 22\n\nThe Virgo way of loving: quietly wise, devoted, all in.\n\nRead it, then close your eyes for three breaths.\n\n✨💜🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:virgo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18118233038122111",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T18:31:38+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\nCancer in three words: tender, protective, intuitive.\n\nYour daily dose of stardust. ✨",
@@ -4796,6 +4784,17 @@
       "community": "astrology",
       "thread_id": "17972931195217157",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T14:32:50+00:00",
+      "text": "A two-minute check-in with the four elements. 🔮\n\nFirst, ask: am I more fire (restless), earth (tired), air (busy mind) or water (full heart) right now?\nThen write that word and one sentence about why.\nLast, write one small thing that would balance it. A slow walk for a busy mind, maybe.\n\nNo sign needed. Just you. ✨",
+      "pillar": "astrology",
+      "format": "micro_practice",
+      "model": "claude-sonnet-5-5",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18083162054740211",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4953,6 +4952,11 @@
       "date": "2026-12-23T14:31:53+00:00",
       "text": "✨ What's a tiny thing that makes you feel lucky? A green light, a found coin, a seat by the window. One line is plenty. 💫",
       "thread_id": "18125395390975408"
+    },
+    {
+      "date": "2026-12-24T14:31:58+00:00",
+      "text": "What's one thing you want to feel more of when you wake up tomorrow? Calm, joy, energy, anything. A single word is perfect. 💜",
+      "thread_id": "18124134172777236"
     }
   ],
   "started": "2026-11-23"

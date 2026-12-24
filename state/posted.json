@@ -1,18 +1,6 @@
 {
-  "counter": 674,
+  "counter": 675,
   "posts": [
-    {
-      "date": "2026-12-07T23:01:52+00:00",
-      "text": "Pisces · Feb 19 – Mar 20\n\nPisces energy: guided by intuition, dreamy and empathic.\n\nPause here for a moment. 🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:pisces",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18134944117693363",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T23:31:38+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\nJournal prompt for Libra energy: Where in your life are you ready to restore balance?\n\nYour daily dose of stardust. ✨ 💫",
@@ -4795,6 +4783,18 @@
       "community": "tarot",
       "thread_id": "18135844220488976",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T19:31:47+00:00",
+      "text": "Your sign, as a real necklace ⭐\n\nGemini, May 21 - Jun 20: the twins, air and Mercury. Two minds, endless curiosity.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_gemini",
+      "product": "shop_zodiac_gemini",
+      "community": "astrology",
+      "thread_id": "18124114828770868",
+      "reply_id": "17880556857588052"
     }
   ],
   "ghosts": [

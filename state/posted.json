@@ -1,16 +1,6 @@
 {
-  "counter": 660,
+  "counter": 661,
   "posts": [
-    {
-      "date": "2026-12-07T15:36:26+00:00",
-      "text": "I spilled my tea this morning and snapped at the kitchen. Nobody else was there.\n\nLater I asked: which element was that? Fire. Rushed, sharp, too many sparks. ✨\n\nNaming it fire made it smaller than \"I'm a mess.\"\n\nNow I try it each night. Fire, water, earth or air? Then one line: what did that element need? 💜",
-      "pillar": "astrology",
-      "format": "observation",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18106079435384543",
-      "reply_id": "18600533704068773"
-    },
     {
       "date": "2026-12-07T16:31:45+00:00",
       "text": "XI · Justice\n\nYour sign to stop waiting: Justice, the card of truth.\n\n🌟💜",
@@ -4794,6 +4784,18 @@
       "community": "astrology",
       "thread_id": "18109319066352160",
       "reply_id": "18093177983706646"
+    },
+    {
+      "date": "2026-12-24T12:32:58+00:00",
+      "text": "Libra\n\n⭐ Some stars have been telling the same story for millennia. Libra: the scales, the only sign of the zodiac that is an object.",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:libra",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17920099755477044",
+      "reply_id": null
     }
   ],
   "ghosts": [

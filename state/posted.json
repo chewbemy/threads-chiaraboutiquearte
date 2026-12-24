@@ -1,18 +1,6 @@
 {
-  "counter": 673,
+  "counter": 674,
   "posts": [
-    {
-      "date": "2026-12-07T22:32:11+00:00",
-      "text": "Ursa Major\n\nMake a wish on Ursa Major, the great bear that has guided travellers home for thousands of years. 💫 ⭐",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:ursa_major",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17981242104156495",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T23:01:52+00:00",
       "text": "Pisces · Feb 19 – Mar 20\n\nPisces energy: guided by intuition, dreamy and empathic.\n\nPause here for a moment. 🔮",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17953157859070952",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T19:02:25+00:00",
+      "text": "Temperance, for whoever needed it tonight 💫\n\nMix slowly. The right blend is worth the wait.\n\nWhich two parts of my life need to be introduced to each other?",
+      "pillar": "tarot",
+      "test": true,
+      "format": "video",
+      "subject": "wheel:temperance",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "18135844220488976",
       "reply_id": null
     }
   ],

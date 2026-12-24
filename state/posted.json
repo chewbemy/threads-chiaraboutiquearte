@@ -1,18 +1,6 @@
 {
-  "counter": 661,
+  "counter": 662,
   "posts": [
-    {
-      "date": "2026-12-07T16:31:45+00:00",
-      "text": "XI · Justice\n\nYour sign to stop waiting: Justice, the card of truth.\n\n🌟💜",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:justice",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18102343928106195",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T17:01:58+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\nTo every Sagittarius: you are always seeking meaning and adventurous. Never let anyone dim that.\n\nWritten in the stars, delivered to you. 💫 🔮 ✨",
@@ -4795,6 +4783,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17920099755477044",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T13:02:53+00:00",
+      "text": "Merkaba\n\nSave this Merkaba for the days you need light. 💜",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:merkaba",
+      "product": null,
+      "community": "witch",
+      "thread_id": "17917263129577101",
       "reply_id": null
     }
   ],

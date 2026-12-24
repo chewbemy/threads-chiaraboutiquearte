@@ -1,18 +1,6 @@
 {
-  "counter": 668,
+  "counter": 669,
   "posts": [
-    {
-      "date": "2026-12-07T20:01:53+00:00",
-      "text": "Scorpio · Oct 23 – Nov 21\n\nIf you are a Scorpio, this one is yours. Save it for your season.\n\nSend it to someone who needs the reminder. 💜 ⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:scorpio",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18097638074339693",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T20:31:38+00:00",
       "text": "III · The Empress\n\nWhen The Empress appears, it rarely whispers. It speaks of abundance and creativity.\n\nKeep this one close.\n\n⭐",
@@ -4795,6 +4783,18 @@
       "community": "spiritual",
       "thread_id": "17940567594422774",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T16:31:44+00:00",
+      "text": "Your sign, as a real necklace 🔮\n\nScorpio, Oct 23 - Nov 21: the scorpion, water, Mars and Pluto. Deep, magnetic, transformative.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_scorpio",
+      "product": "shop_zodiac_scorpio",
+      "community": "astrology",
+      "thread_id": "18443379409148390",
+      "reply_id": "18672701737055395"
     }
   ],
   "ghosts": [

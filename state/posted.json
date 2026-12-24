@@ -1,18 +1,6 @@
 {
-  "counter": 678,
+  "counter": 679,
   "posts": [
-    {
-      "date": "2026-12-08T13:02:08+00:00",
-      "text": "XVI · The Tower\n\nIf this card found you today, read it as a sign of sudden change.\n\nRead it, then close your eyes for three breaths.\n\n💜🔮",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_tower",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18272684782307497",
-      "reply_id": "17958782637037422"
-    },
     {
       "date": "2026-12-08T13:31:44+00:00",
       "text": "Aries · Mar 21 – Apr 19\n\nJournal prompt for Aries energy: What would you start today if you knew you couldn't fail?\n\nSend it to someone who needs the reminder.\n\n✨💜",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "17885346897632733",
       "reply_id": "18044266043853802"
+    },
+    {
+      "date": "2026-12-24T21:32:12+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nA air sign ruled by Uranus. Independent, ahead of their time, original.\n\nA little magic for your feed. 💫 💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17945446197184184",
+      "reply_id": null
     }
   ],
   "ghosts": [

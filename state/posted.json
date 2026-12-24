@@ -1,18 +1,6 @@
 {
-  "counter": 682,
+  "counter": 683,
   "posts": [
-    {
-      "date": "2026-12-08T15:01:56+00:00",
-      "text": "Capricorn · Dec 22 – Jan 19\n\nCapricorn energy: ambitious, grounded and patient.\n\nYour daily dose of stardust.\n\n✨🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:capricorn",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17930662059443540",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T15:31:49+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\nBorn between Jun 21 – Jul 22? Then you know: deeply caring first, intuitive always.\n\nLet this one stay with you tonight. 🔮 ⭐ 💫",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18113186585198320",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T23:32:43+00:00",
+      "text": "Seed of Life\n\nSeed of Life. The seven days of creation. A shape of creation, beginnings and blessing.\n\nKeep this one close.\n\n💫🔮",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:seed_of_life",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18145479202620225",
       "reply_id": null
     }
   ],

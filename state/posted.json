@@ -1,18 +1,6 @@
 {
-  "counter": 677,
+  "counter": 678,
   "posts": [
-    {
-      "date": "2026-12-08T12:32:14+00:00",
-      "text": "Aquarius\n\nLook up tonight and find Aquarius, the water bearer pouring a river of stars.\n\nRead it, then close your eyes for three breaths.\n\n⭐💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:aquarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17924387091246201",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T13:02:08+00:00",
       "text": "XVI · The Tower\n\nIf this card found you today, read it as a sign of sudden change.\n\nRead it, then close your eyes for three breaths.\n\n💜🔮",
@@ -4795,6 +4783,18 @@
       "community": "spiritual",
       "thread_id": "17880267666593357",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T21:02:19+00:00",
+      "text": "Libra · Sep 23 – Oct 22\n\nA air sign ruled by Venus. Graceful, romantic, a lover of beauty.\n\nHold onto this energy today. 💜 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:libra",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17885346897632733",
+      "reply_id": "18044266043853802"
     }
   ],
   "ghosts": [

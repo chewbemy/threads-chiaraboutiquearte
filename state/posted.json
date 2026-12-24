@@ -1,18 +1,6 @@
 {
-  "counter": 675,
+  "counter": 676,
   "posts": [
-    {
-      "date": "2026-12-07T23:31:38+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\nJournal prompt for Libra energy: Where in your life are you ready to restore balance?\n\nYour daily dose of stardust. ✨ 💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17922132033521475",
-      "reply_id": "17977542549190500"
-    },
     {
       "date": "2026-12-08T12:01:59+00:00",
       "text": "Virgo · Aug 23 – Sep 22\n\nWhat the stars gave Virgo: a heart that is quietly wise and a mind that is thoughtful.\n\nWritten in the stars, delivered to you.\n\n💫🔮💜",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18124114828770868",
       "reply_id": "17880556857588052"
+    },
+    {
+      "date": "2026-12-24T20:02:25+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nLeo affirmation: “I am allowed to take up space and shine.” 🌟 💜 🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18086312924405922",
+      "reply_id": null
     }
   ],
   "ghosts": [

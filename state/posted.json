@@ -1,18 +1,6 @@
 {
-  "counter": 705,
+  "counter": 706,
   "posts": [
-    {
-      "date": "2026-12-09T14:32:01+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\nTo every Libra: you are romantic and a lover of beauty. Never let anyone dim that. 🌟 ⭐ ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18114617642227410",
-      "reply_id": "18128663327476844"
-    },
     {
       "date": "2026-12-09T15:02:35+00:00",
       "text": "Aries\n\nAncient sailors read Aries like a map: the ram with the golden fleece, first of the old zodiac.\n\nSend it to someone who needs the reminder. ⭐ 💫",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18122863942806944",
       "reply_id": "17927946390221109"
+    },
+    {
+      "date": "2026-12-25T23:32:08+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius in three words: free, adventurous, optimistic.\n\nSave this for the day you need it.\n\n⭐🔮✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18195202561414201",
+      "reply_id": null
     }
   ],
   "ghosts": [

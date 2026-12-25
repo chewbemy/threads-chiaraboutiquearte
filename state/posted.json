@@ -1,18 +1,6 @@
 {
-  "counter": 699,
+  "counter": 700,
   "posts": [
-    {
-      "date": "2026-12-08T23:32:02+00:00",
-      "text": "Capricorn · Dec 22 – Jan 19\n\nA soft note for Capricorn: What are you building that your future self will thank you for?\n\nLet this one stay with you tonight. 💜",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:capricorn",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18036208139693373",
-      "reply_id": "17938356273148026"
-    },
     {
       "date": "2026-12-09T12:02:02+00:00",
       "text": "Leo · Jul 23 – Aug 22\n\n🌟 Leo in three words: warm, radiant, generous.\n\nScreenshot it, set it as your wallpaper. 💫 💜",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18123942368082754",
       "reply_id": "18115693702900971"
+    },
+    {
+      "date": "2026-12-25T20:32:18+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nBorn between Mar 21 – Apr 19? Then you know: bold first, direct always.\n\nBreathe in, read it twice.\n\n⭐✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18130055893711316",
+      "reply_id": null
     }
   ],
   "ghosts": [

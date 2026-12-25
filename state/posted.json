@@ -1,18 +1,6 @@
 {
-  "counter": 683,
+  "counter": 684,
   "posts": [
-    {
-      "date": "2026-12-08T15:31:49+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\nBorn between Jun 21 – Jul 22? Then you know: deeply caring first, intuitive always.\n\nLet this one stay with you tonight. 🔮 ⭐ 💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18352426957265622",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T16:01:53+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\nWhat the stars gave Sagittarius: a heart that is optimistic and a mind that is free.\n\nPause here for a moment. 🌟 💫",
@@ -4795,6 +4783,18 @@
       "community": "spiritual",
       "thread_id": "18145479202620225",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T12:02:21+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nAries energy: direct, first to begin and fearless.\n\nKeep this one close.\n\n💫⭐🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18124336609966778",
+      "reply_id": "17904290319395685"
     }
   ],
   "ghosts": [

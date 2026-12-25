@@ -1,18 +1,6 @@
 {
-  "counter": 687,
+  "counter": 688,
   "posts": [
-    {
-      "date": "2026-12-08T17:31:41+00:00",
-      "text": "VII · The Chariot\n\nJournal prompt: where in your life are you ready for drive?\n\nPause here for a moment.\n\n🌟💫",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_chariot",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18664487392043650",
-      "reply_id": "17923575927531799"
-    },
     {
       "date": "2026-12-08T18:02:27+00:00",
       "text": "Lyra\n\nMake a wish on Lyra, the lyre of Orpheus, whose music could soften stone. 💫 🔮",
@@ -4795,6 +4783,18 @@
       "community": "spiritual",
       "thread_id": "18118964168170589",
       "reply_id": "18071234702628593"
+    },
+    {
+      "date": "2026-12-25T14:32:23+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\n🔮 A soft note for Taurus: What small comfort makes you feel truly safe?\n\nPause here for a moment. 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17968741722382440",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4957,6 +4957,11 @@
       "date": "2026-12-24T14:31:58+00:00",
       "text": "What's one thing you want to feel more of when you wake up tomorrow? Calm, joy, energy, anything. A single word is perfect. 💜",
       "thread_id": "18124134172777236"
+    },
+    {
+      "date": "2026-12-25T14:31:46+00:00",
+      "text": "If this chapter of your life had a title, what would it be? ⭐ Just a few words is perfect. Funny, soft or dramatic, all welcome. 💜",
+      "thread_id": "18109832015372834"
     }
   ],
   "started": "2026-11-23"

@@ -1,18 +1,6 @@
 {
-  "counter": 690,
+  "counter": 691,
   "posts": [
-    {
-      "date": "2026-12-08T19:01:52+00:00",
-      "text": "Virgo · Aug 23 – Sep 22\n\nVirgo season is a reminder to be devoted, even for a day.\n\nPause here for a moment.\n\n⭐💜",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:virgo",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17958957804037520",
-      "reply_id": "18446550625181083"
-    },
     {
       "date": "2026-12-08T19:31:44+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\n✨ Repeat after me, Libra: “I choose peace that does not cost me my voice.”",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "17953584351388901",
       "reply_id": "17974352652212943"
+    },
+    {
+      "date": "2026-12-25T16:01:53+00:00",
+      "text": "Scorpio · today\n\nYour energy feels calm and deep today, like a quiet candle in a full room. ✨ Try stepping outside for ten minutes of fresh air, even just to look at the sky. If someone you love is near, let them see the softer side of you. 💜\n\nWhat's one small moment you're hoping to savor today?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:scorpio",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18034044671936890",
+      "reply_id": null
     }
   ],
   "ghosts": [

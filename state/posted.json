@@ -1,18 +1,6 @@
 {
-  "counter": 701,
+  "counter": 702,
   "posts": [
-    {
-      "date": "2026-12-09T12:31:51+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius affirmation: “Every horizon I chase brings me closer to myself.”\n\nScreenshot it, set it as your wallpaper.\n\n⭐",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18113817791258168",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T13:01:58+00:00",
       "text": "XI · Justice\n\n🌟 Today's card carries three gifts: truth, balance and cause and effect.\n\nKeep this one close. ⭐ 💜",
@@ -4795,6 +4783,18 @@
       "community": "spiritual",
       "thread_id": "18141488623675666",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T21:32:14+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nWhat the stars gave Aquarius: a heart that is original and a mind that is ahead of their time. 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18397023544225783",
+      "reply_id": "17920767393493011"
     }
   ],
   "ghosts": [

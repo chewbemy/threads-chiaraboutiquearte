@@ -1,18 +1,6 @@
 {
-  "counter": 697,
+  "counter": 698,
   "posts": [
-    {
-      "date": "2026-12-08T22:32:15+00:00",
-      "text": "Libra\n\nLibra: the scales, the only sign of the zodiac that is an object.\n\nSave this for the day you need it. ✨ 🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18097004423497122",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T23:02:19+00:00",
       "text": "Ursa Minor\n\nUrsa Minor: the little bear holding Polaris, the star that does not move. 💫 🔮",
@@ -4795,6 +4783,18 @@
       "community": "spiritual",
       "thread_id": "18138370735741043",
       "reply_id": "18168825028500629"
+    },
+    {
+      "date": "2026-12-25T19:32:32+00:00",
+      "text": "Tree of Life\n\nTen sefirot: the Tree of Life, in gold and plum.\n\nSave this for the day you need it.\n\n💫✨",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:tree_of_life",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18096770957297982",
+      "reply_id": null
     }
   ],
   "ghosts": [

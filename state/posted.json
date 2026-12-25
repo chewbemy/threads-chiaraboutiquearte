@@ -1,18 +1,6 @@
 {
-  "counter": 704,
+  "counter": 705,
   "posts": [
-    {
-      "date": "2026-12-09T14:02:22+00:00",
-      "text": "Leo\n\nAncient sailors read Leo like a map: the lion, his mane traced by a sickle of stars.\n\nKeep this one close.\n\n💫⭐",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18123127030780441",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T14:32:01+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\nTo every Libra: you are romantic and a lover of beauty. Never let anyone dim that. 🌟 ⭐ ✨",
@@ -4795,6 +4783,18 @@
       "community": "witch",
       "thread_id": "18117114980079202",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T23:01:58+00:00",
+      "text": "A little star sign talisman in plum and gold ⭐\n\nSagittarius, Nov 22 - Dec 21: the archer, fire and Jupiter. Arrows always aimed at the horizon.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_sagittarius",
+      "product": "shop_zodiac_sagittarius",
+      "community": "astrology",
+      "thread_id": "18122863942806944",
+      "reply_id": "17927946390221109"
     }
   ],
   "ghosts": [

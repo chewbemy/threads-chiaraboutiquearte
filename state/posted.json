@@ -1,18 +1,6 @@
 {
-  "counter": 691,
+  "counter": 692,
   "posts": [
-    {
-      "date": "2026-12-08T19:31:44+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\n✨ Repeat after me, Libra: “I choose peace that does not cost me my voice.”",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18136425310790557",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T20:01:50+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\nA soft note for Cancer: Who makes you feel at home, and when did you last tell them?\n\n💫⭐🌟",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18034044671936890",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T16:32:43+00:00",
+      "text": "Flower of Life\n\n🌟 What do you see in the Flower of Life: unity, connection or life force?\n\nPause here for a moment. 🔮",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:flower_of_life",
+      "product": null,
+      "community": "witch",
+      "thread_id": "17881022532582297",
       "reply_id": null
     }
   ],

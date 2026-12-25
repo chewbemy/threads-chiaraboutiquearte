@@ -1,18 +1,6 @@
 {
-  "counter": 700,
+  "counter": 701,
   "posts": [
-    {
-      "date": "2026-12-09T12:02:02+00:00",
-      "text": "Leo · Jul 23 – Aug 22\n\n🌟 Leo in three words: warm, radiant, generous.\n\nScreenshot it, set it as your wallpaper. 💫 💜",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:leo",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17899256997427164",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T12:31:51+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius affirmation: “Every horizon I chase brings me closer to myself.”\n\nScreenshot it, set it as your wallpaper.\n\n⭐",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18130055893711316",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T21:02:55+00:00",
+      "text": "Flower of Life\n\nFlower of Life. Everything is connected. A shape of unity, connection and life force.\n\nScreenshot it, set it as your wallpaper. ✨ 🔮",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:flower_of_life",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18141488623675666",
       "reply_id": null
     }
   ],

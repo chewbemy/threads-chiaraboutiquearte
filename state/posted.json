@@ -1,18 +1,6 @@
 {
-  "counter": 688,
+  "counter": 689,
   "posts": [
-    {
-      "date": "2026-12-08T18:02:27+00:00",
-      "text": "Lyra\n\nMake a wish on Lyra, the lyre of Orpheus, whose music could soften stone. 💫 🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:lyra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18353978116270288",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T18:32:13+00:00",
       "text": "Corona Borealis\n\nTonight's star story is Corona Borealis, the crown of Ariadne, a small half circle of stars.\n\nScreenshot it, set it as your wallpaper.\n\n💫🌟✨",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17968741722382440",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T15:03:03+00:00",
+      "text": "Golden Spiral\n\nSave this Golden Spiral for the days you need growth.\n\nBreathe in, read it twice. 🔮 💫",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:golden_spiral",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18628831624071314",
       "reply_id": null
     }
   ],

@@ -1,18 +1,6 @@
 {
-  "counter": 692,
+  "counter": 693,
   "posts": [
-    {
-      "date": "2026-12-08T20:01:50+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\nA soft note for Cancer: Who makes you feel at home, and when did you last tell them?\n\n💫⭐🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18104656793412848",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T20:31:41+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\n✨ A soft note for Sagittarius: Where would you go tomorrow if nothing held you back?\n\nBreathe in, read it twice. 🌟",
@@ -4795,6 +4783,18 @@
       "community": "witch",
       "thread_id": "17881022532582297",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T17:02:09+00:00",
+      "text": "My sacred geometry, now a pendant ⭐\n\nThe Kabbalah Tree of Life: ten spheres and the paths between them, from the roots to the crown.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:tree_of_life",
+      "product": "shop_tree_of_life",
+      "community": "witch",
+      "thread_id": "18147499870714074",
+      "reply_id": "18121757555324192"
     }
   ],
   "ghosts": [

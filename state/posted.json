@@ -1,18 +1,6 @@
 {
-  "counter": 698,
+  "counter": 699,
   "posts": [
-    {
-      "date": "2026-12-08T23:02:19+00:00",
-      "text": "Ursa Minor\n\nUrsa Minor: the little bear holding Polaris, the star that does not move. 💫 🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:ursa_minor",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18121813682102510",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T23:32:02+00:00",
       "text": "Capricorn · Dec 22 – Jan 19\n\nA soft note for Capricorn: What are you building that your future self will thank you for?\n\nLet this one stay with you tonight. 💜",
@@ -4795,6 +4783,18 @@
       "community": "witch",
       "thread_id": "18096770957297982",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T20:02:16+00:00",
+      "text": "A little star sign talisman in plum and gold 🌟\n\nFor the Capricorn who builds her dreams one step at a time. The sea goat, engraved in gold.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_capricorn",
+      "product": "shop_zodiac_capricorn",
+      "community": "astrology",
+      "thread_id": "18123942368082754",
+      "reply_id": "18115693702900971"
     }
   ],
   "ghosts": [

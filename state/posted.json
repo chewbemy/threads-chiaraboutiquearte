@@ -1,18 +1,6 @@
 {
-  "counter": 703,
+  "counter": 704,
   "posts": [
-    {
-      "date": "2026-12-09T13:31:51+00:00",
-      "text": "VI · The Lovers\n\nKeywords: union, choice, alignment.\n\nWritten in the stars, delivered to you.\n\n✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_lovers",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18079831793607686",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T14:02:22+00:00",
       "text": "Leo\n\nAncient sailors read Leo like a map: the lion, his mane traced by a sickle of stars.\n\nKeep this one close.\n\n💫⭐",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18423766516093736",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T22:32:28+00:00",
+      "text": "Pentagram\n\n🌟 What do you see in the Pentagram: protection, the elements or the self?\n\nSave this for the day you need it. 💫",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:pentagram",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18117114980079202",
       "reply_id": null
     }
   ],

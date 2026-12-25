@@ -1,18 +1,6 @@
 {
-  "counter": 694,
+  "counter": 695,
   "posts": [
-    {
-      "date": "2026-12-08T21:02:27+00:00",
-      "text": "Capricornus\n\nCapricornus: the sea-goat, half mountain climber, half creature of the deep.\n\nWritten in the stars, delivered to you. 💫 ⭐ 🌟",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:capricornus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18105032411435894",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T21:31:44+00:00",
       "text": "Pisces · Feb 19 – Mar 20\n\nJournal prompt for Pisces energy: What did your last dream try to tell you?\n\nRead it, then close your eyes for three breaths. 🔮 💜",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18094688222279591",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T18:03:00+00:00",
+      "text": "Hexagram\n\nWhat do you see in the Hexagram: union, balance or heaven and earth? 💜 💫 ✨",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:hexagram",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18114221141195207",
       "reply_id": null
     }
   ],

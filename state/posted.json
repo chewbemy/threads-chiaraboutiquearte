@@ -1,18 +1,6 @@
 {
-  "counter": 685,
+  "counter": 686,
   "posts": [
-    {
-      "date": "2026-12-08T16:31:44+00:00",
-      "text": "Gemini · May 21 – Jun 20\n\nGemini in three words: endlessly talkative, playful, curious. 💫 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:gemini",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18123245000585036",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T17:01:55+00:00",
       "text": "I · The Magician\n\nKeywords: willpower, manifestation, skill.\n\nLet this one stay with you tonight. ✨ ⭐",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18181743163458780",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T13:32:45+00:00",
+      "text": "Vesica Piscis\n\nVesica Piscis. Where two worlds meet. A shape of birth, union and the sacred threshold.\n\nPause here for a moment.\n\n💜🌟",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:vesica_piscis",
+      "product": null,
+      "community": "witch",
+      "thread_id": "17991501245892353",
       "reply_id": null
     }
   ],

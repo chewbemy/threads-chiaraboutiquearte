@@ -1,18 +1,6 @@
 {
-  "counter": 686,
+  "counter": 687,
   "posts": [
-    {
-      "date": "2026-12-08T17:01:55+00:00",
-      "text": "I · The Magician\n\nKeywords: willpower, manifestation, skill.\n\nLet this one stay with you tonight. ✨ ⭐",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_magician",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18035061326873270",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T17:31:41+00:00",
       "text": "VII · The Chariot\n\nJournal prompt: where in your life are you ready for drive?\n\nPause here for a moment.\n\n🌟💫",
@@ -4795,6 +4783,18 @@
       "community": "witch",
       "thread_id": "17991501245892353",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T14:03:03+00:00",
+      "text": "Plum and gold, now something you can wear 💜\n\nThe Merkaba: two tetrahedra turning through each other, a star of light and balance.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:merkaba",
+      "product": "shop_merkaba",
+      "community": "spiritual",
+      "thread_id": "18118964168170589",
+      "reply_id": "18071234702628593"
     }
   ],
   "ghosts": [

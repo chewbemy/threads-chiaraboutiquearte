@@ -1,18 +1,6 @@
 {
-  "counter": 696,
+  "counter": 697,
   "posts": [
-    {
-      "date": "2026-12-08T22:02:21+00:00",
-      "text": "Scorpio · Oct 23 – Nov 21\n\nRepeat after me, Scorpio: “I let go of what no longer deserves my energy.” 💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:scorpio",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "17943959796402871",
-      "reply_id": "18404519644163340"
-    },
     {
       "date": "2026-12-08T22:32:15+00:00",
       "text": "Libra\n\nLibra: the scales, the only sign of the zodiac that is an object.\n\nSave this for the day you need it. ✨ 🔮",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18002301453023302",
       "reply_id": "18089749289709405"
+    },
+    {
+      "date": "2026-12-25T19:02:23+00:00",
+      "text": "If you're seeing this, your card is The Sun 💜\n\nStep into the light. You don't have to earn a good day.\n\nWhat made me feel like a child again lately?",
+      "pillar": "tarot",
+      "test": true,
+      "format": "video",
+      "subject": "wheel:sun",
+      "product": "moon_tarot_wheel",
+      "community": "spiritual",
+      "thread_id": "18138370735741043",
+      "reply_id": "18168825028500629"
     }
   ],
   "ghosts": [

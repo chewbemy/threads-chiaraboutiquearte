@@ -1,18 +1,6 @@
 {
-  "counter": 710,
+  "counter": 711,
   "posts": [
-    {
-      "date": "2026-12-09T17:01:55+00:00",
-      "text": "Capricorn · Dec 22 – Jan 19\n\nTo every Capricorn: you are ambitious and built to last. Never let anyone dim that.\n\nA little magic for your feed. ⭐ 💜",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:capricorn",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17974364868007974",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T17:32:15+00:00",
       "text": "Pisces\n\nTonight's star story is Pisces, the two fishes tied together by a golden cord.\n\nA little magic for your feed.\n\n✨🔮",
@@ -4795,6 +4783,18 @@
       "community": "astrology",
       "thread_id": "18176065009481458",
       "reply_id": "18126593842945087"
+    },
+    {
+      "date": "2026-12-26T14:02:40+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nIf you are a Aries, this one is yours. Save it for your season.\n\nSave this for the day you need it.\n\n💫✨💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aries",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "17985384942157645",
+      "reply_id": "18123777139792679"
     }
   ],
   "ghosts": [

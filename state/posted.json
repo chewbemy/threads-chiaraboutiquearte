@@ -1,18 +1,6 @@
 {
-  "counter": 716,
+  "counter": 717,
   "posts": [
-    {
-      "date": "2026-12-09T20:02:09+00:00",
-      "text": "XVIII · The Moon\n\nKeywords: dreams, illusion, the subconscious.\n\nSend it to someone who needs the reminder. 🌟 ⭐",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_moon",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18038309927731433",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T20:31:47+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\n💫 Sagittarius energy: free, always seeking meaning and adventurous.\n\nKeep this one close. ✨",
@@ -4794,6 +4782,18 @@
       "community": "astrology",
       "thread_id": "18086631689454310",
       "reply_id": "18668064025044097"
+    },
+    {
+      "date": "2026-12-26T17:02:02+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nPisces season is a reminder to be guided by intuition, even for a day.\n\nRead it, then close your eyes for three breaths. 💫",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18149573035609447",
+      "reply_id": "18155291047675885"
     }
   ],
   "ghosts": [

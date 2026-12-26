@@ -1,18 +1,6 @@
 {
-  "counter": 706,
+  "counter": 707,
   "posts": [
-    {
-      "date": "2026-12-09T15:02:35+00:00",
-      "text": "Aries\n\nAncient sailors read Aries like a map: the ram with the golden fleece, first of the old zodiac.\n\nSend it to someone who needs the reminder. ⭐ 💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:aries",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18099883412159833",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T15:32:13+00:00",
       "text": "Draco\n\n💜 Draco: the dragon coiled around the pole, guardian of the golden apples.",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18195202561414201",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T12:02:11+00:00",
+      "text": "Virgo · today\n\nYour mind may feel a little quieter than usual, and that's a gift after a busy week ✨ Pick one small corner of your home to tidy, just one drawer or shelf, and let it feel like a fresh start. A kind message to someone you've been thinking about could warm your whole afternoon 💜\n\nWhat's the one little thing you're doing for yourself today?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:virgo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18139177591666451",
       "reply_id": null
     }
   ],

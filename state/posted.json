@@ -1,18 +1,6 @@
 {
-  "counter": 714,
+  "counter": 715,
   "posts": [
-    {
-      "date": "2026-12-09T19:02:15+00:00",
-      "text": "Taurus · Apr 20 – May 20\n\nTaurus energy: patient, loyal and sensual.\n\nA little magic for your feed. ✨ 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:taurus",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18117280034125453",
-      "reply_id": "18134246389893279"
-    },
     {
       "date": "2026-12-09T19:32:01+00:00",
       "text": "Gemini · May 21 – Jun 20\n\nGemini affirmation: “My curiosity is a compass, not a distraction.”\n\nScreenshot it, set it as your wallpaper. 🔮 💫 🌟",
@@ -4793,6 +4781,18 @@
       "product": null,
       "community": "witch",
       "thread_id": "18659926690051277",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T16:02:59+00:00",
+      "text": "Aquarius\n\n✨ Tonight's star story is Aquarius, the water bearer pouring a river of stars.\n\nBreathe in, read it twice.\n\nMore art like this in my little shop, the link is in my bio 🔮",
+      "pillar": "visual:constellation",
+      "test": false,
+      "format": "video",
+      "subject": "const:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18115051748359055",
       "reply_id": null
     }
   ],

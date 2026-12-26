@@ -1,18 +1,6 @@
 {
-  "counter": 711,
+  "counter": 712,
   "posts": [
-    {
-      "date": "2026-12-09T17:32:15+00:00",
-      "text": "Pisces\n\nTonight's star story is Pisces, the two fishes tied together by a golden cord.\n\nA little magic for your feed.\n\n✨🔮",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:pisces",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18025770029731186",
-      "reply_id": "18120862349584341"
-    },
     {
       "date": "2026-12-09T18:01:56+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\nCancer affirmation: “My softness is a strength I no longer hide.”\n\nLet this one stay with you tonight. 🌟 ✨ 💫",
@@ -4795,6 +4783,17 @@
       "community": "astrology",
       "thread_id": "17985384942157645",
       "reply_id": "18123777139792679"
+    },
+    {
+      "date": "2026-12-26T14:32:32+00:00",
+      "text": "The four elements can work like a mirror. Fire acts, earth builds, air thinks, water feels.\n\nJournal prompt: Which element do I lean on when things get hard, and which one do I forget I have? 💜",
+      "pillar": "astrology",
+      "format": "prompt",
+      "model": "claude-sonnet-5-5",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18324483325304496",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4962,6 +4961,11 @@
       "date": "2026-12-25T14:31:46+00:00",
       "text": "If this chapter of your life had a title, what would it be? ⭐ Just a few words is perfect. Funny, soft or dramatic, all welcome. 💜",
       "thread_id": "18109832015372834"
+    },
+    {
+      "date": "2026-12-26T14:31:42+00:00",
+      "text": "What's one small ritual that makes an ordinary morning feel like yours? Tea, a candle, a song. One line is plenty. 🔮",
+      "thread_id": "18006141648049174"
     }
   ],
   "started": "2026-11-23"

@@ -1,18 +1,6 @@
 {
-  "counter": 722,
+  "counter": 723,
   "posts": [
-    {
-      "date": "2026-12-09T23:01:58+00:00",
-      "text": "Taurus · Apr 20 – May 20\n\nDear Taurus, your earth nature is not too much. It is exactly enough.\n\nScreenshot it, set it as your wallpaper. ✨ 🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:taurus",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18121787678159061",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T23:31:53+00:00",
       "text": "XVII · The Star\n\nToday's card carries three gifts: hope, renewal and healing.\n\nPause here for a moment.\n\n🌟✨",
@@ -4794,6 +4782,18 @@
       "community": "astrology",
       "thread_id": "18088774427404403",
       "reply_id": "18656024719002123"
+    },
+    {
+      "date": "2026-12-26T20:01:54+00:00",
+      "text": "Scorpio · today\n\nYour energy feels quiet but steady today, like a candle that doesn't need to flicker to be seen. ✨ Try tidying one small corner of your space, a desk or a bag, and notice how your mind settles with it. A message to someone you've missed could warm your evening. 💜\n\nWho's on your mind right now?",
+      "pillar": "horoscope",
+      "test": false,
+      "format": "text",
+      "subject": "horoscope:scorpio",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18162701005518592",
+      "reply_id": "17973298767229568"
     }
   ],
   "ghosts": [

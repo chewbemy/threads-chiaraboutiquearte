@@ -1,18 +1,6 @@
 {
-  "counter": 727,
+  "counter": 728,
   "posts": [
-    {
-      "date": "2026-12-10T13:31:49+00:00",
-      "text": "XIII · Death\n\nYour sign to stop waiting: Death, the card of endings.\n\n🔮✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:death",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18654100534011598",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T14:02:11+00:00",
       "text": "Aquarius · Jan 20 – Feb 18\n\n💜 Aquarius affirmation: “My difference is exactly what the world needs.” ✨",
@@ -4794,6 +4782,18 @@
       "community": "tarot",
       "thread_id": "18182021965456480",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T22:31:33+00:00",
+      "text": "A little talisman in plum and gold 💫\n\nThe Seed of Life: seven circles, the first step of the Flower of Life. A symbol of beginnings.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:seed_of_life",
+      "product": "shop_seed_of_life",
+      "community": "witch",
+      "thread_id": "18194489083413626",
+      "reply_id": "18142398430724745"
     }
   ],
   "ghosts": [

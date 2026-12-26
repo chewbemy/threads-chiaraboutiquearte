@@ -1,18 +1,6 @@
 {
-  "counter": 719,
+  "counter": 720,
   "posts": [
-    {
-      "date": "2026-12-09T21:31:45+00:00",
-      "text": "VII · The Chariot\n\nAffirmation from The Chariot: “I welcome drive into my life.”\n\nBreathe in, read it twice. 🔮 💜",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_chariot",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "17888144430523189",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T22:02:09+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\nThe Libra way of loving: fair, a lover of beauty, all in.\n\nKeep this one close.\n\n⭐💫",
@@ -4793,6 +4781,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18096518255702919",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T18:32:20+00:00",
+      "text": "Flower of Life\n\nEverything is connected: the Flower of Life, in gold and plum.\n\n✨💜🌟",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:flower_of_life",
+      "product": null,
+      "community": "witch",
+      "thread_id": "17958609663359768",
       "reply_id": null
     }
   ],

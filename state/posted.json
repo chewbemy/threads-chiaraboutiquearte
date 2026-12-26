@@ -1,18 +1,6 @@
 {
-  "counter": 713,
+  "counter": 714,
   "posts": [
-    {
-      "date": "2026-12-09T18:32:14+00:00",
-      "text": "Andromeda\n\nLook up tonight and find Andromeda, the princess chained to the rocks, and the galaxy that bears her name.\n\nBreathe in, read it twice. 🔮 💫",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:andromeda",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18135251524890472",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T19:02:15+00:00",
       "text": "Taurus · Apr 20 – May 20\n\nTaurus energy: patient, loyal and sensual.\n\nA little magic for your feed. ✨ 🌟",
@@ -4793,6 +4781,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18150290857508880",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T15:32:41+00:00",
+      "text": "Golden Spiral\n\nTrace the Golden Spiral with your eyes and let your mind go quiet. Growth, beauty, natural order.\n\n✨⭐",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:golden_spiral",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18659926690051277",
       "reply_id": null
     }
   ],

@@ -1,18 +1,6 @@
 {
-  "counter": 721,
+  "counter": 722,
   "posts": [
-    {
-      "date": "2026-12-09T22:31:46+00:00",
-      "text": "III · The Empress\n\n⭐ Keywords: abundance, nurture, creativity.\n\nA little magic for your feed. 💜 🔮",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_empress",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18170828878492056",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T23:01:58+00:00",
       "text": "Taurus · Apr 20 – May 20\n\nDear Taurus, your earth nature is not too much. It is exactly enough.\n\nScreenshot it, set it as your wallpaper. ✨ 🔮",
@@ -4794,6 +4782,18 @@
       "community": "tarot",
       "thread_id": "17915640069670015",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T19:31:29+00:00",
+      "text": "My zodiac art, now a pendant ✨\n\nTaurus, Apr 20 - May 20: the bull, earth and Venus. Slow, loyal, and impossible to move once decided.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_taurus",
+      "product": "shop_zodiac_taurus",
+      "community": "astrology",
+      "thread_id": "18088774427404403",
+      "reply_id": "18656024719002123"
     }
   ],
   "ghosts": [

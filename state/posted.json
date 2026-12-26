@@ -1,18 +1,6 @@
 {
-  "counter": 709,
+  "counter": 710,
   "posts": [
-    {
-      "date": "2026-12-09T16:31:57+00:00",
-      "text": "VIII · Strength\n\nSit with Strength for a minute. What does courage mean for you right now?\n\nRead it, then close your eyes for three breaths.\n\n💫🔮",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:strength",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "17912311830332374",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T17:01:55+00:00",
       "text": "Capricorn · Dec 22 – Jan 19\n\nTo every Capricorn: you are ambitious and built to last. Never let anyone dim that.\n\nA little magic for your feed. ⭐ 💜",
@@ -4795,6 +4783,18 @@
       "community": "tarot",
       "thread_id": "17961618576324697",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T13:31:57+00:00",
+      "text": "Plum and gold zodiac, now something you can wear ✨\n\nAries, Mar 21 - Apr 19: the ram, the first fire of the zodiac. Starts everything, fears nothing.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_aries",
+      "product": "shop_zodiac_aries",
+      "community": "astrology",
+      "thread_id": "18176065009481458",
+      "reply_id": "18126593842945087"
     }
   ],
   "ghosts": [

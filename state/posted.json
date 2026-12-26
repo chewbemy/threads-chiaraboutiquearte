@@ -1,18 +1,6 @@
 {
-  "counter": 725,
+  "counter": 726,
   "posts": [
-    {
-      "date": "2026-12-10T12:31:49+00:00",
-      "text": "Scorpio · Oct 23 – Nov 21\n\nScorpio energy: loyal, intense and unafraid of the deep. 💫 🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:scorpio",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17955283206344997",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T13:02:02+00:00",
       "text": "IX · The Hermit\n\nPull this card and breathe. Solitude, reflection, inner light.\n\nKeep this one close.\n\n🌟🔮✨",
@@ -4793,6 +4781,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "17883649866582579",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T21:32:13+00:00",
+      "text": "Fruit of Life\n\nJournal prompt with the Fruit of Life: where in your life are you seeking harmony?\n\nScreenshot it, set it as your wallpaper.\n\n💫🔮",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:fruit_of_life",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18068788478555197",
       "reply_id": null
     }
   ],

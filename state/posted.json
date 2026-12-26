@@ -1,18 +1,6 @@
 {
-  "counter": 724,
+  "counter": 725,
   "posts": [
-    {
-      "date": "2026-12-10T12:02:02+00:00",
-      "text": "VI · The Lovers\n\n🔮 If this card found you today, read it as a sign of union.\n\nSend it to someone who needs the reminder. 🌟 ✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_lovers",
-      "product": null,
-      "community": "tarot",
-      "thread_id": "18079906775475444",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T12:31:49+00:00",
       "text": "Scorpio · Oct 23 – Nov 21\n\nScorpio energy: loyal, intense and unafraid of the deep. 💫 🔮",
@@ -4793,6 +4781,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "18041623076663513",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T21:02:10+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nThe Gemini way of loving: curious, quick, all in.\n\nHold onto this energy today.\n\n💫🌟🔮",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "17883649866582579",
       "reply_id": null
     }
   ],

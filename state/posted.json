@@ -1,18 +1,6 @@
 {
-  "counter": 723,
+  "counter": 724,
   "posts": [
-    {
-      "date": "2026-12-09T23:31:53+00:00",
-      "text": "XVII · The Star\n\nToday's card carries three gifts: hope, renewal and healing.\n\nPause here for a moment.\n\n🌟✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_star",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18113424530576478",
-      "reply_id": "18122359151092044"
-    },
     {
       "date": "2026-12-10T12:02:02+00:00",
       "text": "VI · The Lovers\n\n🔮 If this card found you today, read it as a sign of union.\n\nSend it to someone who needs the reminder. 🌟 ✨",
@@ -4794,6 +4782,18 @@
       "community": "astrology",
       "thread_id": "18162701005518592",
       "reply_id": "17973298767229568"
+    },
+    {
+      "date": "2026-12-26T20:32:26+00:00",
+      "text": "Golden Spiral\n\n⭐ Sacred geometry: the Golden Spiral, a symbol of growth and beauty.\n\nA little magic for your feed. 💫",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:golden_spiral",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18041623076663513",
+      "reply_id": null
     }
   ],
   "ghosts": [

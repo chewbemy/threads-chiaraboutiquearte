@@ -1,18 +1,6 @@
 {
-  "counter": 728,
+  "counter": 729,
   "posts": [
-    {
-      "date": "2026-12-10T14:02:11+00:00",
-      "text": "Aquarius · Jan 20 – Feb 18\n\n💜 Aquarius affirmation: “My difference is exactly what the world needs.” ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aquarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18137978506775443",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T14:32:12+00:00",
       "text": "I · The Magician\n\nKeywords: willpower, manifestation, skill.\n\nPause here for a moment. 💫 🌟",
@@ -4794,6 +4782,18 @@
       "community": "witch",
       "thread_id": "18194489083413626",
       "reply_id": "18142398430724745"
+    },
+    {
+      "date": "2026-12-26T23:02:17+00:00",
+      "text": "Taurus · Apr 20 – May 20\n\nTo every Taurus: you are patient and loyal. Never let anyone dim that.\n\nRead it, then close your eyes for three breaths. 💜 ✨",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:taurus",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18125135429607472",
+      "reply_id": "18127727936070633"
     }
   ],
   "ghosts": [

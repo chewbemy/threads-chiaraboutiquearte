@@ -1,18 +1,6 @@
 {
-  "counter": 707,
+  "counter": 708,
   "posts": [
-    {
-      "date": "2026-12-09T15:32:13+00:00",
-      "text": "Draco\n\n💜 Draco: the dragon coiled around the pole, guardian of the golden apples.",
-      "pillar": "visual:constellation",
-      "test": false,
-      "format": "video",
-      "subject": "const:draco",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18143306110723031",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T16:02:06+00:00",
       "text": "Aquarius · Jan 20 – Feb 18\n\nThe Aquarius way of loving: ahead of their time, independent, all in.\n\nHold onto this energy today. ✨",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18139177591666451",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T12:32:35+00:00",
+      "text": "Vesica Piscis\n\nBreathe in, follow the lines. The Vesica Piscis is a meditation on birth. 💜 ✨ 🌟",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:vesica_piscis",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18478060903185440",
       "reply_id": null
     }
   ],

@@ -1,18 +1,6 @@
 {
-  "counter": 708,
+  "counter": 709,
   "posts": [
-    {
-      "date": "2026-12-09T16:02:06+00:00",
-      "text": "Aquarius · Jan 20 – Feb 18\n\nThe Aquarius way of loving: ahead of their time, independent, all in.\n\nHold onto this energy today. ✨",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aquarius",
-      "product": "zodiac_pack",
-      "community": "astrology",
-      "thread_id": "18648712009017305",
-      "reply_id": "18002387634023013"
-    },
     {
       "date": "2026-12-09T16:31:57+00:00",
       "text": "VIII · Strength\n\nSit with Strength for a minute. What does courage mean for you right now?\n\nRead it, then close your eyes for three breaths.\n\n💫🔮",
@@ -4794,6 +4782,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "18478060903185440",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T13:02:21+00:00",
+      "text": "VIII · Strength\n\n🌟 Strength reminds you that patience is allowed.\n\nWritten in the stars, delivered to you. 🔮 ⭐",
+      "pillar": "visual:tarot",
+      "test": true,
+      "format": "video",
+      "subject": "tarot:strength",
+      "product": null,
+      "community": "tarot",
+      "thread_id": "17961618576324697",
       "reply_id": null
     }
   ],

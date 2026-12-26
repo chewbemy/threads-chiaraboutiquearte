@@ -1,18 +1,6 @@
 {
-  "counter": 715,
+  "counter": 716,
   "posts": [
-    {
-      "date": "2026-12-09T19:32:01+00:00",
-      "text": "Gemini · May 21 – Jun 20\n\nGemini affirmation: “My curiosity is a compass, not a distraction.”\n\nScreenshot it, set it as your wallpaper. 🔮 💫 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:gemini",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18149319340510384",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T20:02:09+00:00",
       "text": "XVIII · The Moon\n\nKeywords: dreams, illusion, the subconscious.\n\nSend it to someone who needs the reminder. 🌟 ⭐",
@@ -4794,6 +4782,18 @@
       "community": "astrology",
       "thread_id": "18115051748359055",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T16:31:52+00:00",
+      "text": "My zodiac art, now a pendant 🔮\n\nFor the Aquarius who was never meant to fit in. The water bearer, engraved in gold.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_aquarius",
+      "product": "shop_zodiac_aquarius",
+      "community": "astrology",
+      "thread_id": "18086631689454310",
+      "reply_id": "18668064025044097"
     }
   ],
   "ghosts": [

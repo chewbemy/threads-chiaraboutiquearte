@@ -1,18 +1,6 @@
 {
-  "counter": 729,
+  "counter": 730,
   "posts": [
-    {
-      "date": "2026-12-10T14:32:12+00:00",
-      "text": "I · The Magician\n\nKeywords: willpower, manifestation, skill.\n\nPause here for a moment. 💫 🌟",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_magician",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "17984928003123514",
-      "reply_id": "18130287844921522"
-    },
     {
       "date": "2026-12-10T15:02:10+00:00",
       "text": "Cancer · Jun 21 – Jul 22\n\n🔮 Cancer energy: tender, intuitive and protective. ⭐ 🌟",
@@ -4794,6 +4782,18 @@
       "community": "astrology",
       "thread_id": "18125135429607472",
       "reply_id": "18127727936070633"
+    },
+    {
+      "date": "2026-12-26T23:32:21+00:00",
+      "text": "Tree of Life\n\n🌟 Tree of Life. Ten sefirot. A shape of ascension, wisdom and the inner path. 💫\n\nLike my art? My shop is one tap away, in my bio ⭐",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:tree_of_life",
+      "product": null,
+      "community": "spiritual",
+      "thread_id": "18108194162634381",
+      "reply_id": null
     }
   ],
   "ghosts": [

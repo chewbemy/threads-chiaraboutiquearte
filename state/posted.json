@@ -1,18 +1,6 @@
 {
-  "counter": 732,
+  "counter": 733,
   "posts": [
-    {
-      "date": "2026-12-10T16:02:06+00:00",
-      "text": "0 · The Fool\n\nPull this card and breathe. New beginnings, trust, leap of faith.\n\nScreenshot it, set it as your wallpaper.\n\n💜✨",
-      "pillar": "visual:tarot",
-      "test": true,
-      "format": "video",
-      "subject": "tarot:the_fool",
-      "product": "tarot_deck",
-      "community": "tarot",
-      "thread_id": "18158202241493464",
-      "reply_id": "18512549428100806"
-    },
     {
       "date": "2026-12-10T16:31:47+00:00",
       "text": "Aries · Mar 21 – Apr 19\n\nA soft note for Aries: What would you start today if you knew you couldn't fail?\n\nSave this for the day you need it. ✨ 💫",
@@ -4793,6 +4781,18 @@
       "product": null,
       "community": "witch",
       "thread_id": "18121564607123381",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-27T13:02:05+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\n✨ The Leo way of loving: radiant, brave of heart, all in.\n\nRead it, then close your eyes for three breaths. 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18105506669431039",
       "reply_id": null
     }
   ],

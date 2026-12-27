@@ -1,18 +1,6 @@
 {
-  "counter": 734,
+  "counter": 735,
   "posts": [
-    {
-      "date": "2026-12-10T17:02:09+00:00",
-      "text": "Libra · Sep 23 – Oct 22\n\nA soft note for Libra: Where in your life are you ready to restore balance?\n\nWritten in the stars, delivered to you.\n\n⭐🔮",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:libra",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18008395593009014",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T17:31:55+00:00",
       "text": "Aquarius · Jan 20 – Feb 18\n\nA air sign ruled by Uranus. Visionary, original, independent.\n\nBreathe in, read it twice. ⭐",
@@ -4794,6 +4782,18 @@
       "community": "astrology",
       "thread_id": "18152855857576752",
       "reply_id": "18667983142012504"
+    },
+    {
+      "date": "2026-12-27T14:01:58+00:00",
+      "text": "Libra · Sep 23 – Oct 22\n\nTo every Libra: you are romantic and graceful. Never let anyone dim that.\n\n🌟⭐💜",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:libra",
+      "product": "zodiac_pack",
+      "community": "astrology",
+      "thread_id": "18235647442342210",
+      "reply_id": "17949942465089647"
     }
   ],
   "ghosts": [

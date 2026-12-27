@@ -1,18 +1,6 @@
 {
-  "counter": 733,
+  "counter": 734,
   "posts": [
-    {
-      "date": "2026-12-10T16:31:47+00:00",
-      "text": "Aries · Mar 21 – Apr 19\n\nA soft note for Aries: What would you start today if you knew you couldn't fail?\n\nSave this for the day you need it. ✨ 💫",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:aries",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "17969490906009905",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T17:02:09+00:00",
       "text": "Libra · Sep 23 – Oct 22\n\nA soft note for Libra: Where in your life are you ready to restore balance?\n\nWritten in the stars, delivered to you.\n\n⭐🔮",
@@ -4794,6 +4782,18 @@
       "community": "astrology",
       "thread_id": "18105506669431039",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-27T13:31:38+00:00",
+      "text": "Plum and gold zodiac, now something you can wear 💫\n\nFor the Virgo who notices what everyone else misses. The maiden, engraved in gold.",
+      "pillar": "shop",
+      "test": false,
+      "format": "image",
+      "subject": "shop:zodiac_virgo",
+      "product": "shop_zodiac_virgo",
+      "community": "astrology",
+      "thread_id": "18152855857576752",
+      "reply_id": "18667983142012504"
     }
   ],
   "ghosts": [

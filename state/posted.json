@@ -1,18 +1,6 @@
 {
-  "counter": 730,
+  "counter": 731,
   "posts": [
-    {
-      "date": "2026-12-10T15:02:10+00:00",
-      "text": "Cancer · Jun 21 – Jul 22\n\n🔮 Cancer energy: tender, intuitive and protective. ⭐ 🌟",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:cancer",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18123692965971896",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T15:31:53+00:00",
       "text": "Sagittarius · Nov 22 – Dec 21\n\n✨ Sagittarius season is a reminder to be adventurous, even for a day.\n\nPause here for a moment.",
@@ -4793,6 +4781,18 @@
       "product": null,
       "community": "spiritual",
       "thread_id": "18108194162634381",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-27T12:02:04+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\n⭐ Dear Aquarius, your air nature is not too much. It is exactly enough.\n\nPause here for a moment. 💫 🌟",
+      "pillar": "visual:sign",
+      "test": false,
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": "astrology",
+      "thread_id": "18122228297125498",
       "reply_id": null
     }
   ],

@@ -1,18 +1,6 @@
 {
-  "counter": 731,
+  "counter": 732,
   "posts": [
-    {
-      "date": "2026-12-10T15:31:53+00:00",
-      "text": "Sagittarius · Nov 22 – Dec 21\n\n✨ Sagittarius season is a reminder to be adventurous, even for a day.\n\nPause here for a moment.",
-      "pillar": "visual:sign",
-      "test": false,
-      "format": "video",
-      "subject": "sign:sagittarius",
-      "product": null,
-      "community": "astrology",
-      "thread_id": "18168072247495206",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T16:02:06+00:00",
       "text": "0 · The Fool\n\nPull this card and breathe. New beginnings, trust, leap of faith.\n\nScreenshot it, set it as your wallpaper.\n\n💜✨",
@@ -4793,6 +4781,18 @@
       "product": null,
       "community": "astrology",
       "thread_id": "18122228297125498",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-27T12:32:12+00:00",
+      "text": "Hexagram\n\nTrace the Hexagram with your eyes and let your mind go quiet. Union, balance, heaven and earth.\n\nHold onto this energy today. ✨ ⭐",
+      "pillar": "visual:geometry",
+      "test": false,
+      "format": "video",
+      "subject": "geometry:hexagram",
+      "product": null,
+      "community": "witch",
+      "thread_id": "18121564607123381",
       "reply_id": null
     }
   ],
